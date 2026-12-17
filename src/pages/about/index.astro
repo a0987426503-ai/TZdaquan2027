@@ -1,0 +1,53 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import { SITE } from '../../lib/ssot';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../../lib/seo';
+
+const pageTitle = `站点简介与编纂说明 | ${SITE.siteName}`;
+const pageDesc = '了解梯子大全2027编年刊的建站初衷、双十品牌档案架构、78档资费参考口径与官方Telegram沟通渠道。';
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/about/"
+  schemas={[
+    buildWebPageSchema({
+      title: pageTitle,
+      description: pageDesc,
+      pathname: '/about/',
+      type: 'AboutPage',
+    }),
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '站点简介', href: '/about/' },
+    ]),
+  ]}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav items={[{ name: '首页', href: '/' }, { name: '站点简介', href: '/about/' }]} />
+      <span class="tdq27-eyebrow">刊例 · 编纂初衷</span>
+      <h1 class="tdq27-h1">关于梯子大全2027 编年刊</h1>
+      <div class="tdq27-card tdq27-prose" style="display:grid;gap:14px;">
+        <p>
+          <strong>{SITE.siteName}（{SITE.domain}）</strong> 采用独立编年刊体例构建，面向需要长期稳定查阅海外学术论文、开源软件仓库、跨国开发文档以及日常影音分流工具的中文读者，提供结构清晰的机场品牌名录与可复算的套餐比价参考。
+        </p>
+        <p>
+          与常见堆砌模糊宣传词的导购页面不同，本刊将全站数据严格切分为三层独立维度：第一层是公开明示的固定商业推荐席位，让访客一眼识别核心主推与各梯队序列；第二层是可由数学公式逐一复核的 78 档套餐数据库，通过单吉字节成本与付费周期拆分避免被表面低价误导；第三层则是面向具体操作系统与代理核心的终端兼容手册，帮助新手绕开老旧客户端解析报错的常见弯路。
+        </p>
+        <p>
+          本站定位为纯静态信息编纂与研究目录，既不运营任何自有网络节点或中转服务器，也不代收任何品牌订阅款项，更不会冒充第三方机场官方客服介入账单售后。每家收录品牌在档案卡片中均明确标注其推广属性、适用边界与客户端前置门槛，确保读者在充分掌握信息后独立作出消费判断。
+        </p>
+        <p>
+          如果您在浏览过程中发现某家品牌官网域名变更、公开优惠码调整或需要洽谈内容勘误，欢迎通过全站唯一指定联络窗口 Telegram
+          <a href={SITE.telegramUrl} target="_blank" rel="nofollow noopener noreferrer" class="tdq27-mono">
+            {SITE.telegramHandle}
+          </a>
+          取得联系。为避免沟通渠道混乱，本站不对外设置公开电子邮箱或其余社交媒体账号。
+        </p>
+      </div>
+    </div>
+  </section>
+</AlmanacLayout>

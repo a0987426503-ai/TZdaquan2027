@@ -1,0 +1,131 @@
+{
+  "brandSlug": "huanqiuti",
+  "brandName": "环球梯",
+  "fixedRank": 1,
+  "isCorePrimary": true,
+  "officialUrl": null,
+  "affiliateUrl": "https://123pps01.huanqiutiaff.com/#/?code=j5VBUvw0",
+  "inviteCode": "j5VBUvw0",
+  "couponCode": "HQ66",
+  "lineType": "IEPL 物理专线",
+  "protocols": ["VLESS"],
+  "ban15CnyPlan": true,
+  "verifiedReferenceDate": "2026-12",
+  "sourceBasis": "最高指令第十二部分环球梯 SSOT（10档现售参考口径）",
+  "activePlansCount": 10,
+  "lowestMonthlyPriceCny": 19,
+  "lowestMonthlyQuotaGb": 110,
+  "lowestAnnualPriceCny": 96,
+  "lowestAnnualMonthlyEquivalentCny": 8.0,
+  "plans": [
+    {
+      "id": "hq-student",
+      "name": "环球学生套餐",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCny": 96,
+      "quotaGb": 60,
+      "annualTotalGb": 720,
+      "resetRule": "年付（按月重置 60GB，全年合计 720GB，折合 ¥8.00/月）",
+      "status": "active"
+    },
+    {
+      "id": "hq-light",
+      "name": "环球轻享",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCny": 19,
+      "quotaGb": 110,
+      "resetRule": "月付（按月重置 110GB）",
+      "status": "active"
+    },
+    {
+      "id": "hq-travel",
+      "name": "环球畅游",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCny": 39,
+      "quotaGb": 280,
+      "resetRule": "月付（按月重置 280GB）",
+      "status": "active"
+    },
+    {
+      "id": "hq-pro",
+      "name": "环球进阶",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCny": 52,
+      "quotaGb": 420,
+      "resetRule": "月付（按月重置 420GB）",
+      "status": "active"
+    },
+    {
+      "id": "hq-vip",
+      "name": "环球尊享",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCny": 69,
+      "quotaGb": 600,
+      "resetRule": "月付（按月重置 600GB）",
+      "status": "active"
+    },
+    {
+      "id": "hq-geek",
+      "name": "环球极客",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCny": 128,
+      "quotaGb": 1200,
+      "resetRule": "月付（按月重置 1200GB）",
+      "status": "active"
+    },
+    {
+      "id": "hq-backup",
+      "name": "环球备用包",
+      "cycle": "onetime",
+      "cycleLabel": "一次性",
+      "priceCny": 39,
+      "quotaGb": 30,
+      "resetRule": "一次性不限时（不按月清零）",
+      "status": "active"
+    },
+    {
+      "id": "hq-companion",
+      "name": "环球随行包",
+      "cycle": "onetime",
+      "cycleLabel": "一次性",
+      "priceCny": 99,
+      "quotaGb": 80,
+      "resetRule": "一次性不限时（不按月清零）",
+      "status": "active"
+    },
+    {
+      "id": "hq-flex",
+      "name": "环球灵活包",
+      "cycle": "onetime",
+      "cycleLabel": "一次性",
+      "priceCny": 299,
+      "quotaGb": 400,
+      "resetRule": "一次性不限时（不按月清零）",
+      "status": "active"
+    },
+    {
+      "id": "hq-mega",
+      "name": "环球海量包",
+      "cycle": "onetime",
+      "cycleLabel": "一次性",
+      "priceCny": 688,
+      "quotaGb": 1000,
+      "resetRule": "一次性不限时（不按月清零）",
+      "status": "active"
+    }
+  ],
+  "archivedDiscontinuedPlans": [
+    {
+      "name": "已取消历史入门档",
+      "priceCny": 15,
+      "status": "discontinued_forever",
+      "note": "永久禁止在现售页面、套餐统计、FAQ、JSON-LD 或搜索索引中展示或恢复"
+    }
+  ]
+}

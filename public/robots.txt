@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /search/
+Disallow: /go/
+
+Sitemap: https://tizidaquan2027.top/sitemap-index.xml

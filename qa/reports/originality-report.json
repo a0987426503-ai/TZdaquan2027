@@ -1,0 +1,3517 @@
+{
+  "timestamp": "2026-12-17T18:33:57.986Z",
+  "algorithm": "8-gram character shingle containment against 36-site read-only corpus (entity-delimited objective exclusions)",
+  "corpusSitesCount": 36,
+  "corpusReadableSites": 36,
+  "ownPagesEvaluated": 235,
+  "objectiveExclusionsCount": 559,
+  "objectiveExclusions": [
+    "https://ppsvip01.shandianshuaff.com/#/?code=QbLF8tjB",
+    "https://eascaa.lingdongyunttt.homes/#/?code=RpGCuoDH",
+    "https://123pps01.huanqiutiaff.com/#/?code=j5VBUvw0",
+    "https://everett7623.kosingaff.com/#/?code=sFKkfEYs",
+    "https://rfadteb.invisibleattt.sbs/#/?code=eoNgb3g7",
+    "https://ppsvip01.dalaoyunaff.com/#/?code=Iz1GlCVa",
+    "https://pps123.liulianyunaff.com/#/?code=MsZP3u7G",
+    "https://fanxiaobin.kuailiaff.com/#/?code=e0cAmK7F",
+    "https://pps12.yunjiexianaff.com/#/?code=6Y9vSMcc",
+    "https://pps123.flashleapaff.com/#/?code=bXTk7wDp",
+    "https://pygllc.speedworldaff.cc/#/?code=kcoensXG",
+    "https://pps123.shenxingaff.com/#/?code=6tQ7zHUc",
+    "https://haozevpn.jlyvipaff.com/#/?code=jwCMOvQO",
+    "https://qscvd.guangzssytt.buzz/#/?code=E0h6nk90",
+    "https://5qf0zkp6ut.flyvttt.sbs/#/?code=gpjPGyNB",
+    "https://wfsdaz.twilightttt.sbs/#/?code=JSEqkYiV",
+    "https://nasitj.wavenetttt.sbs/#/?code=eX0eW9FH",
+    "https://hbgfko.ladderttt.sbs/#/?code=Sp0UiVhB",
+    "https://gnt001.gntvipaff.cc/#/?code=PQhPFDhO",
+    "https://wep.edgenovaaff.com/#/?code=mLLL6h6F",
+    "nofollow sponsored noopener noreferrer",
+    "International Private Leased Circuit",
+    "年付（按月重置 60GB，全年合计 720GB，折合 ¥8.00/月）",
+    "International Ethernet Private Line",
+    "Border Gateway Protocol Multi-line",
+    "按年续费 · 每月重计 30–50GB（按 30GB 下限折算）",
+    "按年续费 · 每月重计 60GB（全年 720GB）",
+    "按年续费 · 每月重计 60GB（全年 720GB）",
+    "按年续费 · 每月重计 60GB（全年 720GB）",
+    "按年续费 · 每月重计 60GB（全年 720GB）",
+    "按年续费 · 每月重计 60GB（全年 720GB）",
+    "按年续费 · 每月重计 60GB（全年 720GB）",
+    "按年续费 · 每月重计 60GB（全年 720GB）",
+    "按年续费 · 每月重计 60GB（全年 720GB）",
+    "按年续费 · 每月重计 50GB（全年 600GB）",
+    "按年续费 · 每月重计 60GB（全年 720GB）",
+    "按年续费 · 每月重计 45GB（全年 540GB）",
+    "按年续费 · 每月重计 80GB（全年 960GB）",
+    "按年续费 · 每月重计 70GB（全年 840GB）",
+    "按年续费 · 每月重计 80GB（全年 960GB）",
+    "含推广链接，通过链接注册可能为本站带来佣金。",
+    "年付 · 全年共用 1024GB 弹性总量",
+    "https://t.me/swbl1100",
+    "https://gscloud.icu/",
+    "年付 · 全年共用 70GB 弹性总量",
+    "年付 · 全年共用 70GB 弹性总量",
+    "Shadowrocket (小火箭)",
+    "tizidaquan2027.top",
+    "瞬移 Teleport 600GB",
+    "跃迁 Warp 1TB（全年总量）",
+    "年付轻量 70GB/年（全年总量）",
+    "按月续费 · 每月重计 100GB",
+    "按月续费 · 每月重计 150GB",
+    "按月续费 · 每月重计 300GB",
+    "按月续费 · 每月重计 600GB",
+    "按月续费 · 每月重计 150GB",
+    "按月续费 · 每月重计 120GB",
+    "按月续费 · 每月重计 260GB",
+    "按月续费 · 每月重计 520GB",
+    "按月续费 · 每月重计 140GB",
+    "按月续费 · 每月重计 260GB",
+    "按月续费 · 每月重计 420GB",
+    "按月续费 · 每月重计 750GB",
+    "按月续费 · 每月重计 120GB",
+    "按月续费 · 每月重计 250GB",
+    "按月续费 · 每月重计 500GB",
+    "按月续费 · 每月重计 150GB",
+    "按月续费 · 每月重计 300GB",
+    "按月续费 · 每月重计 600GB",
+    "按月续费 · 每月重计 100GB",
+    "按月续费 · 每月重计 200GB",
+    "按月续费 · 每月重计 100GB",
+    "按月续费 · 每月重计 200GB",
+    "按月续费 · 每月重计 150GB",
+    "按月续费 · 每月重计 110GB",
+    "按月续费 · 每月重计 220GB",
+    "按月续费 · 每月重计 150GB",
+    "按月续费 · 每月重计 380GB",
+    "按月续费 · 每月重计 800GB",
+    "按月续费 · 每月重计 120GB",
+    "按月续费 · 每月重计 300GB",
+    "按月续费 · 每月重计 125GB",
+    "按月续费 · 每月重计 350GB",
+    "按月续费 · 每月重计 120GB",
+    "按月续费 · 每月重计 150GB",
+    "按月续费 · 每月重计 400GB",
+    "按月续费 · 每月重计 150GB",
+    "按月续费 · 每月重计 100GB",
+    "按月续费 · 每月重计 300GB",
+    "按月续费 · 每月重计 144GB",
+    "按月续费 · 每月重计 360GB",
+    "Clash for Windows",
+    "榴莲包·年付特惠版 60GB/月",
+    "闪动 Flicker 150GB",
+    "按月续费 · 每月重计 60GB",
+    "IPLC / VLESS 专线",
+    "神行·年付特惠版 60GB/月",
+    "一次性不限时流量包 130GB",
+    "一次性不限时流量包 150GB",
+    "一次性不限时流量包 120GB",
+    "一次性不限时流量包 180GB",
+    "年付 70GB/年（全年总量）",
+    "一次性不限时流量包 150GB",
+    "一次性不限时流量包 160GB",
+    "月付（按月重置 1200GB）",
+    "按月续费 · 每月重计 5GB",
+    "Clash Verge Rev",
+    "Clash Verge Rev",
+    "IEPL / IPLC 专线",
+    "IEPL / IPLC 专线",
+    "IEPL / IPLC 专线",
+    "IEPL / IPLC 专线",
+    "IPLC / IEPL 专线",
+    "IEPL / IPLC 专线",
+    "IPLC / IEPL 专线",
+    "IEPL / IPLC 专线",
+    "IEPL / IPLC 专线",
+    "IEPL / IPLC 专线",
+    "IEPL / IPLC 专线",
+    "月付（按月重置 110GB）",
+    "月付（按月重置 280GB）",
+    "月付（按月重置 420GB）",
+    "月付（按月重置 600GB）",
+    "IEPL / BGP 专线",
+    "IPLC / BGP 专线",
+    "BGP 多线 / 专线出口",
+    "限时钜惠小包 60GB/月",
+    "闪电鼠·轻快版 120GB",
+    "闪电鼠·疾速版 250GB",
+    "闪电鼠·雷霆版 500GB",
+    "飞跃 Leap 300GB",
+    "一次性不限时（不按月清零）",
+    "一次性不限时（不按月清零）",
+    "一次性不限时（不按月清零）",
+    "一次性不限时（不按月清零）",
+    "年付活动包 60GB/月",
+    "凌云·基础版 300GB",
+    "御云·高级版 600GB",
+    "悠云·长享包 160GB",
+    "神行·尝鲜包 120GB",
+    "神行·基础包 260GB",
+    "神行·尊享包 520GB",
+    "闪跃年付版 60GB/月",
+    "年付 30~50GB/月",
+    "Quantumult X",
+    "Shadowrocket",
+    "闲云·随心包 78GB",
+    "年付特惠 60GB/月",
+    "微光 Mini 5GB",
+    "年付特惠 60GB/月",
+    "年费礼包 60GB/月",
+    "年付保活 60GB/月",
+    "年付标准 80GB/月",
+    "年付轻量 80GB/月",
+    "一次性买断 · 不清零",
+    "一次性买断 · 不清零",
+    "一次性买断 · 不清零",
+    "一次性买断 · 不清零",
+    "一次性买断 · 不清零",
+    "一次性买断 · 不清零",
+    "一次性买断 · 不清零",
+    "一次性买断 · 不清零",
+    "Shadowsocks",
+    "WebAssembly",
+    "标准月付 100GB",
+    "入门月付 100GB",
+    "进阶月付 200GB",
+    "入门月付 110GB",
+    "Clash Meta",
+    "Hysteria 2",
+    "IEPL 物理专线",
+    "IPLC / 专线",
+    "轻享包 140GB",
+    "畅享包 260GB",
+    "尊享包 420GB",
+    "榴莲王 750GB",
+    "轻量月付 60GB",
+    "基础版 150GB",
+    "年付 50GB/月",
+    "年付 45GB/月",
+    "极速版 150GB",
+    "年付 70GB/月",
+    "OpenClash",
+    "WireGuard",
+    "@swbl1100",
+    "10–20梯队锁定",
+    "j5VBUvw0",
+    "Iz1GlCVa",
+    "6Y9vSMcc",
+    "6tQ7zHUc",
+    "MsZP3u7G",
+    "QbLF8tjB",
+    "bXTk7wDp",
+    "jwCMOvQO",
+    "E0h6nk90",
+    "sFKkfEYs",
+    "PQhPFDhO",
+    "gpjPGyNB",
+    "JSEqkYiV",
+    "Sp0UiVhB",
+    "mLLL6h6F",
+    "eX0eW9FH",
+    "e0cAmK7F",
+    "kcoensXG",
+    "RpGCuoDH",
+    "eoNgb3g7",
+    "sujie888",
+    "月付 100GB",
+    "进阶 150GB",
+    "月付 150GB",
+    "进阶 200GB",
+    "晋级 220GB",
+    "月付 150GB",
+    "进阶 380GB",
+    "高端 800GB",
+    "月付 120GB",
+    "标准 300GB",
+    "月付 125GB",
+    "中阶 350GB",
+    "标准 120GB",
+    "月付 150GB",
+    "进阶 400GB",
+    "月付 100GB",
+    "进阶 300GB",
+    "月付 144GB",
+    "黄金 360GB",
+    "sing-box",
+    "PassWall",
+    "sing-box",
+    "Clash Mi",
+    "Pagefind",
+    "梯子大全2027",
+    "月付（按月重置）",
+    "年付（按月重置）",
+    "shanyue",
+    "IEPL 专线",
+    "IEPL 专线",
+    "IEPL 专线",
+    "1200 GB",
+    "1000 GB",
+    "1024 GB",
+    "FlClash",
+    "v2rayNG",
+    "Hiddify",
+    "v2rayNG",
+    "FlClash",
+    "Hiddify",
+    "Reality",
+    "Windows",
+    "Android",
+    "OpenWrt",
+    "ChatGPT",
+    "Netflix",
+    "YouTube",
+    "Disney+",
+    "FAQPage",
+    "4–6梯队锁定",
+    "yjx888",
+    "sx0077",
+    "JLY888",
+    "环球学生套餐",
+    "¥19.99",
+    "110 GB",
+    "280 GB",
+    "420 GB",
+    "600 GB",
+    "400 GB",
+    "100 GB",
+    "150 GB",
+    "300 GB",
+    "600 GB",
+    "160 GB",
+    "150 GB",
+    "120 GB",
+    "260 GB",
+    "520 GB",
+    "140 GB",
+    "260 GB",
+    "420 GB",
+    "750 GB",
+    "120 GB",
+    "250 GB",
+    "500 GB",
+    "150 GB",
+    "300 GB",
+    "600 GB",
+    "100 GB",
+    "200 GB",
+    "100 GB",
+    "200 GB",
+    "150 GB",
+    "110 GB",
+    "220 GB",
+    "150 GB",
+    "380 GB",
+    "800 GB",
+    "130 GB",
+    "120 GB",
+    "300 GB",
+    "150 GB",
+    "125 GB",
+    "350 GB",
+    "120 GB",
+    "120 GB",
+    "150 GB",
+    "400 GB",
+    "180 GB",
+    "150 GB",
+    "100 GB",
+    "300 GB",
+    "150 GB",
+    "144 GB",
+    "360 GB",
+    "160 GB",
+    "1200GB",
+    "1000GB",
+    "1024GB",
+    "v2rayN",
+    "v2rayN",
+    "Mihomo",
+    "Karing",
+    "Trojan",
+    "iPadOS",
+    "Claude",
+    "Gemini",
+    "TikTok",
+    "GitHub",
+    "Docker",
+    "一次性不限时",
+    "年付弹性总量",
+    "dly88",
+    "sds88",
+    "kxy80",
+    "GNT80",
+    "xk808",
+    "kl888",
+    "环球备用包",
+    "环球随行包",
+    "环球灵活包",
+    "环球海量包",
+    "¥30.5",
+    "60 GB",
+    "30 GB",
+    "80 GB",
+    "60 GB",
+    "78 GB",
+    "60 GB",
+    "60 GB",
+    "60 GB",
+    "60 GB",
+    "60 GB",
+    "60 GB",
+    "60 GB",
+    "60 GB",
+    "50 GB",
+    "70 GB",
+    "60 GB",
+    "45 GB",
+    "80 GB",
+    "30 GB",
+    "70 GB",
+    "70 GB",
+    "80 GB",
+    "110GB",
+    "280GB",
+    "420GB",
+    "600GB",
+    "400GB",
+    "100GB",
+    "150GB",
+    "300GB",
+    "600GB",
+    "160GB",
+    "150GB",
+    "120GB",
+    "260GB",
+    "520GB",
+    "140GB",
+    "260GB",
+    "420GB",
+    "750GB",
+    "120GB",
+    "250GB",
+    "500GB",
+    "150GB",
+    "300GB",
+    "600GB",
+    "100GB",
+    "200GB",
+    "100GB",
+    "200GB",
+    "150GB",
+    "110GB",
+    "220GB",
+    "150GB",
+    "380GB",
+    "800GB",
+    "130GB",
+    "120GB",
+    "300GB",
+    "150GB",
+    "125GB",
+    "350GB",
+    "120GB",
+    "120GB",
+    "150GB",
+    "400GB",
+    "180GB",
+    "150GB",
+    "100GB",
+    "300GB",
+    "150GB",
+    "144GB",
+    "360GB",
+    "160GB",
+    "Stash",
+    "Stash",
+    "Surge",
+    "VLESS",
+    "Clash",
+    "macOS",
+    "Linux",
+    "一次性买断",
+    "暂无公开码",
+    "神行加速",
+    "暮光加速",
+    "边缘节点",
+    "HQ66",
+    "ll88",
+    "环球轻享",
+    "环球畅游",
+    "环球进阶",
+    "环球尊享",
+    "环球极客",
+    "¥128",
+    "¥299",
+    "¥688",
+    "¥199",
+    "¥100",
+    "¥134",
+    "¥9.9",
+    "¥110",
+    "¥189",
+    "¥109",
+    "¥219",
+    "¥169",
+    "¥119",
+    "¥239",
+    "¥120",
+    "¥199",
+    "¥109",
+    "¥229",
+    "5 GB",
+    "60GB",
+    "30GB",
+    "80GB",
+    "60GB",
+    "78GB",
+    "60GB",
+    "60GB",
+    "60GB",
+    "60GB",
+    "60GB",
+    "60GB",
+    "60GB",
+    "60GB",
+    "50GB",
+    "70GB",
+    "60GB",
+    "45GB",
+    "80GB",
+    "30GB",
+    "70GB",
+    "70GB",
+    "80GB",
+    "Loon",
+    "IEPL",
+    "IPLC",
+    "按月续费",
+    "按年续费",
+    "全年共用",
+    "按月重置",
+    "每月重计",
+    "固定排位",
+    "无公开码",
+    "环球梯",
+    "大佬云",
+    "云界线",
+    "榴莲云",
+    "闪电鼠",
+    "极连云",
+    "光速云",
+    "可信云",
+    "光年梯",
+    "梯子云",
+    "灵动云",
+    "隐形人",
+    "AMM",
+    "¥96",
+    "¥19",
+    "¥39",
+    "¥52",
+    "¥69",
+    "¥39",
+    "¥99",
+    "¥96",
+    "¥25",
+    "¥43",
+    "¥73",
+    "¥99",
+    "¥22",
+    "¥96",
+    "¥96",
+    "¥23",
+    "¥40",
+    "¥72",
+    "¥96",
+    "¥24",
+    "¥40",
+    "¥60",
+    "¥96",
+    "¥22",
+    "¥40",
+    "¥70",
+    "¥24",
+    "¥44",
+    "¥84",
+    "¥96",
+    "¥18",
+    "¥18",
+    "¥28",
+    "¥96",
+    "¥25",
+    "¥96",
+    "¥18",
+    "¥34",
+    "¥89",
+    "¥25",
+    "¥50",
+    "¥20",
+    "¥40",
+    "¥25",
+    "¥60",
+    "¥89",
+    "¥22",
+    "¥98",
+    "¥30",
+    "¥70",
+    "¥25",
+    "¥90",
+    "¥20",
+    "¥50",
+    "¥99",
+    "¥24",
+    "¥48",
+    "5GB",
+    "BGP",
+    "iOS",
+    "不清零"
+  ],
+  "siteRawOverlapPct": 8.48,
+  "siteSubstantiveOverlapPct": 2.2,
+  "over5PctPagesCount": 0,
+  "exactTitleDupes": 0,
+  "topMatches": [
+    {
+      "page": "brands/shanyue/index.html",
+      "title": "闪跃 编年档案与资费拆解 | 梯子大全2027",
+      "rawRatePct": 17.81,
+      "substantiveRatePct": 4.86,
+      "sampleSubHits": [
+        "全年共享弹性总量",
+        "每吉字节仅约01",
+        "微光mini8仅",
+        "光mini8仅含",
+        "购买跃迁warp",
+        "买跃迁warp1"
+      ]
+    },
+    {
+      "page": "brands/shandianshu/index.html",
+      "title": "闪电鼠 编年档案与资费拆解 | 梯子大全2027",
+      "rawRatePct": 18.28,
+      "substantiveRatePct": 4.6,
+      "sampleSubHits": [
+        "轻快版疾速版与雷",
+        "快版疾速版与雷霆",
+        "版疾速版与雷霆版",
+        "资料收发海外邮箱",
+        "料收发海外邮箱或",
+        "收发海外邮箱或轻"
+      ]
+    },
+    {
+      "page": "brands/guangnianti/index.html",
+      "title": "光年梯 编年档案与资费拆解 | 梯子大全2027",
+      "rawRatePct": 17.71,
+      "substantiveRatePct": 4.51,
+      "sampleSubHits": [
+        "如果您确定自己每",
+        "按钮系统会实时计",
+        "钮系统会实时计算",
+        "系统会实时计算当",
+        "统会实时计算当前",
+        "分流规则是否让国"
+      ]
+    },
+    {
+      "page": "articles/huanqiuti-vs-shanyue/index.html",
+      "title": "年付大弹性对比：环球梯学生/不限时包 vs 闪跃跃迁 1TB 全年总量 | 梯子大全2027",
+      "rawRatePct": 16.36,
+      "substantiveRatePct": 4.44,
+      "sampleSubHits": [
+        "vs闪跃跃迁1t",
+        "s闪跃跃迁1tb",
+        "跃迁1tb全年总",
+        "迁1tb全年总量",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/hiddify-one-click-setup-guide/index.html",
+      "title": "Hiddify 全平台中文配置手册：一键导入订阅、分流开关与常见报错 | 梯子大全2027",
+      "rawRatePct": 10.44,
+      "substantiveRatePct": 4.4,
+      "sampleSubHits": [
+        "一键导入订阅分流",
+        "指南更新2026",
+        "南更新20261",
+        "更新202612",
+        "新2026121",
+        "界面覆盖桌面与手"
+      ]
+    },
+    {
+      "page": "articles/600gb-to-1200gb-heavy-tiers/index.html",
+      "title": "600GB 以上月付重度包横向评测：环球尊享/极客、御云与榴莲王 | 梯子大全2027",
+      "rawRatePct": 14.8,
+      "substantiveRatePct": 4.39,
+      "sampleSubHits": [
+        "对比更新2026",
+        "比更新20261",
+        "更新202612",
+        "新2026121",
+        "202612归档",
+        "在202612归"
+      ]
+    },
+    {
+      "page": "rankings/index.html",
+      "title": "2027 机场排行榜 — 20家固定与持久化排位总览 | 梯子大全2027",
+      "rawRatePct": 29.86,
+      "substantiveRatePct": 4.37,
+      "sampleSubHits": [
+        "2027梯子大全",
+        "第7名闪跃第8名",
+        "全站永久固定位次",
+        "永久固定位次第4",
+        "久固定位次第46",
+        "固定位次第46名"
+      ]
+    },
+    {
+      "page": "articles/100gb-to-150gb-starter-comparison/index.html",
+      "title": "100–150GB 常规入门档密集比价：14 家品牌定价 ¥18–¥30 全览 | 梯子大全2027",
+      "rawRatePct": 20.5,
+      "substantiveRatePct": 4.28,
+      "sampleSubHits": [
+        "门对比更新202",
+        "对比更新2026",
+        "比更新20261",
+        "更新202612",
+        "新2026121",
+        "对照202612"
+      ]
+    },
+    {
+      "page": "articles/40-to-52-cny-midtier-tizi/index.html",
+      "title": "¥39–¥52 黄金中档月付横向算账：280GB 到 420GB 谁最省钱？ | 梯子大全2027",
+      "rawRatePct": 17.69,
+      "substantiveRatePct": 4.24,
+      "sampleSubHits": [
+        "机场对比更新20",
+        "场对比更新202",
+        "对比更新2026",
+        "比更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "brands/liulianyun/index.html",
+      "title": "榴莲云 编年档案与资费拆解 | 梯子大全2027",
+      "rawRatePct": 17.55,
+      "substantiveRatePct": 4.24,
+      "sampleSubHits": [
+        "高清流媒体或大文",
+        "清流媒体或大文件",
+        "依据202612",
+        "据202612归",
+        "202612归档",
+        "02612归档数"
+      ]
+    }
+  ],
+  "articlePages": [
+    {
+      "page": "articles/100gb-to-150gb-starter-comparison/index.html",
+      "title": "100–150GB 常规入门档密集比价：14 家品牌定价 ¥18–¥30 全览 | 梯子大全2027",
+      "rawRatePct": 20.5,
+      "substantiveRatePct": 4.28,
+      "sampleSubHits": [
+        "门对比更新202",
+        "对比更新2026",
+        "比更新20261",
+        "更新202612",
+        "新2026121",
+        "对照202612"
+      ]
+    },
+    {
+      "page": "articles/150-to-250-cny-onetime-packs/index.html",
+      "title": "¥169–¥239 中容量不限时包盘点：120GB 到 180GB 永久备份单价计算 | 梯子大全2027",
+      "rawRatePct": 16.98,
+      "substantiveRatePct": 2.77,
+      "sampleSubHits": [
+        "包更新20261",
+        "更新202612",
+        "新2026121",
+        "按照2026年1",
+        "照2026年12",
+        "2026年12月"
+      ]
+    },
+    {
+      "page": "articles/2027-final-buyer-self-checklist/index.html",
+      "title": "付款前最后 60 秒自查：预算、协议、客户端、试用周期、备胎方案与风险条款核对 | 梯子大全2027",
+      "rawRatePct": 8.86,
+      "substantiveRatePct": 1.21,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "参数与结账优惠码",
+        "折合约0147g",
+        "合约0147gb",
+        "在最后一步功亏一"
+      ]
+    },
+    {
+      "page": "articles/2027-monthly-budget-ladder-matrix/index.html",
+      "title": "月预算 ¥10 / ¥20 / ¥40 / ¥70 / ¥100+ 五档梯度对应最优梯子组合总表 | 梯子大全2027",
+      "rawRatePct": 16.05,
+      "substantiveRatePct": 2.47,
+      "sampleSubHits": [
+        "7主关键词202",
+        "主关键词2027",
+        "更新202612",
+        "新2026121",
+        "月均742800",
+        "主力月付不限时备"
+      ]
+    },
+    {
+      "page": "articles/2027-stable-airport-guide/index.html",
+      "title": "2027 梯子大全总览：20 家固定排位机场结构与选购核心指标 | 梯子大全2027",
+      "rawRatePct": 2.72,
+      "substantiveRatePct": 0.86,
+      "sampleSubHits": [
+        "2027梯子大全",
+        "11主关键词20",
+        "1主关键词202",
+        "主关键词2027",
+        "关键词2027稳",
+        "键词2027稳定"
+      ]
+    },
+    {
+      "page": "articles/40-to-52-cny-midtier-tizi/index.html",
+      "title": "¥39–¥52 黄金中档月付横向算账：280GB 到 420GB 谁最省钱？ | 梯子大全2027",
+      "rawRatePct": 17.69,
+      "substantiveRatePct": 4.24,
+      "sampleSubHits": [
+        "机场对比更新20",
+        "场对比更新202",
+        "对比更新2026",
+        "比更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/4k-streaming-bandwidth-calculation/index.html",
+      "title": "看 4K Netflix 与 YouTube 每小时耗多少流量？反推最省钱的机场档位 | 梯子大全2027",
+      "rawRatePct": 8.31,
+      "substantiveRatePct": 2.39,
+      "sampleSubHits": [
+        "4k流媒体机场流",
+        "k流媒体机场流量",
+        "算更新20261",
+        "更新202612",
+        "新2026121",
+        "4k流媒体每小时"
+      ]
+    },
+    {
+      "page": "articles/60-to-75-cny-heavy-plans/index.html",
+      "title": "¥60–¥73 价位怎么买最多流量？榴莲云 420GB、神行 520GB、大佬云 600GB 与环球尊享 | 梯子大全2027",
+      "rawRatePct": 16.28,
+      "substantiveRatePct": 2.91,
+      "sampleSubHits": [
+        "选择更新2026",
+        "择更新20261",
+        "更新202612",
+        "新2026121",
+        "0115每吉字节",
+        "115每吉字节的"
+      ]
+    },
+    {
+      "page": "articles/600gb-to-1200gb-heavy-tiers/index.html",
+      "title": "600GB 以上月付重度包横向评测：环球尊享/极客、御云与榴莲王 | 梯子大全2027",
+      "rawRatePct": 14.8,
+      "substantiveRatePct": 4.39,
+      "sampleSubHits": [
+        "对比更新2026",
+        "比更新20261",
+        "更新202612",
+        "新2026121",
+        "202612归档",
+        "在202612归"
+      ]
+    },
+    {
+      "page": "articles/89-to-99-cny-annual-plans/index.html",
+      "title": "¥89–¥99 年度预算全解析：梯子云、光年梯、速界与环球学生套餐对比 | 梯子大全2027",
+      "rawRatePct": 14.55,
+      "substantiveRatePct": 3.8,
+      "sampleSubHits": [
+        "年付更新2026",
+        "付更新20261",
+        "更新202612",
+        "新2026121",
+        "全年720gb月",
+        "年720gb月均"
+      ]
+    },
+    {
+      "page": "articles/academic-research-tizi-guide/index.html",
+      "title": "Google Scholar、arXiv 与科研文献检索场景：高性价比轻量套餐筛选 | 梯子大全2027",
+      "rawRatePct": 9.15,
+      "substantiveRatePct": 2.48,
+      "sampleSubHits": [
+        "googlesc",
+        "ooglesch",
+        "oglescho",
+        "gleschol",
+        "leschola",
+        "escholar"
+      ]
+    },
+    {
+      "page": "articles/account-sharing-and-device-limits/index.html",
+      "title": "多人合租同一机场账号的风险：并发 IP 检测、设备踢下线与账号冻结机制 | 梯子大全2027",
+      "rawRatePct": 3.18,
+      "substantiveRatePct": 0.91,
+      "sampleSubHits": [
+        "规则更新2026",
+        "则更新20261",
+        "更新202612",
+        "新2026121",
+        "各不相同具体设备",
+        "后台重置订阅地址"
+      ]
+    },
+    {
+      "page": "articles/ai-tools-tizi-selection-guide/index.html",
+      "title": "AI 编程与大模型访问怎么挑梯子？低耗文本流量与风控注意事项 | 梯子大全2027",
+      "rawRatePct": 4.57,
+      "substantiveRatePct": 2.26,
+      "sampleSubHits": [
+        "选择更新2026",
+        "择更新20261",
+        "更新202612",
+        "新2026121",
+        "使用生成式ai对",
+        "普通浏览器代理设"
+      ]
+    },
+    {
+      "page": "articles/airport-alternative-selection-matrix/index.html",
+      "title": "当你当前梯子涨价或限流：按预算、协议与买断需求快速寻找同级平替 | 梯子大全2027",
+      "rawRatePct": 8.75,
+      "substantiveRatePct": 1.73,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "全年720gb原",
+        "自202612归",
+        "202612归档",
+        "02612归档参"
+      ]
+    },
+    {
+      "page": "articles/airport-billing-glossary-2027/index.html",
+      "title": "重置日、不限时、流量倍率、端口限制、折算天数：机场账单面板 12 个核心术语 | 梯子大全2027",
+      "rawRatePct": 10.32,
+      "substantiveRatePct": 3.75,
+      "sampleSubHits": [
+        "典更新20261",
+        "更新202612",
+        "新2026121",
+        "的202612归",
+        "202612归档",
+        "02612归档套"
+      ]
+    },
+    {
+      "page": "articles/airport-domain-unreachable-triage/index.html",
+      "title": "机场官网突然打不开就是跑路了吗？先分清域名阻断、CDN 异常与停止运营 | 梯子大全2027",
+      "rawRatePct": 3,
+      "substantiveRatePct": 1.47,
+      "sampleSubHits": [
+        "机场官网突然打不",
+        "场官网突然打不开",
+        "主关键词机场官网",
+        "关键词机场官网打",
+        "键词机场官网打不",
+        "词机场官网打不开"
+      ]
+    },
+    {
+      "page": "articles/airport-exit-scam-warning-signs/index.html",
+      "title": "跑路预警识别清单：长期超高返佣、只推多年付大包与官网频换的信号 | 梯子大全2027",
+      "rawRatePct": 2.52,
+      "substantiveRatePct": 1.05,
+      "sampleSubHits": [
+        "关键词机场跑路预",
+        "键词机场跑路预警",
+        "机场跑路预警信号",
+        "清单更新2026",
+        "单更新20261",
+        "更新202612"
+      ]
+    },
+    {
+      "page": "articles/airport-shutdown-migration-checklist/index.html",
+      "title": "常用梯子停止运营后的平替迁移步骤：清理旧订阅、重测月付及多梯备用 | 梯子大全2027",
+      "rawRatePct": 8.31,
+      "substantiveRatePct": 2.12,
+      "sampleSubHits": [
+        "迁移更新2026",
+        "移更新20261",
+        "更新202612",
+        "新2026121",
+        "选择低门槛月付试",
+        "不限时应急流量包"
+      ]
+    },
+    {
+      "page": "articles/all-nodes-timeout-diagnostic-flow/index.html",
+      "title": "所有节点突然全部红字超时？按本地网络→系统时间→更新订阅→官方公告四步排障 | 梯子大全2027",
+      "rawRatePct": 7.22,
+      "substantiveRatePct": 2.54,
+      "sampleSubHits": [
+        "本地网络系统时间",
+        "超时更新2026",
+        "时更新20261",
+        "更新202612",
+        "新2026121",
+        "绝大多数情况下并"
+      ]
+    },
+    {
+      "page": "articles/always-on-backup-tizi-checklist/index.html",
+      "title": "百元内年付保活梯子清单：主梯维护时如何 10 秒切到备用节点？ | 梯子大全2027",
+      "rawRatePct": 14.37,
+      "substantiveRatePct": 2.71,
+      "sampleSubHits": [
+        "清单更新2026",
+        "单更新20261",
+        "更新202612",
+        "新2026121",
+        "202612归档",
+        "02612归档库"
+      ]
+    },
+    {
+      "page": "articles/android-tizi-clients-comparison/index.html",
+      "title": "Android 代理客户端横向选型：FlClash、v2rayNG、sing-box 与 Clash Mi | 梯子大全2027",
+      "rawRatePct": 9.13,
+      "substantiveRatePct": 2.79,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "2027年最稳妥",
+        "027年最稳妥的",
+        "分应用代理白名单",
+        "客户端名称底层驱"
+      ]
+    },
+    {
+      "page": "articles/android-vpn-vs-v2rayng-setup/index.html",
+      "title": "安卓生态免费 VPN 风险警示与开源代理客户端的权限透明优势 | 梯子大全2027",
+      "rawRatePct": 7.12,
+      "substantiveRatePct": 2.56,
+      "sampleSubHits": [
+        "与开源代理客户端",
+        "开源代理客户端的",
+        "对比更新2026",
+        "比更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/annual-tizi-plans-comparison/index.html",
+      "title": "2027 百元级年付梯子对比：按月重置 60GB 与全年弹性总量差异 | 梯子大全2027",
+      "rawRatePct": 3.49,
+      "substantiveRatePct": 1.42,
+      "sampleSubHits": [
+        "关键词年付机场推",
+        "键词年付机场推荐",
+        "词年付机场推荐2",
+        "年付机场推荐20",
+        "付机场推荐202",
+        "机场推荐2027"
+      ]
+    },
+    {
+      "page": "articles/avoid-airport-scam-risk-guide/index.html",
+      "title": "2027 梯子避坑方法论：如何识破虚假测速、过度承诺与长周期沉没风险 | 梯子大全2027",
+      "rawRatePct": 1.76,
+      "substantiveRatePct": 0.88,
+      "sampleSubHits": [
+        "指南更新2026",
+        "南更新20261",
+        "更新202612",
+        "新2026121",
+        "商业推广合作披露",
+        "绝不冒充任何一家"
+      ]
+    },
+    {
+      "page": "articles/avoid-fake-clash-download-sites/index.html",
+      "title": "搜索“Clash 官网下载”前必读：核对开源仓库与签名避免下载捆绑木马的安装包 | 梯子大全2027",
+      "rawRatePct": 9.31,
+      "substantiveRatePct": 2.04,
+      "sampleSubHits": [
+        "范更新20261",
+        "更新202612",
+        "新2026121",
+        "开源项目官方代码",
+        "源项目官方代码托",
+        "项目官方代码托管"
+      ]
+    },
+    {
+      "page": "articles/bianyuanjiedian-2027-review/index.html",
+      "title": "边缘节点 2027 品牌解析：IPLC/VLESS 双档配置与 xk808 折扣参考 | 梯子大全2027",
+      "rawRatePct": 5.33,
+      "substantiveRatePct": 0.84,
+      "sampleSubHits": [
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121",
+        "支持输入公开优惠"
+      ]
+    },
+    {
+      "page": "articles/broken-proxy-after-unclean-exit/index.html",
+      "title": "电脑关机或客户端异常退出后国内网页也打不开？清理残留系统代理设置 | 梯子大全2027",
+      "rawRatePct": 4.97,
+      "substantiveRatePct": 2.48,
+      "sampleSubHits": [
+        "后国内网页也打不",
+        "国内网页也打不开",
+        "清理残留系统代理",
+        "代理设置art1",
+        "浏览器打不开国内",
+        "览器打不开国内站"
+      ]
+    },
+    {
+      "page": "articles/browser-proxy-extension-vs-client/index.html",
+      "title": "SwitchyOmega 浏览器插件配合本地代理核心：实现极细粒度按域名分流 | 梯子大全2027",
+      "rawRatePct": 6.73,
+      "substantiveRatePct": 3.78,
+      "sampleSubHits": [
+        "switchyo",
+        "witchyom",
+        "itchyome",
+        "tchyomeg",
+        "chyomega",
+        "hyomega浏"
+      ]
+    },
+    {
+      "page": "articles/budget-tizi-plans-2027/index.html",
+      "title": "2027 低预算梯子盘点：10–25 元月付及百元内年付真实门槛比较 | 梯子大全2027",
+      "rawRatePct": 3.85,
+      "substantiveRatePct": 1.4,
+      "sampleSubHits": [
+        "月付及百元内年付",
+        "便宜梯子推荐20",
+        "宜梯子推荐202",
+        "梯子推荐2027",
+        "子推荐2027更",
+        "推荐2027更新"
+      ]
+    },
+    {
+      "page": "articles/cannot-fetch-subscription-url-fix/index.html",
+      "title": "订阅链接在浏览器或客户端拉取超时的常见排查清单与本地 DNS 切换 | 梯子大全2027",
+      "rawRatePct": 6.97,
+      "substantiveRatePct": 2.65,
+      "sampleSubHits": [
+        "订阅链接在浏览器",
+        "在浏览器或客户端",
+        "排查更新2026",
+        "查更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/chatgpt-access-denied-node-switch/index.html",
+      "title": "使用机场访问 ChatGPT 提示 Access Denied 或风控拦截时的节点切换与清理 Cookie 法 | 梯子大全2027",
+      "rawRatePct": 6.59,
+      "substantiveRatePct": 2.52,
+      "sampleSubHits": [
+        "提示access",
+        "示accessd",
+        "accessde",
+        "ccessden",
+        "cessdeni",
+        "essdenie"
+      ]
+    },
+    {
+      "page": "articles/check-refund-and-tos-before-buying/index.html",
+      "title": "下单前 30 秒必看：核查官网服务条款中的退款门槛、并发数与违禁规则 | 梯子大全2027",
+      "rawRatePct": 3.63,
+      "substantiveRatePct": 2.3,
+      "sampleSubHits": [
+        "官网服务条款中的",
+        "网服务条款中的退",
+        "服务条款中的退款",
+        "更新202612",
+        "新2026121",
+        "节点倍率扣费机制"
+      ]
+    },
+    {
+      "page": "articles/china-mobile-campus-net-tizi/index.html",
+      "title": "中国移动家宽与高校校园网接入注意：NAT 类型、端口封锁与双协议备选 | 梯子大全2027",
+      "rawRatePct": 10.53,
+      "substantiveRatePct": 1.49,
+      "sampleSubHits": [
+        "主关键词移动宽带",
+        "更新202612",
+        "新2026121",
+        "移动家宽与校园网",
+        "基于udp的传输",
+        "浪网一百一十九元"
+      ]
+    },
+    {
+      "page": "articles/china-telecom-network-tizi-tips/index.html",
+      "title": "中国电信国际出口特征科普：为什么电信用户更需要关注 IEPL/BGP 入口质量 | 梯子大全2027",
+      "rawRatePct": 10.79,
+      "substantiveRatePct": 2.71,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "普通民用国际骨干",
+        "民用国际骨干出口",
+        "丢包因此电信宽带",
+        "中国电信家庭宽带"
+      ]
+    },
+    {
+      "page": "articles/china-unicom-network-tizi-tips/index.html",
+      "title": "中国联通用户选梯子特点分析：北方/南方路由差异与低成本月付验证策略 | 梯子大全2027",
+      "rawRatePct": 6.6,
+      "substantiveRatePct": 1.68,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "最稳妥的做法是先",
+        "中国联通家庭宽带",
+        "跑一个完整自然月",
+        "在自己所在城市的"
+      ]
+    },
+    {
+      "page": "articles/clash-custom-rules-syntax-guide/index.html",
+      "title": "看懂 Clash YAML 分流语法：DOMAIN-SUFFIX、IP-CIDR 与 MATCH 兜底顺序 | 梯子大全2027",
+      "rawRatePct": 3.13,
+      "substantiveRatePct": 1.58,
+      "sampleSubHits": [
+        "domainsu",
+        "omainsuf",
+        "mainsuff",
+        "ainsuffi",
+        "insuffix",
+        "nsuffixi"
+      ]
+    },
+    {
+      "page": "articles/clash-mi-lightweight-client-guide/index.html",
+      "title": "Clash Mi 轻量级客户端适配指南：多平台界面统一与快速订阅切换 | 梯子大全2027",
+      "rawRatePct": 9,
+      "substantiveRatePct": 2.85,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "保持规则分流模式",
+        "规则分流模式即可",
+        "则分流模式即可兼",
+        "分流模式即可兼顾"
+      ]
+    },
+    {
+      "page": "articles/clash-tun-mode-and-routing-rules/index.html",
+      "title": "系统代理 vs TUN 虚拟网卡模式：什么时候必须开 TUN？分流省流指南 | 梯子大全2027",
+      "rawRatePct": 2.79,
+      "substantiveRatePct": 1.42,
+      "sampleSubHits": [
+        "系统代理vstu",
+        "统代理vstun",
+        "代理vstun虚",
+        "理vstun虚拟",
+        "vstun虚拟网",
+        "stun虚拟网卡"
+      ]
+    },
+    {
+      "page": "articles/clash-verge-rev-setup-guide/index.html",
+      "title": "Clash Verge Rev 2027 配置全指南：Mihomo 内核订阅导入与规则分流 | 梯子大全2027",
+      "rawRatePct": 7.58,
+      "substantiveRatePct": 4.14,
+      "sampleSubHits": [
+        "订阅导入与规则分",
+        "阅导入与规则分流",
+        "与规则分流art",
+        "教程更新2026",
+        "程更新20261",
+        "更新202612"
+      ]
+    },
+    {
+      "page": "articles/clash-verge-service-mode-fix/index.html",
+      "title": "Clash Verge Rev 服务模式安装失败或开机端口占用 7897 的修复步骤 | 梯子大全2027",
+      "rawRatePct": 4.42,
+      "substantiveRatePct": 1.68,
+      "sampleSubHits": [
+        "服务模式安装失败",
+        "修复更新2026",
+        "复更新20261",
+        "更新202612",
+        "新2026121",
+        "7897端口占用"
+      ]
+    },
+    {
+      "page": "articles/cli-git-pip-npm-proxy-setup/index.html",
+      "title": "命令行开发必备：Git、npm、pip 与 Docker 守护进程如何正确走本地代理 | 梯子大全2027",
+      "rawRatePct": 5.12,
+      "substantiveRatePct": 3.03,
+      "sampleSubHits": [
+        "gitnpmpi",
+        "itnpmpip",
+        "tnpmpip与",
+        "主关键词git与",
+        "python终端",
+        "终端代理配置更新"
+      ]
+    },
+    {
+      "page": "articles/cloudflare-warp-limitations-explained/index.html",
+      "title": "Cloudflare WARP 免费客户端能否替代日常科学上网梯子？适用边界与限制说明 | 梯子大全2027",
+      "rawRatePct": 7.34,
+      "substantiveRatePct": 2.48,
+      "sampleSubHits": [
+        "库cloudfl",
+        "cloudfla",
+        "loudflar",
+        "oudflare",
+        "udflarew",
+        "dflarewa"
+      ]
+    },
+    {
+      "page": "articles/commercial-vpn-pricing-model-vs-tizi/index.html",
+      "title": "海外主流付费 VPN 按月/两年订阅制与国内机场按流量梯度计费差异 | 梯子大全2027",
+      "rawRatePct": 2.95,
+      "substantiveRatePct": 0.73,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "维度海外商业vp",
+        "度海外商业vpn",
+        "宽带运营商电信联",
+        "带运营商电信联通"
+      ]
+    },
+    {
+      "page": "articles/concurrent-ip-triggers-and-prevention/index.html",
+      "title": "开着手机 5G 又开家里电脑 Wi-Fi 会算超设备数吗？不同计费面板对 IP 的判定逻辑 | 梯子大全2027",
+      "rawRatePct": 4.86,
+      "substantiveRatePct": 2.12,
+      "sampleSubHits": [
+        "家里电脑wifi",
+        "多设备同时在线触",
+        "设备同时在线触发",
+        "更新202612",
+        "新2026121",
+        "电脑连家里wif"
+      ]
+    },
+    {
+      "page": "articles/cost-per-gb-ranking-78-plans/index.html",
+      "title": "全站 78 档套餐单 GB 成本测算：哪些套餐突破 ¥0.11/GB 性价比线？ | 梯子大全2027",
+      "rawRatePct": 13.51,
+      "substantiveRatePct": 2.73,
+      "sampleSubHits": [
+        "78档套餐单gb",
+        "8档套餐单gb成",
+        "档套餐单gb成本",
+        "套餐单gb成本测",
+        "餐单gb成本测算",
+        "单gb成本排行榜"
+      ]
+    },
+    {
+      "page": "articles/dalaoyun-2027-review/index.html",
+      "title": "大佬云 2027 品牌解析：7 档月付年付买断与 IEPL/IPLC 参数拆解 | 梯子大全2027",
+      "rawRatePct": 12.36,
+      "substantiveRatePct": 3.46,
+      "sampleSubHits": [
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121",
+        "榜单中永久固定第"
+      ]
+    },
+    {
+      "page": "articles/dalaoyun-vs-liulianyun/index.html",
+      "title": "600GB 与 750GB 高阶大战：大佬云御云对比榴莲云榴莲王 | 梯子大全2027",
+      "rawRatePct": 11.5,
+      "substantiveRatePct": 2.18,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "吉字节约0133",
+        "0143gb尊享",
+        "143gb尊享包",
+        "0143gb单位"
+      ]
+    },
+    {
+      "page": "articles/dalaoyun-vs-yunjiexian/index.html",
+      "title": "固定第 2 名对阵第 3 名：大佬云 7 档扩展性与云界线极简双档适用人群差异 | 梯子大全2027",
+      "rawRatePct": 16.32,
+      "substantiveRatePct": 4.18,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "代表了两种截然相",
+        "表了两种截然相反",
+        "了两种截然相反的",
+        "两种截然相反的产"
+      ]
+    },
+    {
+      "page": "articles/desktop-vpn-vs-clash-verge/index.html",
+      "title": "Windows/Mac 安装传统 VPN 客户端与 Clash Verge Rev 日常办公对比 | 梯子大全2027",
+      "rawRatePct": 5.62,
+      "substantiveRatePct": 1.93,
+      "sampleSubHits": [
+        "对比更新2026",
+        "比更新20261",
+        "更新202612",
+        "新2026121",
+        "传统商业vpn客",
+        "统商业vpn客户"
+      ]
+    },
+    {
+      "page": "articles/dns-leak-prevention-fakeip-guide/index.html",
+      "title": "代理客户端 DNS 泄漏检测与 Fake-IP vs Redir-Host 模式选择解析 | 梯子大全2027",
+      "rawRatePct": 2.95,
+      "substantiveRatePct": 1.57,
+      "sampleSubHits": [
+        "代理客户端dns",
+        "客户端dns泄漏",
+        "dns泄漏检测与",
+        "与fakeipv",
+        "fakeipvs",
+        "akeipvsr"
+      ]
+    },
+    {
+      "page": "articles/dual-protocol-tizi-benefits/index.html",
+      "title": "极连云、浪网、灵动云支持 VLESS+Trojan 双协议：哪些设备真正用得上？ | 梯子大全2027",
+      "rawRatePct": 15.2,
+      "substantiveRatePct": 2.92,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "在202612归",
+        "202612归档",
+        "的20家现役品牌",
+        "20家现役品牌中"
+      ]
+    },
+    {
+      "page": "articles/enterprise-sdwan-vs-personal-proxy/index.html",
+      "title": "外贸公司申请合规国际专线（SD-WAN）与个人代理机场的法规及定位边界 | 梯子大全2027",
+      "rawRatePct": 1.6,
+      "substantiveRatePct": 0.59,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "的二十家现役品牌",
+        "持牌基础电信运营",
+        "牌基础电信运营商",
+        "经过来历不明的第"
+      ]
+    },
+    {
+      "page": "articles/evidence-vs-marketing-claims-table/index.html",
+      "title": "如何阅读一篇靠谱的机场评测？把“绝对稳定”等空话还原成可核查的参数项 | 梯子大全2027",
+      "rawRatePct": 4.39,
+      "substantiveRatePct": 0.87,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "202612归档",
+        "02612归档价",
+        "2612归档价目",
+        "四档不限时流量包"
+      ]
+    },
+    {
+      "page": "articles/feiv-2027-review/index.html",
+      "title": "飞V 2027 套餐解构：380GB/800GB 月付与 130GB 不限时包评估 | 梯子大全2027",
+      "rawRatePct": 4.6,
+      "substantiveRatePct": 1.36,
+      "sampleSubHits": [
+        "关键词飞v评测2",
+        "键词飞v评测20",
+        "词飞v评测202",
+        "飞v评测2027",
+        "评测2027更新",
+        "27更新2026"
+      ]
+    },
+    {
+      "page": "articles/feiv-vs-muguangjiasu/index.html",
+      "title": "飞V（IEPL/BGP 最高 800GB）对比暮光加速（IPLC/BGP 标准 300GB） | 梯子大全2027",
+      "rawRatePct": 6.86,
+      "substantiveRatePct": 1.43,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "的五十元三百八十",
+        "百一十九元一百五",
+        "一十九元一百五十",
+        "元一百五十吉字节"
+      ]
+    },
+    {
+      "page": "articles/feiv-vs-yinxingren/index.html",
+      "title": "中大流量与买断组合比对：飞V 380GB（¥50）vs 隐形人 360GB（¥48） | 梯子大全2027",
+      "rawRatePct": 11.82,
+      "substantiveRatePct": 2.13,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "第1020名梯队",
+        "01320133",
+        "1320133g",
+        "320133gb"
+      ]
+    },
+    {
+      "page": "articles/first-time-tizi-buyer-roadmap/index.html",
+      "title": "完全新手第一次选梯子从哪步开始？品牌、客户端、预算与规则四步图谱 | 梯子大全2027",
+      "rawRatePct": 3.27,
+      "substantiveRatePct": 1.13,
+      "sampleSubHits": [
+        "8主关键词202",
+        "主关键词2027",
+        "关键词2027新",
+        "键词2027新手",
+        "指南更新2026",
+        "南更新20261"
+      ]
+    },
+    {
+      "page": "articles/flclash-cross-platform-guide/index.html",
+      "title": "FlClash 跨平台安装与 Mihomo 配置教程：Windows 与 Android 同步上手 | 梯子大全2027",
+      "rawRatePct": 4.1,
+      "substantiveRatePct": 0.48,
+      "sampleSubHits": [
+        "教程更新2026",
+        "程更新20261",
+        "更新202612",
+        "新2026121",
+        "依据202612",
+        "抢占本地回环监听"
+      ]
+    },
+    {
+      "page": "articles/free-vpn-and-ultra-cheap-risks/index.html",
+      "title": "免费 VPN 与超低价机场有哪些隐私安全边界？为什么不宜用来登录核心账号 | 梯子大全2027",
+      "rawRatePct": 1.92,
+      "substantiveRatePct": 0.53,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "普通https网",
+        "通https网页",
+        "付费商业机场同样",
+        "配合客户端规则分"
+      ]
+    },
+    {
+      "page": "articles/game-booster-vs-tizi-airport/index.html",
+      "title": "游戏加速器与科学上网梯子能互相替代吗？合规范围与路由调度差异 | 梯子大全2027",
+      "rawRatePct": 3.75,
+      "substantiveRatePct": 1.12,
+      "sampleSubHits": [
+        "加速器与科学上网",
+        "差异art119",
+        "区别更新2026",
+        "别更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/gaming-store-download-routing-guide/index.html",
+      "title": "Steam/PSN/Switch 商店加速与大包直连分流：防止游戏下载吸干机场流量 | 梯子大全2027",
+      "rawRatePct": 9.27,
+      "substantiveRatePct": 3.12,
+      "sampleSubHits": [
+        "steampsn",
+        "teampsns",
+        "eampsnsw",
+        "ampsnswi",
+        "mpsnswit",
+        "psnswitc"
+      ]
+    },
+    {
+      "page": "articles/geoip-mismatch-and-youtube-region/index.html",
+      "title": "节点名字写香港但 YouTube 显示在新加坡或日本？IP 广播库更新延迟解析 | 梯子大全2027",
+      "rawRatePct": 4.41,
+      "substantiveRatePct": 1.93,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "或google却",
+        "绝大多数情况并非",
+        "公网ipv4地址",
+        "ipv4地址早已"
+      ]
+    },
+    {
+      "page": "articles/geosite-geoip-rule-maintenance/index.html",
+      "title": "为什么国内网站突然变慢或走代理？定期更新 GeoSite/GeoIP 规则库教程 | 梯子大全2027",
+      "rawRatePct": 4.41,
+      "substantiveRatePct": 2.58,
+      "sampleSubHits": [
+        "定期更新geos",
+        "期更新geosi",
+        "更新geosit",
+        "新geosite",
+        "geositeg",
+        "eositege"
+      ]
+    },
+    {
+      "page": "articles/guangnianti-2027-review/index.html",
+      "title": "光年梯 2027 深度档案：¥18/110GB 入门与 ¥89 年付 50GB/月分析 | 梯子大全2027",
+      "rawRatePct": 5.46,
+      "substantiveRatePct": 1.53,
+      "sampleSubHits": [
+        "分析art021",
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/guangnianti-vs-bianyuanjiedian/index.html",
+      "title": "入门专线对比：光年梯 ¥18/110GB（GNT80）vs 边缘节点 ¥22/120GB（xk808） | 梯子大全2027",
+      "rawRatePct": 6.06,
+      "substantiveRatePct": 1.57,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "二十二元一百二十",
+        "元一百二十吉字节",
+        "折合每吉字节约0",
+        "合每吉字节约01"
+      ]
+    },
+    {
+      "page": "articles/guangsuyun-2027-review/index.html",
+      "title": "光速云 2027 综合解读：独立官网入口核验与 ¥18/¥28 月付结构 | 梯子大全2027",
+      "rawRatePct": 11.83,
+      "substantiveRatePct": 2.37,
+      "sampleSubHits": [
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121",
+        "现役二十家品牌里"
+      ]
+    },
+    {
+      "page": "articles/guangsuyun-vs-guangnianti/index.html",
+      "title": "同为 ¥18 月付入门：光速云 100GB 对比光年梯 110GB 与年付差距 | 梯子大全2027",
+      "rawRatePct": 13.17,
+      "substantiveRatePct": 2.02,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "单价0140gb",
+        "多出10gb且年",
+        "出10gb且年付",
+        "全库唯一附带独立"
+      ]
+    },
+    {
+      "page": "articles/guangsuyun-vs-sujie/index.html",
+      "title": "均提供 200GB 上下与年付特惠：光速云 AMM 对比速界 sujie888 | 梯子大全2027",
+      "rawRatePct": 6.07,
+      "substantiveRatePct": 1.64,
+      "sampleSubHits": [
+        "界更新20261",
+        "更新202612",
+        "新2026121",
+        "放在同一个天平上",
+        "小时的1080p",
+        "的1080p高清"
+      ]
+    },
+    {
+      "page": "articles/heavy-onetime-packs-400gb-1000gb/index.html",
+      "title": "大容量不清零需求选型：环球灵活包 400GB（¥299）与环球海量包 1000GB（¥688） | 梯子大全2027",
+      "rawRatePct": 13.31,
+      "substantiveRatePct": 3.23,
+      "sampleSubHits": [
+        "包更新20261",
+        "更新202612",
+        "新2026121",
+        "全站20家现役品",
+        "站20家现役品牌",
+        "20家现役品牌中"
+      ]
+    },
+    {
+      "page": "articles/hiddify-one-click-setup-guide/index.html",
+      "title": "Hiddify 全平台中文配置手册：一键导入订阅、分流开关与常见报错 | 梯子大全2027",
+      "rawRatePct": 10.44,
+      "substantiveRatePct": 4.4,
+      "sampleSubHits": [
+        "一键导入订阅分流",
+        "指南更新2026",
+        "南更新20261",
+        "更新202612",
+        "新2026121",
+        "界面覆盖桌面与手"
+      ]
+    },
+    {
+      "page": "articles/high-bandwidth-tizi-2027/index.html",
+      "title": "每月 500GB–1200GB 大流量梯子横评：环球极客、榴莲王与飞V高端 | 梯子大全2027",
+      "rawRatePct": 3.91,
+      "substantiveRatePct": 1.25,
+      "sampleSubHits": [
+        "关键词大流量机场",
+        "键词大流量机场推",
+        "词大流量机场推荐",
+        "大流量机场推荐2",
+        "流量机场推荐20",
+        "量机场推荐202"
+      ]
+    },
+    {
+      "page": "articles/hk-jp-sg-us-node-region-guide/index.html",
+      "title": "香港、日本、新加坡、美国与冷门地区节点各自的地理延迟与常见用途 | 梯子大全2027",
+      "rawRatePct": 2.38,
+      "substantiveRatePct": 1.45,
+      "sampleSubHits": [
+        "香港日本新加坡美",
+        "港日本新加坡美国",
+        "日本新加坡美国与",
+        "日本新加坡美国节",
+        "本新加坡美国节点",
+        "更新202612"
+      ]
+    },
+    {
+      "page": "articles/home-openwrt-router-tizi-guide/index.html",
+      "title": "客厅软路由全家共享梯子怎么选套餐？300GB–1200GB 容量与并发建议 | 梯子大全2027",
+      "rawRatePct": 8.98,
+      "substantiveRatePct": 2.07,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "手机电脑与电视盒",
+        "机电脑与电视盒子",
+        "务必开启本地规则",
+        "必开启本地规则分"
+      ]
+    },
+    {
+      "page": "articles/huanqiuti-2027-review/index.html",
+      "title": "环球梯 2027 深度档案：10 档现售套餐、HQ66 折扣与专线架构解析 | 梯子大全2027",
+      "rawRatePct": 10.89,
+      "substantiveRatePct": 3.02,
+      "sampleSubHits": [
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121",
+        "九十六元年付学生"
+      ]
+    },
+    {
+      "page": "articles/huanqiuti-five-monthly-tiers/index.html",
+      "title": "110GB 到 1200GB：环球梯五档月付梯度哪一档最契合你的月消耗？ | 梯子大全2027",
+      "rawRatePct": 6.88,
+      "substantiveRatePct": 3.05,
+      "sampleSubHits": [
+        "选择指南更新20",
+        "择指南更新202",
+        "指南更新2026",
+        "南更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/huanqiuti-hq66-coupon-tutorial/index.html",
+      "title": "环球梯 HQ66 优惠码使用全流程：参数校验与月付/年付结算注意 | 梯子大全2027",
+      "rawRatePct": 6.79,
+      "substantiveRatePct": 2.22,
+      "sampleSubHits": [
+        "教程更新2026",
+        "程更新20261",
+        "更新202612",
+        "新2026121",
+        "实际减免比例是否",
+        "承担着完全不同的"
+      ]
+    },
+    {
+      "page": "articles/huanqiuti-onetime-packs-guide/index.html",
+      "title": "从 ¥39 到 ¥688：环球梯四档一次性不限时流量包该如何精准选型 | 梯子大全2027",
+      "rawRatePct": 12.58,
+      "substantiveRatePct": 3.04,
+      "sampleSubHits": [
+        "略更新20261",
+        "更新202612",
+        "新2026121",
+        "四档不限时流量包",
+        "不限时流量包全维",
+        "huanqiut"
+      ]
+    },
+    {
+      "page": "articles/huanqiuti-student-plan-guide/index.html",
+      "title": "环球学生套餐 ¥96/年深入拆解：月均 ¥8.00 适合哪些高校与科研场景？ | 梯子大全2027",
+      "rawRatePct": 1.59,
+      "substantiveRatePct": 0.19,
+      "sampleSubHits": [
+        "解析更新2026",
+        "析更新20261",
+        "更新202612",
+        "新2026121",
+        "高校开源镜像站点"
+      ]
+    },
+    {
+      "page": "articles/huanqiuti-vs-dalaoyun/index.html",
+      "title": "榜首双雄对比：环球梯（10档）vs 大佬云（7档）单价、优惠码与买断包差异 | 梯子大全2027",
+      "rawRatePct": 5.38,
+      "substantiveRatePct": 1.26,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "常规月付九十六元",
+        "年付活动包96元",
+        "进阶五十二元四百",
+        "阶五十二元四百二"
+      ]
+    },
+    {
+      "page": "articles/huanqiuti-vs-shandianshu/index.html",
+      "title": "为什么榜首选环球梯而不是闪电鼠？全梯度覆盖与单 GB 账目比较 | 梯子大全2027",
+      "rawRatePct": 13.63,
+      "substantiveRatePct": 3.3,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "低至010701",
+        "第46名中坚梯队",
+        "价低至约0107",
+        "至约010701"
+      ]
+    },
+    {
+      "page": "articles/huanqiuti-vs-shanyue/index.html",
+      "title": "年付大弹性对比：环球梯学生/不限时包 vs 闪跃跃迁 1TB 全年总量 | 梯子大全2027",
+      "rawRatePct": 16.36,
+      "substantiveRatePct": 4.44,
+      "sampleSubHits": [
+        "vs闪跃跃迁1t",
+        "s闪跃跃迁1tb",
+        "跃迁1tb全年总",
+        "迁1tb全年总量",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/huanqiuti-vs-yunjiexian/index.html",
+      "title": "月付 ¥19 对比 ¥22：环球梯轻享与云界线 150GB 入门选购分析 | 梯子大全2027",
+      "rawRatePct": 13.39,
+      "substantiveRatePct": 3.02,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "与4档不限时买断",
+        "4档不限时买断包",
+        "月全年720gb",
+        "全年720gb年"
+      ]
+    },
+    {
+      "page": "articles/hysteria2-quic-protocol-explained/index.html",
+      "title": "Hysteria 2 与传统 TCP 代理对比：UDP/QUIC 拥塞控制与运营商 QoS 限制 | 梯子大全2027",
+      "rawRatePct": 6.91,
+      "substantiveRatePct": 2.05,
+      "sampleSubHits": [
+        "比udpquic",
+        "pquic拥塞控",
+        "quic拥塞控制",
+        "制与运营商qos",
+        "与运营商qos限",
+        "关键词hyste"
+      ]
+    },
+    {
+      "page": "articles/identify-outdated-plan-snapshots/index.html",
+      "title": "网传旧版低价入门快照为何多已停售？核验现售参考口径与结账页的方法 | 梯子大全2027",
+      "rawRatePct": 8.25,
+      "substantiveRatePct": 2.55,
+      "sampleSubHits": [
+        "识别更新2026",
+        "别更新20261",
+        "更新202612",
+        "新2026121",
+        "以2026年12",
+        "2026年12月"
+      ]
+    },
+    {
+      "page": "articles/iepl-vs-iplc-vs-bgp-explained/index.html",
+      "title": "IEPL、IPLC 与 BGP 多线到底差在哪？机场线路术语客观边界科普 | 梯子大全2027",
+      "rawRatePct": 3.86,
+      "substantiveRatePct": 1.2,
+      "sampleSubHits": [
+        "区别更新2026",
+        "别更新20261",
+        "更新202612",
+        "新2026121",
+        "入口的最后一公里",
+        "到境外落地服务器"
+      ]
+    },
+    {
+      "page": "articles/ios-ipad-multi-device-tizi/index.html",
+      "title": "iPhone 与 iPad 双端共用机场注意事项：设备数风控与省电设置 | 梯子大全2027",
+      "rawRatePct": 6.71,
+      "substantiveRatePct": 3.45,
+      "sampleSubHits": [
+        "iphone与i",
+        "phone与ip",
+        "hone与ipa",
+        "one与ipad",
+        "设置art065",
+        "选择更新2026"
+      ]
+    },
+    {
+      "page": "articles/ios-network-switch-reconnect-tips/index.html",
+      "title": "iPhone 从 Wi-Fi 切到 5G 后代理卡死？Shadowrocket 与 Stash 保活设置 | 梯子大全2027",
+      "rawRatePct": 5.46,
+      "substantiveRatePct": 2.5,
+      "sampleSubHits": [
+        "从wifi切到5",
+        "wifi切到5g",
+        "ifi切到5g后",
+        "切换wifi和5",
+        "换wifi和5g",
+        "优化更新2026"
+      ]
+    },
+    {
+      "page": "articles/iphone-network-extension-vpn-explained/index.html",
+      "title": "iOS NetworkExtension 框架科普：为什么小火箭也会在状态栏显示 VPN 图标 | 梯子大全2027",
+      "rawRatePct": 6.19,
+      "substantiveRatePct": 2.89,
+      "sampleSubHits": [
+        "networke",
+        "etworkex",
+        "tworkext",
+        "workexte",
+        "orkexten",
+        "rkextens"
+      ]
+    },
+    {
+      "page": "articles/ipv6-leak-and-dual-stack-fix/index.html",
+      "title": "开启代理后部分网站走 IPv6 导致分流失效或定位暴露？双栈 DNS 处理方案 | 梯子大全2027",
+      "rawRatePct": 1.51,
+      "substantiveRatePct": 0.99,
+      "sampleSubHits": [
+        "排查更新2026",
+        "查更新20261",
+        "更新202612",
+        "新2026121",
+        "双栈竞速回退机制",
+        "虚拟网卡全链路接"
+      ]
+    },
+    {
+      "page": "articles/jilianyun-2027-review/index.html",
+      "title": "极连云 2027 品牌剖析：¥9.9 轻量月付与 Trojan+VLESS 双协议价值 | 梯子大全2027",
+      "rawRatePct": 12.07,
+      "substantiveRatePct": 2.6,
+      "sampleSubHits": [
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121",
+        "十元以内月付门槛"
+      ]
+    },
+    {
+      "page": "articles/jilianyun-vs-guangsuyun/index.html",
+      "title": "固定第 8 名对比第 9 名：¥9.9 双协议轻量 vs ¥18 附独立官网入门 | 梯子大全2027",
+      "rawRatePct": 6.34,
+      "substantiveRatePct": 0.98,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "2027梯子大全",
+        "用户一核心规格与",
+        "0140gb年付",
+        "以官方结算页面最"
+      ]
+    },
+    {
+      "page": "articles/jilianyun-vs-lingdongyun/index.html",
+      "title": "双协议 VLESS+Trojan 品牌对比：极连云纯月付对阵灵动云全周期 | 梯子大全2027",
+      "rawRatePct": 15.01,
+      "substantiveRatePct": 2.67,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "现代桌面客户端如",
+        "专线品牌入门月付",
+        "线品牌入门月付门",
+        "品牌入门月付门槛"
+      ]
+    },
+    {
+      "page": "articles/karing-proxy-client-guide/index.html",
+      "title": "Karing 代理工具上手教程：基于 sing-box 核心的规则路由与节点测速 | 梯子大全2027",
+      "rawRatePct": 7.7,
+      "substantiveRatePct": 3.28,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "二进制规则集低内",
+        "进制规则集低内存",
+        "支持直接导入服务",
+        "持直接导入服务商"
+      ]
+    },
+    {
+      "page": "articles/kexinyun-2027-review/index.html",
+      "title": "可信云 2027 档案分析：基础 150GB 月付与 kxy80 优惠口径说明 | 梯子大全2027",
+      "rawRatePct": 9.66,
+      "substantiveRatePct": 2.19,
+      "sampleSubHits": [
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121",
+        "0167gb标准"
+      ]
+    },
+    {
+      "page": "articles/kexinyun-vs-bianyuanjiedian/index.html",
+      "title": "双档极简专线对比：可信云 150GB（¥25）vs 边缘节点 120GB（¥22） | 梯子大全2027",
+      "rawRatePct": 13.98,
+      "substantiveRatePct": 4.17,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "全库二十家品牌里",
+        "按202612归",
+        "202612归档",
+        "02612归档标"
+      ]
+    },
+    {
+      "page": "articles/kexinyun-vs-tiziyun/index.html",
+      "title": "kxy80 折扣双档对比梯子云 ¥89 年付保活与 120GB 不限时应急包 | 梯子大全2027",
+      "rawRatePct": 6.15,
+      "substantiveRatePct": 1.38,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "十九元一百二十吉",
+        "九元一百二十吉字",
+        "元一百二十吉字节",
+        "至一百五十吉字节"
+      ]
+    },
+    {
+      "page": "articles/kuaili-2027-review/index.html",
+      "title": "快狸 2027 单档年付剖析：30~50GB/月弹性口径与下限成本折算 | 梯子大全2027",
+      "rawRatePct": 4.01,
+      "substantiveRatePct": 1.33,
+      "sampleSubHits": [
+        "关键词快狸评测2",
+        "键词快狸评测20",
+        "词快狸评测202",
+        "快狸评测2027",
+        "评测2027更新",
+        "27更新2026"
+      ]
+    },
+    {
+      "page": "articles/kuaili-vs-tiziyun/index.html",
+      "title": "轻量年付专线抉择：快狸 ¥120 弹性下限对比梯子云 ¥89 保活 | 梯子大全2027",
+      "rawRatePct": 13.03,
+      "substantiveRatePct": 3.07,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "第14名与快狸第",
+        "14名与快狸第1",
+        "全年720gb折",
+        "年720gb折合"
+      ]
+    },
+    {
+      "page": "articles/lan-proxy-for-consoles-guide/index.html",
+      "title": "开启 Allow LAN 让局域网内的 Switch、PS5 或苹果电视走电脑代理教程 | 梯子大全2027",
+      "rawRatePct": 1.83,
+      "substantiveRatePct": 1.3,
+      "sampleSubHits": [
+        "开启allowl",
+        "启allowla",
+        "allowlan",
+        "llowlan让",
+        "的switchp",
+        "switchps"
+      ]
+    },
+    {
+      "page": "articles/langwang-2027-review/index.html",
+      "title": "浪网 2027 深度解读：BGP 多线、VLESS+Trojan 双协议与 80GB 年付 | 梯子大全2027",
+      "rawRatePct": 6.54,
+      "substantiveRatePct": 1.49,
+      "sampleSubHits": [
+        "浪网2027深度",
+        "关键词浪网评测2",
+        "键词浪网评测20",
+        "词浪网评测202",
+        "浪网评测2027",
+        "评测2027更新"
+      ]
+    },
+    {
+      "page": "articles/latency-jitter-packet-loss-guide/index.html",
+      "title": "不能只看 Ping 值：网速之外的网络抖动（Jitter）与丢包率对体验的影响 | 梯子大全2027",
+      "rawRatePct": 3.59,
+      "substantiveRatePct": 1.88,
+      "sampleSubHits": [
+        "的网络抖动jit",
+        "网络抖动jitt",
+        "络抖动jitte",
+        "抖动jitter",
+        "动jitter与",
+        "jitter与丢"
+      ]
+    },
+    {
+      "page": "articles/lingdongyun-2027-review/index.html",
+      "title": "灵动云 2027 档案解读：双协议兼容、¥99 全年弹性与 ¥199 不限时包 | 梯子大全2027",
+      "rawRatePct": 5.74,
+      "substantiveRatePct": 1.62,
+      "sampleSubHits": [
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121",
+        "一的不限时买断包"
+      ]
+    },
+    {
+      "page": "articles/linux-desktop-and-cli-proxy/index.html",
+      "title": "Ubuntu/Arch Linux 桌面与无头服务器配置 Clash Meta / sing-box 指南 | 梯子大全2027",
+      "rawRatePct": 6.69,
+      "substantiveRatePct": 2.27,
+      "sampleSubHits": [
+        "ubuntuar",
+        "buntuarc",
+        "untuarch",
+        "桌面与无头服务器",
+        "代理更新2026",
+        "理更新20261"
+      ]
+    },
+    {
+      "page": "articles/liulianyun-2027-review/index.html",
+      "title": "榴莲云 2027 套餐解读：140GB 到 750GB 榴莲王的梯次性价比 | 梯子大全2027",
+      "rawRatePct": 12.23,
+      "substantiveRatePct": 1.72,
+      "sampleSubHits": [
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121",
+        "中持久化锁定第5"
+      ]
+    },
+    {
+      "page": "articles/liulianyun-vs-shandianshu/index.html",
+      "title": "4-6 梯队内部对照：榴莲云（5 档含 750GB）对比闪电鼠（4 档含 500GB） | 梯子大全2027",
+      "rawRatePct": 14.1,
+      "substantiveRatePct": 3.12,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "第46名持久化锁",
+        "46名持久化锁定",
+        "第46名中坚梯队",
+        "46名中坚梯队中"
+      ]
+    },
+    {
+      "page": "articles/local-socks5-port-security-guide/index.html",
+      "title": "关闭允许局域网连接（Allow LAN）还是开启密码鉴权？本地代理端口安全习惯 | 梯子大全2027",
+      "rawRatePct": 5.11,
+      "substantiveRatePct": 2.84,
+      "sampleSubHits": [
+        "关闭允许局域网连",
+        "闭允许局域网连接",
+        "允许局域网连接a",
+        "许局域网连接al",
+        "局域网连接all",
+        "域网连接allo"
+      ]
+    },
+    {
+      "page": "articles/long-term-subscription-risk-control/index.html",
+      "title": "为什么不建议一次性预付三年甚至永久套餐？订阅周期的风控平衡原则 | 梯子大全2027",
+      "rawRatePct": 3.29,
+      "substantiveRatePct": 1.75,
+      "sampleSubHits": [
+        "三年甚至永久套餐",
+        "制更新20261",
+        "更新202612",
+        "新2026121",
+        "跨境物理专线带宽",
+        "拆解不同订阅周期"
+      ]
+    },
+    {
+      "page": "articles/macos-developer-tizi-guide/index.html",
+      "title": "macOS 开发者出海网络配置：GitHub/Homebrew/Docker 流量估算与选型 | 梯子大全2027",
+      "rawRatePct": 8.24,
+      "substantiveRatePct": 3.6,
+      "sampleSubHits": [
+        "homebrew",
+        "更新202612",
+        "新2026121",
+        "更新homebr",
+        "新homebre",
+        "开启虚拟网卡接管"
+      ]
+    },
+    {
+      "page": "articles/macos-network-location-proxy/index.html",
+      "title": "macOS 下终端命令行（curl/git/brew）不走代理怎么办？环境变量设置法 | 梯子大全2027",
+      "rawRatePct": 5.12,
+      "substantiveRatePct": 3.65,
+      "sampleSubHits": [
+        "终端命令行cur",
+        "端命令行curl",
+        "命令行curlg",
+        "令行curlgi",
+        "行curlgit",
+        "lgitbrew"
+      ]
+    },
+    {
+      "page": "articles/macos-upgrade-tun-helper-reinstall/index.html",
+      "title": "macOS 大版本升级后 Clash Verge Rev 虚拟网卡打不开？重新授权 Helper 流程 | 梯子大全2027",
+      "rawRatePct": 6.95,
+      "substantiveRatePct": 2.3,
+      "sampleSubHits": [
+        "授权helper",
+        "升级后tun权限",
+        "失效更新2026",
+        "效更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/migrate-from-legacy-ss-to-vless/index.html",
+      "title": "告别停止维护的老客户端与旧协议：2027 平滑升级至 Mihomo/sing-box 与 VLESS 清单 | 梯子大全2027",
+      "rawRatePct": 13.47,
+      "substantiveRatePct": 2.8,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "年前已停止维护的",
+        "前已停止维护的老",
+        "已停止维护的老旧",
+        "停止维护的老旧客"
+      ]
+    },
+    {
+      "page": "articles/mihomo-clash-meta-core-guide/index.html",
+      "title": "Clash Meta（Mihomo）核心演进解析：为什么旧版 Clash 读不出 VLESS？ | 梯子大全2027",
+      "rawRatePct": 13.43,
+      "substantiveRatePct": 2.56,
+      "sampleSubHits": [
+        "原理更新2026",
+        "理更新20261",
+        "更新202612",
+        "新2026121",
+        "导入现代机场订阅",
+        "节点列表一片空白"
+      ]
+    },
+    {
+      "page": "articles/mobile-proxy-battery-drain-fix/index.html",
+      "title": "挂着代理客户端手机发热掉电快？排查回环规则、DNS 频发与后台日志 | 梯子大全2027",
+      "rawRatePct": 4.86,
+      "substantiveRatePct": 1.24,
+      "sampleSubHits": [
+        "异常排查更新20",
+        "常排查更新202",
+        "排查更新2026",
+        "查更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/mobile-vpn-vs-proxy-clients/index.html",
+      "title": "手机端一键 VPN 软件 vs Shadowrocket/FlClash 自定义订阅客户端怎么选 | 梯子大全2027",
+      "rawRatePct": 6.23,
+      "substantiveRatePct": 1.21,
+      "sampleSubHits": [
+        "手机端一键vpn",
+        "手机vpn与代理",
+        "差异更新2026",
+        "异更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/monthly-reset-vs-annual-pool/index.html",
+      "title": "每月清零 60GB 与全年共享 70GB/1TB 有多大区别？波动用量群体必看 | 梯子大全2027",
+      "rawRatePct": 13.14,
+      "substantiveRatePct": 2.83,
+      "sampleSubHits": [
+        "量更新20261",
+        "更新202612",
+        "新2026121",
+        "720gb但单月",
+        "则在202612",
+        "在202612归"
+      ]
+    },
+    {
+      "page": "articles/monthly-trial-first-workflow/index.html",
+      "title": "为什么新机场永远建议先买最低月付？三步检验本地宽带适配度 | 梯子大全2027",
+      "rawRatePct": 12.18,
+      "substantiveRatePct": 4.02,
+      "sampleSubHits": [
+        "检验本地宽带适配",
+        "验本地宽带适配度",
+        "流更新20261",
+        "更新202612",
+        "新2026121",
+        "高度依赖用户所在"
+      ]
+    },
+    {
+      "page": "articles/mtu-size-and-tun-fragmentation/index.html",
+      "title": "TUN 模式下大包网页打不开但 Ping 得通？MTU 值调整与 MSS 钳制排查 | 梯子大全2027",
+      "rawRatePct": 4.59,
+      "substantiveRatePct": 1.67,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "开启虚拟网卡tu",
+        "启虚拟网卡tun",
+        "虚拟网卡tun模",
+        "拟网卡tun模式"
+      ]
+    },
+    {
+      "page": "articles/muguangjiasu-2027-review/index.html",
+      "title": "暮光加速 2027 档案梳理：标准 300GB 月付与全年 70GB 弹性总量区别 | 梯子大全2027",
+      "rawRatePct": 5.37,
+      "substantiveRatePct": 1.23,
+      "sampleSubHits": [
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121",
+        "百一十九元百五十"
+      ]
+    },
+    {
+      "page": "articles/muguangjiasu-vs-lingdongyun/index.html",
+      "title": "全年共用 70GB 弹性年包对决：暮光加速（¥109）vs 灵动云（¥99） | 梯子大全2027",
+      "rawRatePct": 12.65,
+      "substantiveRatePct": 1.17,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "在全站二十家核心",
+        "未配置公开优惠码",
+        "本地规则分流验证",
+        "确认稳定后再决定"
+      ]
+    },
+    {
+      "page": "articles/multi-provider-fallback-group/index.html",
+      "title": "在 Clash Verge Rev 中使用 proxy-providers 把主力与备用机场合并到一个策略组 | 梯子大全2027",
+      "rawRatePct": 3.18,
+      "substantiveRatePct": 1.35,
+      "sampleSubHits": [
+        "使用proxyp",
+        "用proxypr",
+        "proxypro",
+        "roxyprov",
+        "oxyprovi",
+        "xyprovid"
+      ]
+    },
+    {
+      "page": "articles/native-ip-vs-announced-ip/index.html",
+      "title": "什么是原生 IP、家宽 IP 与机房广播 IP？解锁流媒体和防风控的关键差别 | 梯子大全2027",
+      "rawRatePct": 2.41,
+      "substantiveRatePct": 1.58,
+      "sampleSubHits": [
+        "ip与机房广播i",
+        "p与机房广播ip",
+        "主关键词原生ip",
+        "原生ip与广播i",
+        "生ip与广播ip",
+        "ip与广播ip辨"
+      ]
+    },
+    {
+      "page": "articles/netflix-originals-only-explained/index.html",
+      "title": "为什么连上日本或美国节点后 Netflix 依然只显示自制剧集？非原生 IP 判定机制 | 梯子大全2027",
+      "rawRatePct": 6.42,
+      "substantiveRatePct": 1.08,
+      "sampleSubHits": [
+        "原因更新2026",
+        "因更新20261",
+        "更新202612",
+        "新2026121",
+        "自治域编号asn",
+        "平台自家出品的剧"
+      ]
+    },
+    {
+      "page": "articles/node-count-is-not-quality/index.html",
+      "title": "“100+ 节点”与“30 个精选节点”哪个更实用？识别凑数空节点与真实可用出口 | 梯子大全2027",
+      "rawRatePct": 4.29,
+      "substantiveRatePct": 0.82,
+      "sampleSubHits": [
+        "为什么不能仅靠节",
+        "什么不能仅靠节点",
+        "更新202612",
+        "新2026121",
+        "一台海外落地服务",
+        "台海外落地服务器"
+      ]
+    },
+    {
+      "page": "articles/node-timeout-and-url-test-explained/index.html",
+      "title": "客户端测延迟显示超时或 -1 怎么回事？TCP Ping 与 URL-Test 原理辨析 | 梯子大全2027",
+      "rawRatePct": 5.53,
+      "substantiveRatePct": 1.93,
+      "sampleSubHits": [
+        "ping与url",
+        "ing与urlt",
+        "ng与urlte",
+        "g与urltes",
+        "与urltest",
+        "urltest原"
+      ]
+    },
+    {
+      "page": "articles/normal-vs-abnormal-speed-fluctuation/index.html",
+      "title": "国际链路在晚高峰与节假日的合理速率波动范围 vs 异常停服故障怎么区分 | 梯子大全2027",
+      "rawRatePct": 6.14,
+      "substantiveRatePct": 2.7,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "2000至233",
+        "000至2330",
+        "每日200023",
+        "日2000233"
+      ]
+    },
+    {
+      "page": "articles/official-domain-vs-affiliate-entry/index.html",
+      "title": "为什么机场域名经常带有 Hash 和随机前缀？如何安全验证可信入口 | 梯子大全2027",
+      "rawRatePct": 6.69,
+      "substantiveRatePct": 3.43,
+      "sampleSubHits": [
+        "主关键词机场官网",
+        "关键词机场官网与",
+        "键词机场官网与推",
+        "词机场官网与推广",
+        "别更新20261",
+        "更新202612"
+      ]
+    },
+    {
+      "page": "articles/onetime-no-expiry-plans-guide/index.html",
+      "title": "不限时买断流量包怎么选？8 家支持不清零应急备份梯子全对照 | 梯子大全2027",
+      "rawRatePct": 5.29,
+      "substantiveRatePct": 2.3,
+      "sampleSubHits": [
+        "不限时买断流量包",
+        "关键词不限时流量",
+        "键词不限时流量包",
+        "词不限时流量包机",
+        "不限时流量包机场",
+        "限时流量包机场推"
+      ]
+    },
+    {
+      "page": "articles/openclash-openwrt-setup-guide/index.html",
+      "title": "OpenWrt 路由器 OpenClash 插件实战：切换到 Mihomo 内核与内存优化 | 梯子大全2027",
+      "rawRatePct": 11.33,
+      "substantiveRatePct": 2.89,
+      "sampleSubHits": [
+        "与内存优化art",
+        "内存优化art0",
+        "存优化art08",
+        "配置更新2026",
+        "置更新20261",
+        "更新202612"
+      ]
+    },
+    {
+      "page": "articles/outbound-vs-inbound-proxy-clarity/index.html",
+      "title": "区分“出境机场”与“回国加速器”：避免买错方向浪费全年套餐预算 | 梯子大全2027",
+      "rawRatePct": 2.97,
+      "substantiveRatePct": 1.26,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "香港日本新加坡或",
+        "港日本新加坡或欧",
+        "日本新加坡或欧美",
+        "的专用回国加速器"
+      ]
+    },
+    {
+      "page": "articles/over-100-cny-annual-plans/index.html",
+      "title": "¥109–¥134 进阶年付档对照：暮光 70GB、隐形人 80GB/月、浪网 80GB/月与闪跃 1TB | 梯子大全2027",
+      "rawRatePct": 13.37,
+      "substantiveRatePct": 3.54,
+      "sampleSubHits": [
+        "关键词100元以",
+        "对比更新2026",
+        "比更新20261",
+        "更新202612",
+        "新2026121",
+        "截然不同的两种计"
+      ]
+    },
+    {
+      "page": "articles/panel-traffic-sync-delay-explained/index.html",
+      "title": "机场后台面板显示的已用流量和客户端本地统计对不上？倍率与结算同步周期说明 | 梯子大全2027",
+      "rawRatePct": 8,
+      "substantiveRatePct": 1.92,
+      "sampleSubHits": [
+        "面板显示的已用流",
+        "板显示的已用流量",
+        "延迟更新2026",
+        "迟更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/payment-methods-and-privacy-notes/index.html",
+      "title": "购买海外网络服务时常见支付方式对比与尽量使用独立隔离邮箱注册原则 | 梯子大全2027",
+      "rawRatePct": 1.96,
+      "substantiveRatePct": 1.06,
+      "sampleSubHits": [
+        "使用独立隔离邮箱",
+        "更新202612",
+        "新2026121",
+        "无论采用哪种方式",
+        "需要特别提醒的是",
+        "真正稳妥的做法是"
+      ]
+    },
+    {
+      "page": "articles/peak-hour-speed-testing-methodology/index.html",
+      "title": "为什么白天跑满宽带晚高峰却卡顿？20:00–23:00 科学测速采样方法论 | 梯子大全2027",
+      "rawRatePct": 2.95,
+      "substantiveRatePct": 1.96,
+      "sampleSubHits": [
+        "20002300",
+        "0002300科",
+        "002300科学",
+        "02300科学测",
+        "2300科学测速",
+        "法更新20261"
+      ]
+    },
+    {
+      "page": "articles/primary-and-backup-tizi-combo/index.html",
+      "title": "主力月付 + 备用不清零双机场防断网搭配：成本控制在多少合适？ | 梯子大全2027",
+      "rawRatePct": 6.49,
+      "substantiveRatePct": 1.78,
+      "sampleSubHits": [
+        "备用机场搭配更新",
+        "更新202612",
+        "新2026121",
+        "不限时买断备用池",
+        "的跨境网络环境下",
+        "特征最适配用户画"
+      ]
+    },
+    {
+      "page": "articles/proxy-privacy-and-tls-hygiene/index.html",
+      "title": "通过第三方代理节点上网时机场能看到什么？HTTPS 全程加密与审计日志科普 | 梯子大全2027",
+      "rawRatePct": 3.91,
+      "substantiveRatePct": 1.47,
+      "sampleSubHits": [
+        "安全更新2026",
+        "全更新20261",
+        "更新202612",
+        "新2026121",
+        "及正在访问的目标",
+        "启用标准http"
+      ]
+    },
+    {
+      "page": "articles/quantumult-x-vless-compatibility/index.html",
+      "title": "Quantumult X（圈 X）用户注意事项：对 VLESS 与 Trojan 的支持边界 | 梯子大全2027",
+      "rawRatePct": 13.87,
+      "substantiveRatePct": 2.05,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "20家品牌已10",
+        "0家品牌已100",
+        "订阅格式转换网站",
+        "如果您的日常工作"
+      ]
+    },
+    {
+      "page": "articles/reduce-google-recaptcha-frequency/index.html",
+      "title": "共享机场节点频繁弹出 Google reCAPTCHA 验证码怎么减少？IPv6 与冷门地区缓解 | 梯子大全2027",
+      "rawRatePct": 6.97,
+      "substantiveRatePct": 1.27,
+      "sampleSubHits": [
+        "googlere",
+        "ooglerec",
+        "oglereca",
+        "glerecap",
+        "lerecapt",
+        "erecaptc"
+      ]
+    },
+    {
+      "page": "articles/relay-vs-direct-routing-explained/index.html",
+      "title": "直连机场、公网中转与专线入口三层架构差异：各自适合什么网络条件？ | 梯子大全2027",
+      "rawRatePct": 4.36,
+      "substantiveRatePct": 2.11,
+      "sampleSubHits": [
+        "公网中转与专线入",
+        "网中转与专线入口",
+        "差异更新2026",
+        "异更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/risks-of-public-free-proxy-nodes/index.html",
+      "title": "GitHub 或 Telegram 公开抓来的免费节点能用来登录网银或邮箱吗？MITM 风险科普 | 梯子大全2027",
+      "rawRatePct": 4.57,
+      "substantiveRatePct": 1.62,
+      "sampleSubHits": [
+        "或telegra",
+        "telegram",
+        "elegram公",
+        "免费节点安全隐患",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/self-hosted-vps-vs-commercial-tizi/index.html",
+      "title": "自己租海外 VPS 搭节点比买现成专线机场更划算吗？隐性成本与维护难度实算 | 梯子大全2027",
+      "rawRatePct": 6.83,
+      "substantiveRatePct": 2.77,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "一旦遭遇晚高峰国",
+        "旦遭遇晚高峰国际",
+        "遭遇晚高峰国际出",
+        "遇晚高峰国际出口"
+      ]
+    },
+    {
+      "page": "articles/shadowrocket-ios-setup-guide/index.html",
+      "title": "iOS Shadowrocket（小火箭）VLESS 订阅配置、分流规则与省流技巧 | 梯子大全2027",
+      "rawRatePct": 5.41,
+      "substantiveRatePct": 3.34,
+      "sampleSubHits": [
+        "教程更新2026",
+        "程更新20261",
+        "更新202612",
+        "新2026121",
+        "版appstor",
+        "appstore"
+      ]
+    },
+    {
+      "page": "articles/shadowrocket-module-and-rules/index.html",
+      "title": "iPhone 小火箭配置模块与远程规则集：兼顾广告拦截与分流准确性 | 梯子大全2027",
+      "rawRatePct": 2.5,
+      "substantiveRatePct": 1.26,
+      "sampleSubHits": [
+        "iphone小火",
+        "phone小火箭",
+        "规则配置更新20",
+        "则配置更新202",
+        "配置更新2026",
+        "置更新20261"
+      ]
+    },
+    {
+      "page": "articles/shadowsocks-protocol-evolution/index.html",
+      "title": "从 Shadowsocks 到 AEAD-2022：为什么 2027 新建专线机场普遍转向 VLESS？ | 梯子大全2027",
+      "rawRatePct": 6.75,
+      "substantiveRatePct": 1.24,
+      "sampleSubHits": [
+        "aead2022",
+        "更新202612",
+        "新2026121",
+        "aead认证加密",
+        "归档的二十家品牌",
+        "基于公开网络协议"
+      ]
+    },
+    {
+      "page": "articles/shandianshu-2027-review/index.html",
+      "title": "闪电鼠 2027 档案核查：轻快至雷霆三档月付与 4-6 梯队定位说明 | 梯子大全2027",
+      "rawRatePct": 11.54,
+      "substantiveRatePct": 3.03,
+      "sampleSubHits": [
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121",
+        "属第46名持久化"
+      ]
+    },
+    {
+      "page": "articles/shandianshu-vs-shenxingjiasu/index.html",
+      "title": "250GB 与 260GB 同价位正面战：闪电鼠疾速版对比神行加速基础包 | 梯子大全2027",
+      "rawRatePct": 14.81,
+      "substantiveRatePct": 4.22,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "第46名持久化锁",
+        "46名持久化锁定",
+        "约0154gb比",
+        "2026年12月"
+      ]
+    },
+    {
+      "page": "articles/shanyue-2027-review/index.html",
+      "title": "闪跃 2027 全档拆解：¥8 微光体验与 ¥134 跃迁 1TB 全年总量 | 梯子大全2027",
+      "rawRatePct": 12.28,
+      "substantiveRatePct": 2.82,
+      "sampleSubHits": [
+        "跃迁1tb全年总",
+        "迁1tb全年总量",
+        "关键词闪跃评测2",
+        "键词闪跃评测20",
+        "词闪跃评测202",
+        "闪跃评测2027"
+      ]
+    },
+    {
+      "page": "articles/shanyue-vs-jilianyun/index.html",
+      "title": "¥8 体验 vs ¥9.9 轻量月付：闪跃与极连云超低月预算门槛对比 | 梯子大全2027",
+      "rawRatePct": 11.5,
+      "substantiveRatePct": 3.32,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "的3档纯月付方案",
+        "档微光mini8",
+        "适用范围以结算页",
+        "用范围以结算页实"
+      ]
+    },
+    {
+      "page": "articles/shenxingjiasu-2027-review/index.html",
+      "title": "神行加速 2027 深度档案：四档阶梯流量配比与 sx0077 优惠核对 | 梯子大全2027",
+      "rawRatePct": 13.97,
+      "substantiveRatePct": 3.29,
+      "sampleSubHits": [
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121",
+        "套餐九十六元年付"
+      ]
+    },
+    {
+      "page": "articles/shenxingjiasu-vs-liulianyun/index.html",
+      "title": "同价 ¥40/260GB 怎么挑？神行加速对比榴莲云全系梯次剖析 | 梯子大全2027",
+      "rawRatePct": 13.72,
+      "substantiveRatePct": 2.62,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "第46名中坚梯队",
+        "46名中坚梯队的",
+        "月榴莲包年付特惠",
+        "榴莲包年付特惠版"
+      ]
+    },
+    {
+      "page": "articles/short-trip-backup-tizi-plans/index.html",
+      "title": "短期差旅与偶发查阅选月付还是不限时？8 款低沉没成本方案推荐 | 梯子大全2027",
+      "rawRatePct": 12.54,
+      "substantiveRatePct": 2.07,
+      "sampleSubHits": [
+        "选月付还是不限时",
+        "更新202612",
+        "新2026121",
+        "202612权威",
+        "套餐名称周期类型",
+        "餐名称周期类型参"
+      ]
+    },
+    {
+      "page": "articles/sing-box-client-configuration-guide/index.html",
+      "title": "sing-box 统一内核客户端入门：结构化规则集与低内存优势实操 | 梯子大全2027",
+      "rawRatePct": 8.66,
+      "substantiveRatePct": 2.77,
+      "sampleSubHits": [
+        "端教程更新202",
+        "教程更新2026",
+        "程更新20261",
+        "更新202612",
+        "新2026121",
+        "的json结构化"
+      ]
+    },
+    {
+      "page": "articles/sing-box-srs-rule-set-guide/index.html",
+      "title": "sing-box 1.8+ 二进制规则集（.srs）迁移说明：内存减半与毫秒匹配 | 梯子大全2027",
+      "rawRatePct": 2.22,
+      "substantiveRatePct": 0.88,
+      "sampleSubHits": [
+        "二进制规则集sr",
+        "进制规则集srs",
+        "毫秒匹配art1",
+        "规则集rules",
+        "则集rulese",
+        "集ruleset"
+      ]
+    },
+    {
+      "page": "articles/single-vs-multi-thread-speedtest/index.html",
+      "title": "测速工具单线程 vs 多线程结果差几倍？看 4K 视频和下载文件该看哪项 | 梯子大全2027",
+      "rawRatePct": 1.82,
+      "substantiveRatePct": 1.2,
+      "sampleSubHits": [
+        "单线程与多线程测",
+        "线程与多线程测速",
+        "区别更新2026",
+        "别更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/spot-fake-speedtest-screenshots/index.html",
+      "title": "评测文章里的虚假测速图怎么辨别？本地缓存、内网回环与无环境标注漏洞 | 梯子大全2027",
+      "rawRatePct": 2.78,
+      "substantiveRatePct": 1.67,
+      "sampleSubHits": [
+        "法更新20261",
+        "更新202612",
+        "新2026121",
+        "用低成本月付在自",
+        "坚持不虚构任何脱",
+        "持不虚构任何脱离"
+      ]
+    },
+    {
+      "page": "articles/ssh-dynamic-port-forwarding-basics/index.html",
+      "title": "开发者临时应急：一条 ssh -D 命令建立本地 SOCKS5 隧道与机场日常体验对比 | 梯子大全2027",
+      "rawRatePct": 5.95,
+      "substantiveRatePct": 2.24,
+      "sampleSubHits": [
+        "本地socks5",
+        "地socks5隧",
+        "socks5隧道",
+        "关键词ssh隧道",
+        "代理更新2026",
+        "理更新20261"
+      ]
+    },
+    {
+      "page": "articles/stash-ios-macos-override-guide/index.html",
+      "title": "Stash 在 iPhone 与 Mac 上的覆写（Override）玩法：精准控制流媒体规则 | 梯子大全2027",
+      "rawRatePct": 7.14,
+      "substantiveRatePct": 2.63,
+      "sampleSubHits": [
+        "在iphone与",
+        "iphone与m",
+        "phone与ma",
+        "hone与mac",
+        "的覆写overr",
+        "覆写overri"
+      ]
+    },
+    {
+      "page": "articles/student-friendly-tizi-guide/index.html",
+      "title": "学生与轻量办公梯子选型：¥96/年学生档与 ¥9.9 月付小包怎么权衡 | 梯子大全2027",
+      "rawRatePct": 3.88,
+      "substantiveRatePct": 1.04,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "品牌官网结账页面",
+        "牌官网结账页面的",
+        "锁定九十六元年付",
+        "复杂网络环境下的"
+      ]
+    },
+    {
+      "page": "articles/studio-multi-account-network-isolation/index.html",
+      "title": "小型跨境团队如何为成员独立采购账户与管理固定费用报销，避免共号冲突 | 梯子大全2027",
+      "rawRatePct": 7.29,
+      "substantiveRatePct": 1.02,
+      "sampleSubHits": [
+        "8主关键词202",
+        "主关键词2027",
+        "离更新20261",
+        "更新202612",
+        "新2026121",
+        "人的小型跨境电商"
+      ]
+    },
+    {
+      "page": "articles/subscription-format-conversion-guide/index.html",
+      "title": "机场只给 Clash 订阅但想用 v2rayN 或 sing-box？本地规则转换安全方案 | 梯子大全2027",
+      "rawRatePct": 6.39,
+      "substantiveRatePct": 1.39,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "贴进陌生在线转换",
+        "进陌生在线转换网",
+        "在订阅链接末尾追",
+        "订阅链接末尾追加"
+      ]
+    },
+    {
+      "page": "articles/subscription-import-failed-fix/index.html",
+      "title": "机场订阅链接更新失败或解析报错的 7 个常见原因与逐项恢复步骤 | 梯子大全2027",
+      "rawRatePct": 4.86,
+      "substantiveRatePct": 2.54,
+      "sampleSubHits": [
+        "主关键词机场订阅",
+        "排查更新2026",
+        "查更新20261",
+        "更新202612",
+        "新2026121",
+        "机场订阅更新失败"
+      ]
+    },
+    {
+      "page": "articles/subscription-url-leak-reset-guide/index.html",
+      "title": "绝对不要公开分享自己的机场订阅截图或链接：遭盗刷流量后的立即重置订阅教程 | 梯子大全2027",
+      "rawRatePct": 7.08,
+      "substantiveRatePct": 2.47,
+      "sampleSubHits": [
+        "重置更新2026",
+        "置更新20261",
+        "更新202612",
+        "新2026121",
+        "立即登录官网控制",
+        "即登录官网控制台"
+      ]
+    },
+    {
+      "page": "articles/sujie-2027-review/index.html",
+      "title": "速界 2027 套餐评测：极速版 150GB 与 ¥90/年 70GB 月度高配比分析 | 梯子大全2027",
+      "rawRatePct": 4.92,
+      "substantiveRatePct": 0.93,
+      "sampleSubHits": [
+        "关键词速界评测2",
+        "键词速界评测20",
+        "词速界评测202",
+        "速界评测2027",
+        "评测2027更新",
+        "27更新2026"
+      ]
+    },
+    {
+      "page": "articles/surge-macos-ios-subscription-guide/index.html",
+      "title": "macOS/iOS Surge 使用机场订阅：托管配置、节点转换与 Trojan 兼容要点 | 梯子大全2027",
+      "rawRatePct": 7.1,
+      "substantiveRatePct": 2.12,
+      "sampleSubHits": [
+        "配置更新2026",
+        "置更新20261",
+        "更新202612",
+        "新2026121",
+        "苹果生态进阶工具",
+        "导入现代机场订阅"
+      ]
+    },
+    {
+      "page": "articles/system-clock-sync-for-tls-vless/index.html",
+      "title": "为什么系统时间偏差两分钟就会导致全部 VLESS 节点失灵？NTP 校时教程 | 梯子大全2027",
+      "rawRatePct": 2.45,
+      "substantiveRatePct": 1.11,
+      "sampleSubHits": [
+        "安全更新2026",
+        "全更新20261",
+        "更新202612",
+        "新2026121",
+        "桌面与移动全平台",
+        "自动设置时间与自"
+      ]
+    },
+    {
+      "page": "articles/tailscale-mesh-vpn-vs-proxy/index.html",
+      "title": "内网穿透组网 VPN（Tailscale/ZeroTier）与跨境出境代理软件的功能边界划分 | 梯子大全2027",
+      "rawRatePct": 6.88,
+      "substantiveRatePct": 3.03,
+      "sampleSubHits": [
+        "vpntails",
+        "pntailsc",
+        "ntailsca",
+        "tailscal",
+        "ailscale",
+        "ilscalez"
+      ]
+    },
+    {
+      "page": "articles/tcp-bbr-congestion-control-role/index.html",
+      "title": "服务端 BBR 算法如何缓解跨境高丢包链路的吞吐塌陷？普通用户如何理解 | 梯子大全2027",
+      "rawRatePct": 5.68,
+      "substantiveRatePct": 1.16,
+      "sampleSubHits": [
+        "tcpbbr拥塞",
+        "cpbbr拥塞控",
+        "pbbr拥塞控制",
+        "更新202612",
+        "新2026121",
+        "传统传输层拥塞控"
+      ]
+    },
+    {
+      "page": "articles/tiktok-crossborder-ip-requirements/index.html",
+      "title": "TikTok 与跨境电商选梯子误区：普通共享机场节点为何不等同原生独享 IP | 梯子大全2027",
+      "rawRatePct": 6.41,
+      "substantiveRatePct": 1.78,
+      "sampleSubHits": [
+        "普通共享机场节点",
+        "析更新20261",
+        "更新202612",
+        "新2026121",
+        "共享机房出口ip",
+        "的静态独享住宅i"
+      ]
+    },
+    {
+      "page": "articles/tizi-coupon-codes-2027-guide/index.html",
+      "title": "2027 机场优惠码与邀请参数实查：HQ66、dly88 等 14 家有效码用法 | 梯子大全2027",
+      "rawRatePct": 10.87,
+      "substantiveRatePct": 2.54,
+      "sampleSubHits": [
+        "2027机场优惠",
+        "027机场优惠码",
+        "27机场优惠码与",
+        "优惠码与邀请参数",
+        "关键词机场优惠码",
+        "优惠码汇总202"
+      ]
+    },
+    {
+      "page": "articles/tiziyun-2027-review/index.html",
+      "title": "梯子云 2027 深度分析：¥89 年付保活 60GB 与 ¥169 买断包定位 | 梯子大全2027",
+      "rawRatePct": 5.05,
+      "substantiveRatePct": 1.1,
+      "sampleSubHits": [
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121",
+        "每月重置六十吉字"
+      ]
+    },
+    {
+      "page": "articles/tiziyun-vs-sujie/index.html",
+      "title": "百元内年付黑马对比：梯子云 ¥89/60GB 对阵速界 ¥90/70GB | 梯子大全2027",
+      "rawRatePct": 13.09,
+      "substantiveRatePct": 2,
+      "sampleSubHits": [
+        "界更新20261",
+        "更新202612",
+        "新2026121",
+        "全年840gb单",
+        "归档的全部套餐放",
+        "档的全部套餐放进"
+      ]
+    },
+    {
+      "page": "articles/tor-browser-vs-daily-proxy/index.html",
+      "title": "洋葱路由 Tor 与日常代理机场在延迟、隐私模型与网页兼容性上的根本不同 | 梯子大全2027",
+      "rawRatePct": 4.49,
+      "substantiveRatePct": 1.06,
+      "sampleSubHits": [
+        "差异更新2026",
+        "异更新20261",
+        "更新202612",
+        "新2026121",
+        "与vpn辨析指南",
+        "行cloudfl"
+      ]
+    },
+    {
+      "page": "articles/traffic-multiplier-explained/index.html",
+      "title": "机场节点后面标着 x1、x2、x0.5 是什么意思？倍率如何影响每月剩余流量 | 梯子大全2027",
+      "rawRatePct": 2.05,
+      "substantiveRatePct": 1.17,
+      "sampleSubHits": [
+        "与避坑更新202",
+        "避坑更新2026",
+        "坑更新20261",
+        "更新202612",
+        "新2026121",
+        "流量乘以节点倍率"
+      ]
+    },
+    {
+      "page": "articles/trojan-protocol-tls-mechanism/index.html",
+      "title": "Trojan 协议原理解析：为什么部分老客户端和复杂校园网依然偏好它？ | 梯子大全2027",
+      "rawRatePct": 7.91,
+      "substantiveRatePct": 1.56,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "在标准443端口",
+        "标准443端口上",
+        "已经成为主流标配",
+        "在标准四四三端口"
+      ]
+    },
+    {
+      "page": "articles/under-100-cny-onetime-packs/index.html",
+      "title": "百元内不清零流量包对比：环球备用包（¥39）、大佬云随心包（¥99）与环球随行包 | 梯子大全2027",
+      "rawRatePct": 10.44,
+      "substantiveRatePct": 2.77,
+      "sampleSubHits": [
+        "关键词100元以",
+        "包更新20261",
+        "更新202612",
+        "新2026121",
+        "全站二十家核心品",
+        "站二十家核心品牌"
+      ]
+    },
+    {
+      "page": "articles/under-20-cny-monthly-tizi-list/index.html",
+      "title": "¥20 以内月付梯子全梳理：¥8 到 ¥19.99 六款真实现售门槛 | 梯子大全2027",
+      "rawRatePct": 16.43,
+      "substantiveRatePct": 3.13,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "所属品牌排名套餐",
+        "属品牌排名套餐名",
+        "品牌排名套餐名称",
+        "牌排名套餐名称月"
+      ]
+    },
+    {
+      "page": "articles/under-30-cny-150gb-plans/index.html",
+      "title": "¥22–¥30 买 150GB 月付谁最划算？云界线、大佬云、可信云、飞V、速界、浪网横评 | 梯子大全2027",
+      "rawRatePct": 14.71,
+      "substantiveRatePct": 2.67,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "2026年12月",
+        "026年12月全",
+        "的闪动flick",
+        "闪动flicke"
+      ]
+    },
+    {
+      "page": "articles/url-test-interval-best-practices/index.html",
+      "title": "为什么自动测速间隔设成 10 秒反而容易被封或耗流量？合理间隔参数推荐 | 梯子大全2027",
+      "rawRatePct": 1.99,
+      "substantiveRatePct": 1.23,
+      "sampleSubHits": [
+        "自动测速间隔设成",
+        "urltest自",
+        "rltest自动",
+        "ltest自动测",
+        "test自动测速",
+        "自动测速间隔设置"
+      ]
+    },
+    {
+      "page": "articles/utls-fingerprint-spoofing-explained/index.html",
+      "title": "为什么 VLESS 节点里常见 fingerprint=chrome？uTLS 抗特征识别基础科普 | 梯子大全2027",
+      "rawRatePct": 1.77,
+      "substantiveRatePct": 1.2,
+      "sampleSubHits": [
+        "fingerpr",
+        "ingerpri",
+        "ngerprin",
+        "gerprint",
+        "erprintc",
+        "rprintch"
+      ]
+    },
+    {
+      "page": "articles/v2rayn-windows-vless-tutorial/index.html",
+      "title": "Windows 端 v2rayN 2027 教程：Xray/sing-box 核心切换与 VLESS 调优 | 梯子大全2027",
+      "rawRatePct": 9.23,
+      "substantiveRatePct": 3.9,
+      "sampleSubHits": [
+        "教程更新2026",
+        "程更新20261",
+        "更新202612",
+        "新2026121",
+        "带完整内核的发行",
+        "绕过大陆bypa"
+      ]
+    },
+    {
+      "page": "articles/v2rayng-android-vless-setup/index.html",
+      "title": "Android 轻量客户端 v2rayNG 配置 VLESS 节点、分应用代理与时间校准 | 梯子大全2027",
+      "rawRatePct": 5.32,
+      "substantiveRatePct": 1.12,
+      "sampleSubHits": [
+        "教程更新2026",
+        "程更新20261",
+        "更新202612",
+        "新2026121",
+        "日期与时间开启自",
+        "期与时间开启自动"
+      ]
+    },
+    {
+      "page": "articles/verify-affiliate-hash-and-phishing/index.html",
+      "title": "识别高仿钓鱼面板：为什么正规带参入口会保留固定邀请 Hash 与 HTTPS 证书 | 梯子大全2027",
+      "rawRatePct": 3.42,
+      "substantiveRatePct": 2.09,
+      "sampleSubHits": [
+        "与https证书",
+        "更新202612",
+        "新2026121",
+        "核对浏览器地址栏",
+        "有效https锁",
+        "效https锁头"
+      ]
+    },
+    {
+      "page": "articles/verify-client-checksum-and-source/index.html",
+      "title": "防木马必备：从 GitHub 官方库下载 Clash Verge Rev/v2rayN 并校验哈希教程 | 梯子大全2027",
+      "rawRatePct": 3.65,
+      "substantiveRatePct": 1.28,
+      "sampleSubHits": [
+        "安全更新2026",
+        "全更新20261",
+        "更新202612",
+        "新2026121",
+        "sha256数字",
+        "执行getfil"
+      ]
+    },
+    {
+      "page": "articles/verify-iepl-iplc-claims-guide/index.html",
+      "title": "如何理性看待“IEPL 物理专线”宣传？没有测试环境时应看哪些硬指标 | 梯子大全2027",
+      "rawRatePct": 8.17,
+      "substantiveRatePct": 2.74,
+      "sampleSubHits": [
+        "主关键词2027",
+        "2027专线机场",
+        "别更新20261",
+        "更新202612",
+        "新2026121",
+        "的情况下判断一家"
+      ]
+    },
+    {
+      "page": "articles/vless-and-tls-reality-overview/index.html",
+      "title": "VLESS 协议技术概览：无状态设计、TLS 握手开销与现代代理传输演进 | 梯子大全2027",
+      "rawRatePct": 8.03,
+      "substantiveRatePct": 1.93,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "的二十家核心品牌",
+        "二十家核心品牌中",
+        "本站202612",
+        "202612归档"
+      ]
+    },
+    {
+      "page": "articles/vless-vs-trojan-protocol-guide/index.html",
+      "title": "VLESS 与 Trojan 协议深度对比：20 家品牌为何全员搭载 VLESS？ | 梯子大全2027",
+      "rawRatePct": 7.64,
+      "substantiveRatePct": 0.98,
+      "sampleSubHits": [
+        "协议深度对比20",
+        "区别更新2026",
+        "别更新20261",
+        "更新202612",
+        "新2026121",
+        "全部二十家在册品"
+      ]
+    },
+    {
+      "page": "articles/vpn-vs-airport-proxy-differences/index.html",
+      "title": "传统海外 VPN 与机场代理有什么本质区别？分流自由度与风控对比 | 梯子大全2027",
+      "rawRatePct": 3.86,
+      "substantiveRatePct": 1.57,
+      "sampleSubHits": [
+        "vpn与机场代理",
+        "vpn与机场区别",
+        "区别更新2026",
+        "别更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/vpn-vs-proxy-comprehensive-guide/index.html",
+      "title": "2027 商业 VPN 与机场全维度比较：加密隧道、多跳分流与定价机制 | 梯子大全2027",
+      "rawRatePct": 4.36,
+      "substantiveRatePct": 1.42,
+      "sampleSubHits": [
+        "商业vpn与机场",
+        "vpn推荐与机场",
+        "景更新20261",
+        "更新202612",
+        "新2026121",
+        "维度传统商业vp"
+      ]
+    },
+    {
+      "page": "articles/webrtc-ip-leak-prevention/index.html",
+      "title": "浏览器 WebRTC 真实本地 IP 泄漏原理与 Chrome/Firefox 防护插件或设置 | 梯子大全2027",
+      "rawRatePct": 2.7,
+      "substantiveRatePct": 2.15,
+      "sampleSubHits": [
+        "浏览器webrt",
+        "览器webrtc",
+        "器webrtc真",
+        "webrtc真实",
+        "chromefi",
+        "hromefir"
+      ]
+    },
+    {
+      "page": "articles/why-affiliate-disclosure-matters/index.html",
+      "title": "为什么专业评测站必须明示含推广链接与商业排序？建立透明的决策参考基准 | 梯子大全2027",
+      "rawRatePct": 2.27,
+      "substantiveRatePct": 1.06,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "收录独立无参主域",
+        "用户所在省市宽带",
+        "成本并结合客户端",
+        "自202612归"
+      ]
+    },
+    {
+      "page": "articles/why-legacy-23-brands-isolated/index.html",
+      "title": "为什么本站在现役榜单严格隔离早年 23 家旧档案？数据治理与去陈旧化原则 | 梯子大全2027",
+      "rawRatePct": 5.53,
+      "substantiveRatePct": 2.48,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "二猫云瞬云云图鲲",
+        "猫云瞬云云图鲲鹏",
+        "云瞬云云图鲲鹏加",
+        "瞬云云图鲲鹏加速"
+      ]
+    },
+    {
+      "page": "articles/why-oversold-cheap-nodes-fail/index.html",
+      "title": "一元机场与极低价套餐为何晚高峰必卡？从带宽采购成本理解超售逻辑 | 梯子大全2027",
+      "rawRatePct": 5.42,
+      "substantiveRatePct": 1.9,
+      "sampleSubHits": [
+        "解析更新2026",
+        "析更新20261",
+        "更新202612",
+        "新2026121",
+        "百吉字节以上大流",
+        "吉字节以上大流量"
+      ]
+    },
+    {
+      "page": "articles/windows-office-tizi-selection/index.html",
+      "title": "Windows 跨国办公梯子配置：浏览器、邮件客户端与代理共存策略 | 梯子大全2027",
+      "rawRatePct": 7.61,
+      "substantiveRatePct": 3.13,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "系统代理虚拟网卡",
+        "策略chrome",
+        "略chromee",
+        "chromeed"
+      ]
+    },
+    {
+      "page": "articles/windows-sleep-wake-proxy-recover/index.html",
+      "title": "笔记本合盖休眠唤醒后代理假死无法加载网页？快速重载内核与重置网卡方法 | 梯子大全2027",
+      "rawRatePct": 7,
+      "substantiveRatePct": 3.3,
+      "sampleSubHits": [
+        "合盖休眠唤醒后代",
+        "盖休眠唤醒后代理",
+        "休眠唤醒后代理假",
+        "眠唤醒后代理假死",
+        "唤醒后代理假死无",
+        "网更新20261"
+      ]
+    },
+    {
+      "page": "articles/windows-system-proxy-conflicts/index.html",
+      "title": "Windows 代理与微信/企业内网软件打架？系统代理白名单与端口排查 | 梯子大全2027",
+      "rawRatePct": 5.54,
+      "substantiveRatePct": 2.76,
+      "sampleSubHits": [
+        "代理设置更新20",
+        "理设置更新202",
+        "设置更新2026",
+        "置更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/wireguard-vs-vless-architecture/index.html",
+      "title": "现代 VPN 协议 WireGuard 与机场协议 VLESS 在跨境弱网环境下的设计差异 | 梯子大全2027",
+      "rawRatePct": 6.8,
+      "substantiveRatePct": 2.45,
+      "sampleSubHits": [
+        "区别更新2026",
+        "别更新20261",
+        "更新202612",
+        "新2026121",
+        "与运营商udp限",
+        "运营商udp限速"
+      ]
+    },
+    {
+      "page": "articles/ws-cdn-vs-tcp-iplc-latency/index.html",
+      "title": "WebSocket+TLS 套 CDN 与专线隧道在握手延迟与吞吐稳定性上的机制差异 | 梯子大全2027",
+      "rawRatePct": 7.3,
+      "substantiveRatePct": 1.96,
+      "sampleSubHits": [
+        "websocke",
+        "ebsocket",
+        "bsockett",
+        "sockettl",
+        "ockettls",
+        "延迟与吞吐稳定性"
+      ]
+    },
+    {
+      "page": "articles/yinxingren-2027-review/index.html",
+      "title": "隐形人 2027 深度解析：144GB/360GB 特色阶梯与 80GB 年付成本 | 梯子大全2027",
+      "rawRatePct": 5.2,
+      "substantiveRatePct": 1.29,
+      "sampleSubHits": [
+        "2027深度解析",
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121"
+      ]
+    },
+    {
+      "page": "articles/yinxingren-vs-langwang/index.html",
+      "title": "80GB 月度配额年付横评：隐形人（¥109）对比浪网（¥119） | 梯子大全2027",
+      "rawRatePct": 13.45,
+      "substantiveRatePct": 2.19,
+      "sampleSubHits": [
+        "网更新20261",
+        "更新202612",
+        "新2026121",
+        "0114gb年付",
+        "1431gb一次",
+        "0133gb再到"
+      ]
+    },
+    {
+      "page": "articles/yunjiexian-2027-review/index.html",
+      "title": "云界线 2027 评测梳理：双档精简结构与 ¥22/150GB 单价评估 | 梯子大全2027",
+      "rawRatePct": 11.14,
+      "substantiveRatePct": 2.67,
+      "sampleSubHits": [
+        "评测2027更新",
+        "27更新2026",
+        "7更新20261",
+        "更新202612",
+        "新2026121",
+        "物理专线与轻量化"
+      ]
+    },
+    {
+      "page": "articles/yunjiexian-vs-shenxingjiasu/index.html",
+      "title": "二十元档月付正面比：云界线 ¥22/150GB 对阵神行加速 ¥23/120GB | 梯子大全2027",
+      "rawRatePct": 7.31,
+      "substantiveRatePct": 0.82,
+      "sampleSubHits": [
+        "更新202612",
+        "新2026121",
+        "与七十二元五百二",
+        "七十二元五百二十",
+        "九十六元每月六十",
+        "约0147gb尝"
+      ]
+    }
+  ],
+  "over5Pages": []
+}

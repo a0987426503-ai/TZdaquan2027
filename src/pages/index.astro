@@ -1,0 +1,392 @@
+---
+import AlmanacLayout from '../layouts/AlmanacLayout.astro';
+import AffiliateAction from '../components/AffiliateAction.astro';
+import FaqSection from '../components/FaqSection.astro';
+import {
+  ALL_PLANS,
+  BRANDS,
+  HOME_FAQS,
+  HUANQIUTI_SSOT,
+  SITE,
+  getCycleLabel,
+  getEffectiveUnitPrice,
+  getLowestPriceSummary,
+  getRankRuleLabel,
+} from '../lib/ssot';
+import { getArticleInventoryStats, getPublishedArticles } from '../lib/articles';
+import { buildFaqPageSchema, buildWebPageSchema } from '../lib/seo';
+
+const topBrand = BRANDS[0];
+const tier2And3 = BRANDS.slice(1, 3);
+const tier4To9 = BRANDS.slice(3, 9);
+const tier10To20 = BRANDS.slice(9);
+const inventory = await getArticleInventoryStats();
+const publishedArticles = await getPublishedArticles();
+
+const pageTitle = `${SITE.siteName} — 20家机场排行榜、78档套餐比价与客户端指南`;
+const pageDesc =
+  '梯子大全2027（tizidaquan2027.top）聚焦20家机场品牌档案、环球梯第1名权威10档套餐、78档参考比价矩阵及Clash/Shadowrocket/VLESS配置百科。';
+
+const pickerSnapshots = BRANDS.map((b) => ({
+  slug: b.slug,
+  name: b.name,
+  rank: b.rank,
+  couponCode: b.couponCode,
+  affiliateUrl: b.affiliateUrl,
+  lineType: b.lineType,
+  protocols: b.protocols,
+  plans: b.plans.map((p) => ({
+    name: p.name,
+    cycle: p.cycle,
+    cycleLabel: getCycleLabel(p.cycle),
+    priceCny: p.priceCny,
+    quotaGb: p.quotaGb,
+    unit: Number(getEffectiveUnitPrice(p).toFixed(3)),
+  })),
+}));
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/"
+  schemas={[
+    buildWebPageSchema({ title: pageTitle, description: pageDesc, pathname: '/' }),
+    buildFaqPageSchema(HOME_FAQS),
+  ]}
+>
+  <section class="tdq27-masthead">
+    <div class="tdq27-wrap tdq27-masthead-grid">
+      <div>
+        <span class="tdq27-eyebrow">2027 梯子大全编年索引 · tizidaquan2027.top</span>
+        <h1 class="tdq27-h1">20 家机场品牌全景索引与套餐比价决策台</h1>
+        <p class="tdq27-lead">
+          {SITE.tagline}。全站坚持固定商业排位透明披露、78 档参考套餐同口径折算，以及基于真实档案的客户端与协议百科。
+        </p>
+
+        <div class="tdq27-intent-pills">
+          <a class="tdq27-btn tdq27-btn-primary" href="/rankings/">查看 20 家固定总榜</a>
+          <a class="tdq27-btn tdq27-btn-outline" href="/huanqiuti/">第1名环球梯 10 档专刊</a>
+          <a class="tdq27-btn tdq27-btn-outline" href="/plans/">78 档比价与单GB计算器</a>
+          <a class="tdq27-btn tdq27-btn-outline" href="/compare/">1v1 品牌对比器</a>
+        </div>
+
+        <div class="tdq27-kpi-strip">
+          <div class="tdq27-kpi-box">
+            <div class="tdq27-kpi-val">20 家</div>
+            <div class="tdq27-kpi-lbl">现役核心机场档案</div>
+          </div>
+          <div class="tdq27-kpi-box">
+            <div class="tdq27-kpi-val">{ALL_PLANS.length} 档</div>
+            <div class="tdq27-kpi-lbl">2026-12 归档套餐</div>
+          </div>
+          <div class="tdq27-kpi-box">
+            <div class="tdq27-kpi-val">¥{HUANQIUTI_SSOT.lowestMonthlyPriceCny}</div>
+            <div class="tdq27-kpi-lbl">环球梯月付入门门槛</div>
+          </div>
+          <div class="tdq27-kpi-box">
+            <div class="tdq27-kpi-val">{inventory.plannedTotal} 篇</div>
+            <div class="tdq27-kpi-lbl">四批次内容矩阵规划</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="tdq27-card-highlight" aria-label="快速选型工作台">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;flex-wrap:wrap;">
+          <span class="tdq27-tag tdq27-tag-accent">快速方案筛选</span>
+          <span class="tdq27-mono" style="font-size:0.78rem;color:var(--tdq27-ink-subtle);">SSOT 实时匹配</span>
+        </div>
+        <h2 class="tdq27-h3" style="margin-bottom:12px;">按周期与预算定位适配套餐</h2>
+
+        <div style="display:grid;gap:10px;">
+          <label style="display:grid;gap:4px;font-size:0.84rem;font-weight:600;">
+            <span>付费周期偏好</span>
+            <select id="tdq27-quick-cycle" class="tdq27-select">
+              <option value="all">全部周期（78档）</option>
+              <option value="monthly">按月续费（月付）</option>
+              <option value="annual">百元级年付（按月重置）</option>
+              <option value="onetime">一次性不限时买断（不清零）</option>
+              <option value="custom">全年弹性总量</option>
+            </select>
+          </label>
+
+          <label style="display:grid;gap:4px;font-size:0.84rem;font-weight:600;">
+            <span>单次支付预算上限（CNY）</span>
+            <select id="tdq27-quick-budget" class="tdq27-select">
+              <option value="30">¥30 以内（轻量入门）</option>
+              <option value="100" selected>¥100 以内（主流月付/年付）</option>
+              <option value="250">¥250 以内（含不限时买断包）</option>
+              <option value="1000">不限预算（含海量与高端月付）</option>
+            </select>
+          </label>
+        </div>
+
+        <div
+          id="tdq27-quick-result"
+          style="margin-top:14px;padding:12px;background:var(--tdq27-surface-tint);border:1px solid var(--tdq27-border);border-radius:6px;font-size:0.86rem;"
+        >
+          <div>
+            <strong>榜首推荐：</strong>
+            <a href={`/brands/${topBrand.slug}/`}>#1 {topBrand.name}</a> · 环球轻享 ¥19/110GB（优惠码 <span class="tdq27-mono">{topBrand.couponCode}</span>）
+          </div>
+          <div style="margin-top:6px;color:var(--tdq27-ink-muted);">
+            另有 <a href="/plans/">完整 78 档筛选表</a> 支持按单 GB 成本排序。
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Rank #1 Core Spotlight -->
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <div class="tdq27-section-head">
+        <div>
+          <span class="tdq27-eyebrow">永久榜首 · 固定第一名</span>
+          <h2 class="tdq27-h2">核心主推榜首：#{topBrand.rank} {topBrand.name}</h2>
+          <p class="tdq27-lead">{topBrand.positioning}</p>
+        </div>
+        <a class="tdq27-btn tdq27-btn-outline" href="/huanqiuti/">进入环球梯完整专刊 →</a>
+      </div>
+
+      <article class="tdq27-card-highlight">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+            <span class="tdq27-tag tdq27-tag-accent tdq27-mono">RANK #1 永久第一</span>
+            <span class="tdq27-tag tdq27-tag-primary">{topBrand.lineType}</span>
+            <span class="tdq27-tag">{topBrand.protocols.join(' / ')}</span>
+            <span class="tdq27-tag">现售 {HUANQIUTI_SSOT.activePlansCount} 档 SSOT</span>
+          </div>
+          <a href="/brands/huanqiuti/" style="font-weight:700;">查看品牌档案与 10 条独立 FAQ →</a>
+        </div>
+
+        <div class="tdq27-grid-3" style="margin-bottom:18px;">
+          <div style="padding:12px;background:var(--tdq27-surface-tint);border:1px solid var(--tdq27-border);border-radius:6px;">
+            <div style="font-size:0.8rem;color:var(--tdq27-ink-subtle);">月付入门现售门槛</div>
+            <div class="tdq27-mono" style="font-size:1.2rem;font-weight:700;color:var(--tdq27-primary);margin-top:4px;">
+              ¥{HUANQIUTI_SSOT.lowestMonthlyPriceCny} / {HUANQIUTI_SSOT.lowestMonthlyQuotaGb}GB
+            </div>
+            <div style="font-size:0.82rem;color:var(--tdq27-ink-muted);margin-top:2px;">环球轻享（按月重置）</div>
+          </div>
+          <div style="padding:12px;background:var(--tdq27-surface-tint);border:1px solid var(--tdq27-border);border-radius:6px;">
+            <div style="font-size:0.8rem;color:var(--tdq27-ink-subtle);">学生年付专项档</div>
+            <div class="tdq27-mono" style="font-size:1.2rem;font-weight:700;color:var(--tdq27-primary);margin-top:4px;">
+              ¥{HUANQIUTI_SSOT.lowestAnnualPriceCny} / 年
+            </div>
+            <div style="font-size:0.82rem;color:var(--tdq27-ink-muted);margin-top:2px;">每月重计 60GB（全年 720GB）</div>
+          </div>
+          <div style="padding:12px;background:var(--tdq27-surface-tint);border:1px solid var(--tdq27-border);border-radius:6px;">
+            <div style="font-size:0.8rem;color:var(--tdq27-ink-subtle);">四档一次性不限时包</div>
+            <div class="tdq27-mono" style="font-size:1.2rem;font-weight:700;color:var(--tdq27-primary);margin-top:4px;">
+              ¥39 – ¥688
+            </div>
+            <div style="font-size:0.82rem;color:var(--tdq27-ink-muted);margin-top:2px;">30GB 至 1000GB 不按月清零</div>
+          </div>
+        </div>
+
+        <AffiliateAction
+          brandName={topBrand.name}
+          affiliateUrl={topBrand.affiliateUrl}
+          couponCode={topBrand.couponCode}
+          officialUrl={topBrand.officialUrl}
+        />
+      </article>
+    </div>
+  </section>
+
+  <!-- Ranks #2-#3 & #4-#9 Matrix -->
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <div class="tdq27-section-head">
+        <div>
+          <span class="tdq27-eyebrow">排位锁定 · 第二至第二十名</span>
+          <h2 class="tdq27-h2">固定榜单矩阵与 20 家机场名录</h2>
+          <p class="tdq27-lead">{SITE.rankingPolicyNote}</p>
+        </div>
+        <a class="tdq27-btn tdq27-btn-outline" href="/rankings/">查看完整 20 家排行榜 →</a>
+      </div>
+
+      <div class="tdq27-grid-2" style="margin-bottom:22px;">
+        {tier2And3.map((brand) => (
+          <article class="tdq27-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <span class="tdq27-tag tdq27-tag-primary tdq27-mono">#{brand.rank} 固定</span>
+                <h3 class="tdq27-h3" style="margin:0;">
+                  <a href={`/brands/${brand.slug}/`}>{brand.name}</a>
+                </h3>
+              </div>
+              <span class="tdq27-mono" style="font-size:0.82rem;color:var(--tdq27-accent);font-weight:700;">
+                {getLowestPriceSummary(brand)}
+              </span>
+            </div>
+            <p style="margin:0 0 12px;font-size:0.9rem;color:var(--tdq27-ink-muted);">{brand.tagline}</p>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+              <span class="tdq27-tag">{brand.lineType}</span>
+              <span class="tdq27-tag">{brand.protocols.join(' + ')}</span>
+              <span class="tdq27-tag">归档 {brand.plans.length} 档</span>
+            </div>
+            <AffiliateAction
+              brandName={brand.name}
+              affiliateUrl={brand.affiliateUrl}
+              couponCode={brand.couponCode}
+              compact
+            />
+          </article>
+        ))}
+      </div>
+
+      <div class="tdq27-table-wrap">
+        <table class="tdq27-table">
+          <thead>
+            <tr>
+              <th>排名</th>
+              <th>品牌名称</th>
+              <th>排序机制</th>
+              <th>线路 / 协议</th>
+              <th>起步参考口径</th>
+              <th>优惠码</th>
+              <th>详情与入口</th>
+            </tr>
+          </thead>
+          <tbody>
+            {tier4To9.map((brand) => (
+              <tr>
+                <td class="tdq27-mono" style="font-weight:700;color:var(--tdq27-primary);">#{brand.rank}</td>
+                <td>
+                  <strong><a href={`/brands/${brand.slug}/`}>{brand.name}</a></strong>
+                </td>
+                <td><span class="tdq27-tag">{getRankRuleLabel(brand.rankRule)}</span></td>
+                <td>{brand.lineType} · {brand.protocols.join('/')}</td>
+                <td class="tdq27-mono">{getLowestPriceSummary(brand)}</td>
+                <td class="tdq27-mono">{brand.couponCode || '无公开码'}</td>
+                <td>
+                  <a href={`/brands/${brand.slug}/`} style="margin-right:10px;font-weight:600;">档案</a>
+                  <a
+                    href={brand.affiliateUrl}
+                    target="_blank"
+                    rel="nofollow sponsored noopener noreferrer"
+                  >
+                    直达 ↗
+                  </a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="tdq27-disclosure">{SITE.disclosureText} {SITE.pricingDisclaimer}</p>
+
+      <div class="tdq27-card" style="margin-top:18px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+          <h3 class="tdq27-h3" style="margin:0;">第 10–20 名持久化锁存品牌速览（点击进入各自独立档案与 10 条 FAQ）</h3>
+          <a href="/brands/" style="font-size:0.88rem;font-weight:600;">全部 20 家名录 →</a>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          {tier10To20.map((brand) => (
+            <a
+              href={`/brands/${brand.slug}/`}
+              class="tdq27-tag tdq27-tag-primary"
+              style="padding:5px 10px;"
+            >
+              #{brand.rank} {brand.name}（{brand.plans.length}档）
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Three Content Systems -->
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <div class="tdq27-section-head">
+        <div>
+          <span class="tdq27-eyebrow">编年架构 · 三大协同板块</span>
+          <h2 class="tdq27-h2">三大内容体系协同导航</h2>
+          <p class="tdq27-lead">以机场品牌推荐与套餐决策为核心，协同客户端技术知识与 VPN 风险辨析体系。</p>
+        </div>
+      </div>
+
+      <div class="tdq27-grid-3">
+        <article class="tdq27-card">
+          <span class="tdq27-tag tdq27-tag-accent">核心体系 01</span>
+          <h3 class="tdq27-h3" style="margin-top:10px;">机场推荐与商业决策</h3>
+          <p style="font-size:0.9rem;color:var(--tdq27-ink-muted);">
+            集中管理 20 家品牌排位锁、78 档参考套餐数据库、1v1 横向对比器与单 GB 成本计算工具，所有入口均保留原始参数。
+          </p>
+          <div style="display:grid;gap:6px;font-size:0.88rem;margin-top:12px;">
+            <a href="/rankings/">• 2027 机场固定总榜与推荐理由</a>
+            <a href="/plans/">• 78 档全库筛选与单 GB 成本器</a>
+            <a href="/compare/">• 任意两家品牌同屏 1v1 对照</a>
+          </div>
+        </article>
+
+        <article class="tdq27-card">
+          <span class="tdq27-tag tdq27-tag-primary">辅助体系 02</span>
+          <h3 class="tdq27-h3" style="margin-top:10px;">客户端与协议技术百科</h3>
+          <p style="font-size:0.9rem;color:var(--tdq27-ink-muted);">
+            围绕全站 100% 搭载的 VLESS 与部分 Trojan 双协议，整理 Windows、macOS、iOS、Android 与路由端兼容性矩阵。
+          </p>
+          <div style="display:grid;gap:6px;font-size:0.88rem;margin-top:12px;">
+            <a href="/clients/">• Clash Verge Rev / Shadowrocket / sing-box</a>
+            <a href="/protocols/">• IEPL / IPLC / BGP 与协议边界解析</a>
+            <a href="/articles/">• 200 篇技术教程与故障诊断规划台账</a>
+          </div>
+        </article>
+
+        <article class="tdq27-card">
+          <span class="tdq27-tag">辅助体系 03</span>
+          <h3 class="tdq27-h3" style="margin-top:10px;">VPN 辨析与风险情报</h3>
+          <p style="font-size:0.9rem;color:var(--tdq27-ink-muted);">
+            客观区分传统商用 VPN 与机场代理分流差异，明确免费 VPN 与低价超售隐患，坚守不虚构测试与隔离旧档案规范。
+          </p>
+          <div style="display:grid;gap:6px;font-size:0.88rem;margin-top:12px;">
+            <a href="/vpn-guide/">• VPN 与机场代理本质差异及风险提示</a>
+            <a href="/methodology/">• 评测方法、数据口径与 23 家隔离声明</a>
+            <a href="/faq/">• 全站 FAQ 问答与决策常见问题中心</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 200-Article Roadmap Summary & Published Batch Highlights -->
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <div class="tdq27-card" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;">
+        <div style="max-width:720px;">
+          <span class="tdq27-eyebrow">四批次节奏 · 20 + 20 + 100 + 60</span>
+          <h2 class="tdq27-h2">200 篇独立原创内容矩阵规划台账</h2>
+          <p class="tdq27-lead" style="font-size:0.94rem;">
+            全站 200 篇独立选题已按搜索意图去重落盘（当前规划 200 篇 / 已发布 {inventory.publishedTotal} 篇），将严格依照 20 + 20 + 100 + 60 四批次节奏推进并逐批验收。
+          </p>
+        </div>
+        <a class="tdq27-btn tdq27-btn-primary" href="/articles/">查阅 200 篇选题规划台账 →</a>
+      </div>
+
+      {publishedArticles.length > 0 && (
+        <div class="tdq27-grid-2" style="margin-top:18px;">
+          {publishedArticles.slice(0, 6).map((entry) => (
+            <article class="tdq27-card">
+              <span class="tdq27-tag tdq27-tag-primary tdq27-mono">{entry.data.articleId} · 第{entry.data.batch}批</span>
+              <h3 class="tdq27-h3" style="margin-top:8px;">
+                <a href={`/articles/${entry.id}/`}>{entry.data.title}</a>
+              </h3>
+              <p style="margin:0;font-size:0.88rem;color:var(--tdq27-ink-muted);">{entry.data.description}</p>
+            </article>
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+
+  <FaqSection
+    heading="梯子大全2027 首页核心问答"
+    lead="聚焦数据口径、固定排名机制、78 档参考套餐比价与客户端入门的 10 项高频问题。"
+    faqs={HOME_FAQS}
+  />
+
+  <script id="tdq27-picker-data" type="application/json" set:html={JSON.stringify(pickerSnapshots)} />
+  <script src="/scripts/home-picker.js" defer></script>
+</AlmanacLayout>

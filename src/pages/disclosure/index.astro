@@ -1,0 +1,48 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import { SITE } from '../../lib/ssot';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../../lib/seo';
+
+const pageTitle = `推广关系披露与使用责任边界 | ${SITE.siteName}`;
+const pageDesc = '说明梯子大全2027出站链接商业属性、非官方客服边界、价格变动提示及合法合规阅读约定。';
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/disclosure/"
+  schemas={[
+    buildWebPageSchema({ title: pageTitle, description: pageDesc, pathname: '/disclosure/' }),
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '披露与责任边界', href: '/disclosure/' },
+    ]),
+  ]}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav items={[{ name: '首页', href: '/' }, { name: '披露与责任边界', href: '/disclosure/' }]} />
+      <span class="tdq27-eyebrow">刊例 · 商业透明</span>
+      <h1 class="tdq27-h1">商业推广关系说明与阅读责任边界</h1>
+      <div class="tdq27-card tdq27-prose" style="display:grid;gap:14px;">
+        <p>
+          <strong>一、联盟推广链接透明披露：</strong>
+          本刊在品牌档案卡、榜单表格及对比工具中提供的外链注册入口均包含品牌邀请参数，并统一在 HTML 标签中标注 <span class="tdq27-mono">rel="nofollow sponsored noopener noreferrer"</span> 属性以明确区分商业外链。{SITE.disclosureText} 这类潜在分成是维持静态服务器托管、档案校对与技术教程编写的主要成本来源，但并不影响我们对套餐数学单价、缺点限制以及风险提示的客观记录。
+        </p>
+        <p>
+          <strong>二、第三方运营独立性与售后边界：</strong>
+          本刊所列 20 家服务商均为彼此独立的第三方网络服务机构，与本刊不存在任何隶属、控股或代运营关系。我们不代销充值卡密，无法查看任何访客在第三方网站上的账号订单、订阅余额或工单进度，亦无权替任何品牌承诺无条件退款、永久节点在线率或特定流媒体长期解锁保证。付款前请务必自行阅读对应官网公示的服务条款与退款门槛，尽量先以最低月付档位完成本地宽带适配检验。
+        </p>
+        <p>
+          <strong>三、参考资费时效与结账页为准原则：</strong>
+          全站展示的 78 档参考套餐、优惠码及周期标注均取自 2026-12 归档校对版本，旨在帮助读者把握品牌定价梯度与计费逻辑。由于服务商随时可能针对特定节假日调整促销折率、微调流量倍率或更换收银台汇率，最终应付款项与账户权益一律以您点击进入官方结账界面时实时显示的账单为准。
+        </p>
+        <p>
+          <strong>四、合法用途与网络规范提醒：</strong>
+          本刊所发布的代理客户端使用教程、传输协议解析与网络诊断知识仅服务于跨国科研文献检索、开源社区协作、外贸业务沟通及技术研究学习场景。请各位读者自觉遵守所在地适用的互联网法规以及各目标服务平台的用户协议，切勿将任何网络工具用于违规用途。
+        </p>
+      </div>
+    </div>
+  </section>
+</AlmanacLayout>

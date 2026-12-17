@@ -1,0 +1,3618 @@
+{
+  "meta": {
+    "site": "梯子大全2027 (tizidaquan2027.top)",
+    "totalPlanned": 200,
+    "batchSchedule": [
+      20,
+      20,
+      100,
+      60
+    ],
+    "ruleBasis": "最高指令_20261218_20加20加100加60批次机制更新完整版.txt",
+    "generatedAt": "2026-12-18T00:35:00+08:00"
+  },
+  "articles": [
+    {
+      "id": "ART-001",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "环球梯评测2027",
+      "slug": "huanqiuti-2027-review",
+      "targetUrl": "/articles/huanqiuti-2027-review/",
+      "title": "环球梯 2027 深度档案：10 档现售套餐、HQ66 折扣与专线架构解析",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-002",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "大佬云评测2027",
+      "slug": "dalaoyun-2027-review",
+      "targetUrl": "/articles/dalaoyun-2027-review/",
+      "title": "大佬云 2027 品牌解析：7 档月付年付买断与 IEPL/IPLC 参数拆解",
+      "relatedBrands": [
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-003",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "云界线评测2027",
+      "slug": "yunjiexian-2027-review",
+      "targetUrl": "/articles/yunjiexian-2027-review/",
+      "title": "云界线 2027 评测梳理：双档精简结构与 ¥22/150GB 单价评估",
+      "relatedBrands": [
+        "yunjiexian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-004",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "神行加速评测2027",
+      "slug": "shenxingjiasu-2027-review",
+      "targetUrl": "/articles/shenxingjiasu-2027-review/",
+      "title": "神行加速 2027 深度档案：四档阶梯流量配比与 sx0077 优惠核对",
+      "relatedBrands": [
+        "shenxingjiasu"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-005",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "榴莲云评测2027",
+      "slug": "liulianyun-2027-review",
+      "targetUrl": "/articles/liulianyun-2027-review/",
+      "title": "榴莲云 2027 套餐解读：140GB 到 750GB 榴莲王的梯次性价比",
+      "relatedBrands": [
+        "liulianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-006",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "闪电鼠评测2027",
+      "slug": "shandianshu-2027-review",
+      "targetUrl": "/articles/shandianshu-2027-review/",
+      "title": "闪电鼠 2027 档案核查：轻快至雷霆三档月付与 4-6 梯队定位说明",
+      "relatedBrands": [
+        "shandianshu"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-007",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "闪跃评测2027",
+      "slug": "shanyue-2027-review",
+      "targetUrl": "/articles/shanyue-2027-review/",
+      "title": "闪跃 2027 全档拆解：¥8 微光体验与 ¥134 跃迁 1TB 全年总量",
+      "relatedBrands": [
+        "shanyue"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-008",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "极连云评测2027",
+      "slug": "jilianyun-2027-review",
+      "targetUrl": "/articles/jilianyun-2027-review/",
+      "title": "极连云 2027 品牌剖析：¥9.9 轻量月付与 Trojan+VLESS 双协议价值",
+      "relatedBrands": [
+        "jilianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-009",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "光速云评测2027",
+      "slug": "guangsuyun-2027-review",
+      "targetUrl": "/articles/guangsuyun-2027-review/",
+      "title": "光速云 2027 综合解读：独立官网入口核验与 ¥18/¥28 月付结构",
+      "relatedBrands": [
+        "guangsuyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-010",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "可信云评测2027",
+      "slug": "kexinyun-2027-review",
+      "targetUrl": "/articles/kexinyun-2027-review/",
+      "title": "可信云 2027 档案分析：基础 150GB 月付与 kxy80 优惠口径说明",
+      "relatedBrands": [
+        "kexinyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-011",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "综合榜单与选购",
+      "intent": "决策导航",
+      "primaryKeyword": "2027稳定机场推荐",
+      "slug": "2027-stable-airport-guide",
+      "targetUrl": "/articles/2027-stable-airport-guide/",
+      "title": "2027 梯子大全总览：20 家固定排位机场结构与选购核心指标",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "yunjiexian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-012",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "便宜梯子推荐2027",
+      "slug": "budget-tizi-plans-2027",
+      "targetUrl": "/articles/budget-tizi-plans-2027/",
+      "title": "2027 低预算梯子盘点：10–25 元月付及百元内年付真实门槛比较",
+      "relatedBrands": [
+        "jilianyun",
+        "shanyue",
+        "huanqiuti",
+        "tiziyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-013",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "不限时流量包机场推荐",
+      "slug": "onetime-no-expiry-plans-guide",
+      "targetUrl": "/articles/onetime-no-expiry-plans-guide/",
+      "title": "不限时买断流量包怎么选？8 家支持不清零应急备份梯子全对照",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "tiziyun",
+        "feiv"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-014",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "年付机场推荐2027",
+      "slug": "annual-tizi-plans-comparison",
+      "targetUrl": "/articles/annual-tizi-plans-comparison/",
+      "title": "2027 百元级年付梯子对比：按月重置 60GB 与全年弹性总量差异",
+      "relatedBrands": [
+        "huanqiuti",
+        "sujie",
+        "tiziyun",
+        "shanyue"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-015",
+      "batch": 1,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "学生党梯子推荐",
+      "slug": "student-friendly-tizi-guide",
+      "targetUrl": "/articles/student-friendly-tizi-guide/",
+      "title": "学生与轻量办公梯子选型：¥96/年学生档与 ¥9.9 月付小包怎么权衡",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun",
+        "guangnianti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-016",
+      "batch": 1,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "Clash Verge Rev教程",
+      "slug": "clash-verge-rev-setup-guide",
+      "targetUrl": "/articles/clash-verge-rev-setup-guide/",
+      "title": "Clash Verge Rev 2027 配置全指南：Mihomo 内核订阅导入与规则分流",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-017",
+      "batch": 1,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "Shadowrocket小火箭教程",
+      "slug": "shadowrocket-ios-setup-guide",
+      "targetUrl": "/articles/shadowrocket-ios-setup-guide/",
+      "title": "iOS Shadowrocket（小火箭）VLESS 订阅配置、分流规则与省流技巧",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjiexian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-018",
+      "batch": 1,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "线路与协议",
+      "intent": "技术科普",
+      "primaryKeyword": "IEPL与IPLC专线区别",
+      "slug": "iepl-vs-iplc-vs-bgp-explained",
+      "targetUrl": "/articles/iepl-vs-iplc-vs-bgp-explained/",
+      "title": "IEPL、IPLC 与 BGP 多线到底差在哪？机场线路术语客观边界科普",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "feiv"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-019",
+      "batch": 1,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "VPN与机场区别",
+      "slug": "vpn-vs-airport-proxy-differences",
+      "targetUrl": "/articles/vpn-vs-airport-proxy-differences/",
+      "title": "传统海外 VPN 与机场代理有什么本质区别？分流自由度与风控对比",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-020",
+      "batch": 1,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "机场跑路避坑指南",
+      "slug": "avoid-airport-scam-risk-guide",
+      "targetUrl": "/articles/avoid-airport-scam-risk-guide/",
+      "title": "2027 梯子避坑方法论：如何识破虚假测速、过度承诺与长周期沉没风险",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-021",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "光年梯评测2027",
+      "slug": "guangnianti-2027-review",
+      "targetUrl": "/articles/guangnianti-2027-review/",
+      "title": "光年梯 2027 深度档案：¥18/110GB 入门与 ¥89 年付 50GB/月分析",
+      "relatedBrands": [
+        "guangnianti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-022",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "飞V评测2027",
+      "slug": "feiv-2027-review",
+      "targetUrl": "/articles/feiv-2027-review/",
+      "title": "飞V 2027 套餐解构：380GB/800GB 月付与 130GB 不限时包评估",
+      "relatedBrands": [
+        "feiv"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-023",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "暮光加速评测2027",
+      "slug": "muguangjiasu-2027-review",
+      "targetUrl": "/articles/muguangjiasu-2027-review/",
+      "title": "暮光加速 2027 档案梳理：标准 300GB 月付与全年 70GB 弹性总量区别",
+      "relatedBrands": [
+        "muguangjiasu"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-024",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "梯子云评测2027",
+      "slug": "tiziyun-2027-review",
+      "targetUrl": "/articles/tiziyun-2027-review/",
+      "title": "梯子云 2027 深度分析：¥89 年付保活 60GB 与 ¥169 买断包定位",
+      "relatedBrands": [
+        "tiziyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-025",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "边缘节点评测2027",
+      "slug": "bianyuanjiedian-2027-review",
+      "targetUrl": "/articles/bianyuanjiedian-2027-review/",
+      "title": "边缘节点 2027 品牌解析：IPLC/VLESS 双档配置与 xk808 折扣参考",
+      "relatedBrands": [
+        "bianyuanjiedian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-026",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "浪网评测2027",
+      "slug": "langwang-2027-review",
+      "targetUrl": "/articles/langwang-2027-review/",
+      "title": "浪网 2027 深度解读：BGP 多线、VLESS+Trojan 双协议与 80GB 年付",
+      "relatedBrands": [
+        "langwang"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-027",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "快狸评测2027",
+      "slug": "kuaili-2027-review",
+      "targetUrl": "/articles/kuaili-2027-review/",
+      "title": "快狸 2027 单档年付剖析：30~50GB/月弹性口径与下限成本折算",
+      "relatedBrands": [
+        "kuaili"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-028",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "速界评测2027",
+      "slug": "sujie-2027-review",
+      "targetUrl": "/articles/sujie-2027-review/",
+      "title": "速界 2027 套餐评测：极速版 150GB 与 ¥90/年 70GB 月度高配比分析",
+      "relatedBrands": [
+        "sujie"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-029",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "灵动云评测2027",
+      "slug": "lingdongyun-2027-review",
+      "targetUrl": "/articles/lingdongyun-2027-review/",
+      "title": "灵动云 2027 档案解读：双协议兼容、¥99 全年弹性与 ¥199 不限时包",
+      "relatedBrands": [
+        "lingdongyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-030",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌深度档案",
+      "intent": "商业评测",
+      "primaryKeyword": "隐形人评测2027",
+      "slug": "yinxingren-2027-review",
+      "targetUrl": "/articles/yinxingren-2027-review/",
+      "title": "隐形人 2027 深度解析：144GB/360GB 特色阶梯与 80GB 年付成本",
+      "relatedBrands": [
+        "yinxingren"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-031",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "大流量机场推荐2027",
+      "slug": "high-bandwidth-tizi-2027",
+      "targetUrl": "/articles/high-bandwidth-tizi-2027/",
+      "title": "每月 500GB–1200GB 大流量梯子横评：环球极客、榴莲王与飞V高端",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "liulianyun",
+        "feiv"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-032",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "ChatGPT与Claude机场选择",
+      "slug": "ai-tools-tizi-selection-guide",
+      "targetUrl": "/articles/ai-tools-tizi-selection-guide/",
+      "title": "AI 编程与大模型访问怎么挑梯子？低耗文本流量与风控注意事项",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjiexian",
+        "guangsuyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-033",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "主力与备用机场搭配",
+      "slug": "primary-and-backup-tizi-combo",
+      "targetUrl": "/articles/primary-and-backup-tizi-combo/",
+      "title": "主力月付 + 备用不清零双机场防断网搭配：成本控制在多少合适？",
+      "relatedBrands": [
+        "huanqiuti",
+        "tiziyun",
+        "shanyue"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-034",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "环球梯对比大佬云",
+      "slug": "huanqiuti-vs-dalaoyun",
+      "targetUrl": "/articles/huanqiuti-vs-dalaoyun/",
+      "title": "榜首双雄对比：环球梯（10档）vs 大佬云（7档）单价、优惠码与买断包差异",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-035",
+      "batch": 2,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "云界线对比神行加速",
+      "slug": "yunjiexian-vs-shenxingjiasu",
+      "targetUrl": "/articles/yunjiexian-vs-shenxingjiasu/",
+      "title": "二十元档月付正面比：云界线 ¥22/150GB 对阵神行加速 ¥23/120GB",
+      "relatedBrands": [
+        "yunjiexian",
+        "shenxingjiasu"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-036",
+      "batch": 2,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "v2rayN Windows教程",
+      "slug": "v2rayn-windows-vless-tutorial",
+      "targetUrl": "/articles/v2rayn-windows-vless-tutorial/",
+      "title": "Windows 端 v2rayN 2027 教程：Xray/sing-box 核心切换与 VLESS 调优",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-037",
+      "batch": 2,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "安卓机场客户端推荐",
+      "slug": "android-tizi-clients-comparison",
+      "targetUrl": "/articles/android-tizi-clients-comparison/",
+      "title": "Android 代理客户端横向选型：FlClash、v2rayNG、sing-box 与 Clash Mi",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-038",
+      "batch": 2,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "线路与协议",
+      "intent": "技术科普",
+      "primaryKeyword": "VLESS与Trojan区别",
+      "slug": "vless-vs-trojan-protocol-guide",
+      "targetUrl": "/articles/vless-vs-trojan-protocol-guide/",
+      "title": "VLESS 与 Trojan 协议深度对比：20 家品牌为何全员搭载 VLESS？",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun",
+        "langwang",
+        "lingdongyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-039",
+      "batch": 2,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "Clash分流规则与TUN模式",
+      "slug": "clash-tun-mode-and-routing-rules",
+      "targetUrl": "/articles/clash-tun-mode-and-routing-rules/",
+      "title": "系统代理 vs TUN 虚拟网卡模式：什么时候必须开 TUN？分流省流指南",
+      "relatedBrands": [
+        "huanqiuti",
+        "shandianshu"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-040",
+      "batch": 2,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "风险情报",
+      "primaryKeyword": "免费VPN与一元机场风险",
+      "slug": "free-vpn-and-ultra-cheap-risks",
+      "targetUrl": "/articles/free-vpn-and-ultra-cheap-risks/",
+      "title": "免费 VPN 与超低价机场有哪些隐私安全边界？为什么不宜用来登录核心账号",
+      "relatedBrands": [
+        "huanqiuti",
+        "kexinyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-041",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "环球梯对比云界线",
+      "slug": "huanqiuti-vs-yunjiexian",
+      "targetUrl": "/articles/huanqiuti-vs-yunjiexian/",
+      "title": "月付 ¥19 对比 ¥22：环球梯轻享与云界线 150GB 入门选购分析",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjiexian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-042",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "环球梯对比闪电鼠",
+      "slug": "huanqiuti-vs-shandianshu",
+      "targetUrl": "/articles/huanqiuti-vs-shandianshu/",
+      "title": "为什么榜首选环球梯而不是闪电鼠？全梯度覆盖与单 GB 账目比较",
+      "relatedBrands": [
+        "huanqiuti",
+        "shandianshu"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-043",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "大佬云对比榴莲云",
+      "slug": "dalaoyun-vs-liulianyun",
+      "targetUrl": "/articles/dalaoyun-vs-liulianyun/",
+      "title": "600GB 与 750GB 高阶大战：大佬云御云对比榴莲云榴莲王",
+      "relatedBrands": [
+        "dalaoyun",
+        "liulianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-044",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "神行加速对比榴莲云",
+      "slug": "shenxingjiasu-vs-liulianyun",
+      "targetUrl": "/articles/shenxingjiasu-vs-liulianyun/",
+      "title": "同价 ¥40/260GB 怎么挑？神行加速对比榴莲云全系梯次剖析",
+      "relatedBrands": [
+        "shenxingjiasu",
+        "liulianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-045",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "闪跃对比极连云",
+      "slug": "shanyue-vs-jilianyun",
+      "targetUrl": "/articles/shanyue-vs-jilianyun/",
+      "title": "¥8 体验 vs ¥9.9 轻量月付：闪跃与极连云超低月预算门槛对比",
+      "relatedBrands": [
+        "shanyue",
+        "jilianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-046",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "光速云对比光年梯",
+      "slug": "guangsuyun-vs-guangnianti",
+      "targetUrl": "/articles/guangsuyun-vs-guangnianti/",
+      "title": "同为 ¥18 月付入门：光速云 100GB 对比光年梯 110GB 与年付差距",
+      "relatedBrands": [
+        "guangsuyun",
+        "guangnianti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-047",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "梯子云对比速界",
+      "slug": "tiziyun-vs-sujie",
+      "targetUrl": "/articles/tiziyun-vs-sujie/",
+      "title": "百元内年付黑马对比：梯子云 ¥89/60GB 对阵速界 ¥90/70GB",
+      "relatedBrands": [
+        "tiziyun",
+        "sujie"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-048",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "暮光加速对比灵动云",
+      "slug": "muguangjiasu-vs-lingdongyun",
+      "targetUrl": "/articles/muguangjiasu-vs-lingdongyun/",
+      "title": "全年共用 70GB 弹性年包对决：暮光加速（¥109）vs 灵动云（¥99）",
+      "relatedBrands": [
+        "muguangjiasu",
+        "lingdongyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-049",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "隐形人对比浪网",
+      "slug": "yinxingren-vs-langwang",
+      "targetUrl": "/articles/yinxingren-vs-langwang/",
+      "title": "80GB 月度配额年付横评：隐形人（¥109）对比浪网（¥119）",
+      "relatedBrands": [
+        "yinxingren",
+        "langwang"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-050",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "飞V对比隐形人",
+      "slug": "feiv-vs-yinxingren",
+      "targetUrl": "/articles/feiv-vs-yinxingren/",
+      "title": "中大流量与买断组合比对：飞V 380GB（¥50）vs 隐形人 360GB（¥48）",
+      "relatedBrands": [
+        "feiv",
+        "yinxingren"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-051",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "极连云对比灵动云",
+      "slug": "jilianyun-vs-lingdongyun",
+      "targetUrl": "/articles/jilianyun-vs-lingdongyun/",
+      "title": "双协议 VLESS+Trojan 品牌对比：极连云纯月付对阵灵动云全周期",
+      "relatedBrands": [
+        "jilianyun",
+        "lingdongyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-052",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "可信云对比边缘节点",
+      "slug": "kexinyun-vs-bianyuanjiedian",
+      "targetUrl": "/articles/kexinyun-vs-bianyuanjiedian/",
+      "title": "双档极简专线对比：可信云 150GB（¥25）vs 边缘节点 120GB（¥22）",
+      "relatedBrands": [
+        "kexinyun",
+        "bianyuanjiedian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-053",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "快狸对比梯子云",
+      "slug": "kuaili-vs-tiziyun",
+      "targetUrl": "/articles/kuaili-vs-tiziyun/",
+      "title": "轻量年付专线抉择：快狸 ¥120 弹性下限对比梯子云 ¥89 保活",
+      "relatedBrands": [
+        "kuaili",
+        "tiziyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-054",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "环球梯对比闪跃",
+      "slug": "huanqiuti-vs-shanyue",
+      "targetUrl": "/articles/huanqiuti-vs-shanyue/",
+      "title": "年付大弹性对比：环球梯学生/不限时包 vs 闪跃跃迁 1TB 全年总量",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-055",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "20元以下月付机场盘点",
+      "slug": "under-20-cny-monthly-tizi-list",
+      "targetUrl": "/articles/under-20-cny-monthly-tizi-list/",
+      "title": "¥20 以内月付梯子全梳理：¥8 到 ¥19.99 六款真实现售门槛",
+      "relatedBrands": [
+        "shanyue",
+        "jilianyun",
+        "guangsuyun",
+        "guangnianti",
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-056",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "40到50元中档机场对比",
+      "slug": "40-to-52-cny-midtier-tizi",
+      "targetUrl": "/articles/40-to-52-cny-midtier-tizi/",
+      "title": "¥39–¥52 黄金中档月付横向算账：280GB 到 420GB 谁最省钱？",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue",
+        "yinxingren",
+        "feiv",
+        "shenxingjiasu",
+        "liulianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-057",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "机场单GB成本排行榜",
+      "slug": "cost-per-gb-ranking-78-plans",
+      "targetUrl": "/articles/cost-per-gb-ranking-78-plans/",
+      "title": "全站 78 档套餐单 GB 成本测算：哪些套餐突破 ¥0.11/GB 性价比线？",
+      "relatedBrands": [
+        "huanqiuti",
+        "sujie",
+        "tiziyun",
+        "shanyue"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-058",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "机场优惠码汇总2027",
+      "slug": "tizi-coupon-codes-2027-guide",
+      "targetUrl": "/articles/tizi-coupon-codes-2027-guide/",
+      "title": "2027 机场优惠码与邀请参数实查：HQ66、dly88 等 14 家有效码用法",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "yunjiexian",
+        "jilianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-059",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "环球梯核心专题",
+      "intent": "决策导航",
+      "primaryKeyword": "环球梯学生套餐深度解析",
+      "slug": "huanqiuti-student-plan-guide",
+      "targetUrl": "/articles/huanqiuti-student-plan-guide/",
+      "title": "环球学生套餐 ¥96/年深入拆解：月均 ¥8.00 适合哪些高校与科研场景？",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-060",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "环球梯核心专题",
+      "intent": "决策导航",
+      "primaryKeyword": "环球梯不限时流量包攻略",
+      "slug": "huanqiuti-onetime-packs-guide",
+      "targetUrl": "/articles/huanqiuti-onetime-packs-guide/",
+      "title": "从 ¥39 到 ¥688：环球梯四档一次性不限时流量包该如何精准选型",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-061",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "环球梯核心专题",
+      "intent": "决策导航",
+      "primaryKeyword": "环球梯优惠码HQ66教程",
+      "slug": "huanqiuti-hq66-coupon-tutorial",
+      "targetUrl": "/articles/huanqiuti-hq66-coupon-tutorial/",
+      "title": "环球梯 HQ66 优惠码使用全流程：参数校验与月付/年付结算注意",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-062",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "环球梯核心专题",
+      "intent": "决策导航",
+      "primaryKeyword": "环球梯月付五档选择指南",
+      "slug": "huanqiuti-five-monthly-tiers",
+      "targetUrl": "/articles/huanqiuti-five-monthly-tiers/",
+      "title": "110GB 到 1200GB：环球梯五档月付梯度哪一档最契合你的月消耗？",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-063",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "macOS开发者机场推荐",
+      "slug": "macos-developer-tizi-guide",
+      "targetUrl": "/articles/macos-developer-tizi-guide/",
+      "title": "macOS 开发者出海网络配置：GitHub/Homebrew/Docker 流量估算与选型",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "yunjiexian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-064",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "Windows办公梯子推荐",
+      "slug": "windows-office-tizi-selection",
+      "targetUrl": "/articles/windows-office-tizi-selection/",
+      "title": "Windows 跨国办公梯子配置：浏览器、邮件客户端与代理共存策略",
+      "relatedBrands": [
+        "huanqiuti",
+        "shenxingjiasu",
+        "guangsuyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-065",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "iOS与iPad双端机场选择",
+      "slug": "ios-ipad-multi-device-tizi",
+      "targetUrl": "/articles/ios-ipad-multi-device-tizi/",
+      "title": "iPhone 与 iPad 双端共用机场注意事项：设备数风控与省电设置",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue",
+        "sujie"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-066",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "4K流媒体机场流量测算",
+      "slug": "4k-streaming-bandwidth-calculation",
+      "targetUrl": "/articles/4k-streaming-bandwidth-calculation/",
+      "title": "看 4K Netflix 与 YouTube 每小时耗多少流量？反推最省钱的机场档位",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun",
+        "feiv"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-067",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "TikTok运营与IP需求辨析",
+      "slug": "tiktok-crossborder-ip-requirements",
+      "targetUrl": "/articles/tiktok-crossborder-ip-requirements/",
+      "title": "TikTok 与跨境电商选梯子误区：普通共享机场节点为何不等同原生独享 IP",
+      "relatedBrands": [
+        "huanqiuti",
+        "yinxingren"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-068",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "出差与短期旅行备用梯子",
+      "slug": "short-trip-backup-tizi-plans",
+      "targetUrl": "/articles/short-trip-backup-tizi-plans/",
+      "title": "短期差旅与偶发查阅选月付还是不限时？8 款低沉没成本方案推荐",
+      "relatedBrands": [
+        "shanyue",
+        "jilianyun",
+        "huanqiuti",
+        "tiziyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-069",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "家庭软路由多终端机场选型",
+      "slug": "home-openwrt-router-tizi-guide",
+      "targetUrl": "/articles/home-openwrt-router-tizi-guide/",
+      "title": "客厅软路由全家共享梯子怎么选套餐？300GB–1200GB 容量与并发建议",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "liulianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-070",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "科研检索与学术下载梯子",
+      "slug": "academic-research-tizi-guide",
+      "targetUrl": "/articles/academic-research-tizi-guide/",
+      "title": "Google Scholar、arXiv 与科研文献检索场景：高性价比轻量套餐筛选",
+      "relatedBrands": [
+        "huanqiuti",
+        "tiziyun",
+        "kexinyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-071",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "游戏商店与联机更新分流",
+      "slug": "gaming-store-download-routing-guide",
+      "targetUrl": "/articles/gaming-store-download-routing-guide/",
+      "title": "Steam/PSN/Switch 商店加速与大包直连分流：防止游戏下载吸干机场流量",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-072",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "轻量保活防失联梯子清单",
+      "slug": "always-on-backup-tizi-checklist",
+      "targetUrl": "/articles/always-on-backup-tizi-checklist/",
+      "title": "百元内年付保活梯子清单：主梯维护时如何 10 秒切到备用节点？",
+      "relatedBrands": [
+        "tiziyun",
+        "sujie",
+        "huanqiuti",
+        "guangnianti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-073",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "按月重置vs全年弹性总量",
+      "slug": "monthly-reset-vs-annual-pool",
+      "targetUrl": "/articles/monthly-reset-vs-annual-pool/",
+      "title": "每月清零 60GB 与全年共享 70GB/1TB 有多大区别？波动用量群体必看",
+      "relatedBrands": [
+        "shanyue",
+        "muguangjiasu",
+        "lingdongyun",
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-074",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "月付试错防坑工作流",
+      "slug": "monthly-trial-first-workflow",
+      "targetUrl": "/articles/monthly-trial-first-workflow/",
+      "title": "为什么新机场永远建议先买最低月付？三步检验本地宽带适配度",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun",
+        "shanyue"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-075",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "600GB到1200GB大包对比",
+      "slug": "600gb-to-1200gb-heavy-tiers",
+      "targetUrl": "/articles/600gb-to-1200gb-heavy-tiers/",
+      "title": "600GB 以上月付重度包横向评测：环球尊享/极客、御云与榴莲王",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "liulianyun",
+        "shanyue"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-076",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "100GB到150GB入门对比",
+      "slug": "100gb-to-150gb-starter-comparison",
+      "targetUrl": "/articles/100gb-to-150gb-starter-comparison/",
+      "title": "100–150GB 常规入门档密集比价：14 家品牌定价 ¥18–¥30 全览",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangnianti",
+        "guangsuyun",
+        "yunjiexian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-077",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "双协议机场选购价值",
+      "slug": "dual-protocol-tizi-benefits",
+      "targetUrl": "/articles/dual-protocol-tizi-benefits/",
+      "title": "极连云、浪网、灵动云支持 VLESS+Trojan 双协议：哪些设备真正用得上？",
+      "relatedBrands": [
+        "jilianyun",
+        "langwang",
+        "lingdongyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-078",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "综合榜单与选购",
+      "intent": "决策导航",
+      "primaryKeyword": "2027新手机场第一站指南",
+      "slug": "first-time-tizi-buyer-roadmap",
+      "targetUrl": "/articles/first-time-tizi-buyer-roadmap/",
+      "title": "完全新手第一次选梯子从哪步开始？品牌、客户端、预算与规则四步图谱",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-079",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "综合榜单与选购",
+      "intent": "决策导航",
+      "primaryKeyword": "机场官网与推广入口辨别",
+      "slug": "official-domain-vs-affiliate-entry",
+      "targetUrl": "/articles/official-domain-vs-affiliate-entry/",
+      "title": "为什么机场域名经常带有 Hash 和随机前缀？如何安全验证可信入口",
+      "relatedBrands": [
+        "guangsuyun",
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-080",
+      "batch": 3,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "综合榜单与选购",
+      "intent": "决策导航",
+      "primaryKeyword": "2027专线机场真伪辨别",
+      "slug": "verify-iepl-iplc-claims-guide",
+      "targetUrl": "/articles/verify-iepl-iplc-claims-guide/",
+      "title": "如何理性看待“IEPL 物理专线”宣传？没有测试环境时应看哪些硬指标",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "bianyuanjiedian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-081",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "FlClash多端配置教程",
+      "slug": "flclash-cross-platform-guide",
+      "targetUrl": "/articles/flclash-cross-platform-guide/",
+      "title": "FlClash 跨平台安装与 Mihomo 配置教程：Windows 与 Android 同步上手",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-082",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "Mihomo内核核心原理",
+      "slug": "mihomo-clash-meta-core-guide",
+      "targetUrl": "/articles/mihomo-clash-meta-core-guide/",
+      "title": "Clash Meta（Mihomo）核心演进解析：为什么旧版 Clash 读不出 VLESS？",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjiexian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-083",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "sing-box桌面与移动端教程",
+      "slug": "sing-box-client-configuration-guide",
+      "targetUrl": "/articles/sing-box-client-configuration-guide/",
+      "title": "sing-box 统一内核客户端入门：结构化规则集与低内存优势实操",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-084",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "Hiddify开源客户端指南",
+      "slug": "hiddify-one-click-setup-guide",
+      "targetUrl": "/articles/hiddify-one-click-setup-guide/",
+      "title": "Hiddify 全平台中文配置手册：一键导入订阅、分流开关与常见报错",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangsuyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-085",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "Stash苹果生态进阶指南",
+      "slug": "stash-ios-macos-override-guide",
+      "targetUrl": "/articles/stash-ios-macos-override-guide/",
+      "title": "Stash 在 iPhone 与 Mac 上的覆写（Override）玩法：精准控制流媒体规则",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-086",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "v2rayNG安卓配置教程",
+      "slug": "v2rayng-android-vless-setup",
+      "targetUrl": "/articles/v2rayng-android-vless-setup/",
+      "title": "Android 轻量客户端 v2rayNG 配置 VLESS 节点、分应用代理与时间校准",
+      "relatedBrands": [
+        "jilianyun",
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-087",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "Clash Mi轻量客户端说明",
+      "slug": "clash-mi-lightweight-client-guide",
+      "targetUrl": "/articles/clash-mi-lightweight-client-guide/",
+      "title": "Clash Mi 轻量级客户端适配指南：多平台界面统一与快速订阅切换",
+      "relatedBrands": [
+        "huanqiuti",
+        "shenxingjiasu"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-088",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "Karing客户端入门",
+      "slug": "karing-proxy-client-guide",
+      "targetUrl": "/articles/karing-proxy-client-guide/",
+      "title": "Karing 代理工具上手教程：基于 sing-box 核心的规则路由与节点测速",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-089",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "OpenClash路由器配置",
+      "slug": "openclash-openwrt-setup-guide",
+      "targetUrl": "/articles/openclash-openwrt-setup-guide/",
+      "title": "OpenWrt 路由器 OpenClash 插件实战：切换到 Mihomo 内核与内存优化",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-090",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "Quantumult X与VLESS兼容",
+      "slug": "quantumult-x-vless-compatibility",
+      "targetUrl": "/articles/quantumult-x-vless-compatibility/",
+      "title": "Quantumult X（圈 X）用户注意事项：对 VLESS 与 Trojan 的支持边界",
+      "relatedBrands": [
+        "jilianyun",
+        "langwang",
+        "lingdongyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-091",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "Surge订阅转换与配置",
+      "slug": "surge-macos-ios-subscription-guide",
+      "targetUrl": "/articles/surge-macos-ios-subscription-guide/",
+      "title": "macOS/iOS Surge 使用机场订阅：托管配置、节点转换与 Trojan 兼容要点",
+      "relatedBrands": [
+        "jilianyun",
+        "langwang"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-092",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "Windows系统代理设置",
+      "slug": "windows-system-proxy-conflicts",
+      "targetUrl": "/articles/windows-system-proxy-conflicts/",
+      "title": "Windows 代理与微信/企业内网软件打架？系统代理白名单与端口排查",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-093",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端安装配置",
+      "intent": "教程指引",
+      "primaryKeyword": "macOS网络位置与代理",
+      "slug": "macos-network-location-proxy",
+      "targetUrl": "/articles/macos-network-location-proxy/",
+      "title": "macOS 下终端命令行（curl/git/brew）不走代理怎么办？环境变量设置法",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-094",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "机场订阅导入失败排查",
+      "slug": "subscription-import-failed-fix",
+      "targetUrl": "/articles/subscription-import-failed-fix/",
+      "title": "机场订阅链接更新失败或解析报错的 7 个常见原因与逐项恢复步骤",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangsuyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-095",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "订阅格式不兼容转换",
+      "slug": "subscription-format-conversion-guide",
+      "targetUrl": "/articles/subscription-format-conversion-guide/",
+      "title": "机场只给 Clash 订阅但想用 v2rayN 或 sing-box？本地规则转换安全方案",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-096",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "DNS防泄漏与FakeIP",
+      "slug": "dns-leak-prevention-fakeip-guide",
+      "targetUrl": "/articles/dns-leak-prevention-fakeip-guide/",
+      "title": "代理客户端 DNS 泄漏检测与 Fake-IP vs Redir-Host 模式选择解析",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-097",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "GeoSite与GeoIP规则更新",
+      "slug": "geosite-geoip-rule-maintenance",
+      "targetUrl": "/articles/geosite-geoip-rule-maintenance/",
+      "title": "为什么国内网站突然变慢或走代理？定期更新 GeoSite/GeoIP 规则库教程",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-098",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "节点超时与真连接测速",
+      "slug": "node-timeout-and-url-test-explained",
+      "targetUrl": "/articles/node-timeout-and-url-test-explained/",
+      "title": "客户端测延迟显示超时或 -1 怎么回事？TCP Ping 与 URL-Test 原理辨析",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-099",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "流量倍率计算与避坑",
+      "slug": "traffic-multiplier-explained",
+      "targetUrl": "/articles/traffic-multiplier-explained/",
+      "title": "机场节点后面标着 x1、x2、x0.5 是什么意思？倍率如何影响每月剩余流量",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-100",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "Clash客户端无法启动修复",
+      "slug": "clash-verge-service-mode-fix",
+      "targetUrl": "/articles/clash-verge-service-mode-fix/",
+      "title": "Clash Verge Rev 服务模式安装失败或开机端口占用 7897 的修复步骤",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-101",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "线路与协议",
+      "intent": "技术科普",
+      "primaryKeyword": "VLESS与Reality传输详解",
+      "slug": "vless-and-tls-reality-overview",
+      "targetUrl": "/articles/vless-and-tls-reality-overview/",
+      "title": "VLESS 协议技术概览：无状态设计、TLS 握手开销与现代代理传输演进",
+      "relatedBrands": [
+        "huanqiuti",
+        "bianyuanjiedian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-102",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "线路与协议",
+      "intent": "技术科普",
+      "primaryKeyword": "Trojan协议为何长盛不衰",
+      "slug": "trojan-protocol-tls-mechanism",
+      "targetUrl": "/articles/trojan-protocol-tls-mechanism/",
+      "title": "Trojan 协议原理解析：为什么部分老客户端和复杂校园网依然偏好它？",
+      "relatedBrands": [
+        "jilianyun",
+        "langwang",
+        "lingdongyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-103",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "线路与协议",
+      "intent": "技术科普",
+      "primaryKeyword": "Hysteria2与QUIC协议科普",
+      "slug": "hysteria2-quic-protocol-explained",
+      "targetUrl": "/articles/hysteria2-quic-protocol-explained/",
+      "title": "Hysteria 2 与传统 TCP 代理对比：UDP/QUIC 拥塞控制与运营商 QoS 限制",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-104",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "线路与协议",
+      "intent": "技术科普",
+      "primaryKeyword": "Shadowsocks演变与现状",
+      "slug": "shadowsocks-protocol-evolution",
+      "targetUrl": "/articles/shadowsocks-protocol-evolution/",
+      "title": "从 Shadowsocks 到 AEAD-2022：为什么 2027 新建专线机场普遍转向 VLESS？",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-105",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "线路与协议",
+      "intent": "技术科普",
+      "primaryKeyword": "中转机场与直连机场差异",
+      "slug": "relay-vs-direct-routing-explained",
+      "targetUrl": "/articles/relay-vs-direct-routing-explained/",
+      "title": "直连机场、公网中转与专线入口三层架构差异：各自适合什么网络条件？",
+      "relatedBrands": [
+        "huanqiuti",
+        "feiv"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-106",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "线路与协议",
+      "intent": "技术科普",
+      "primaryKeyword": "香港日本新加坡美国节点怎么选",
+      "slug": "hk-jp-sg-us-node-region-guide",
+      "targetUrl": "/articles/hk-jp-sg-us-node-region-guide/",
+      "title": "香港、日本、新加坡、美国与冷门地区节点各自的地理延迟与常见用途",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-107",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "线路与协议",
+      "intent": "技术科普",
+      "primaryKeyword": "原生IP与广播IP辨析",
+      "slug": "native-ip-vs-announced-ip",
+      "targetUrl": "/articles/native-ip-vs-announced-ip/",
+      "title": "什么是原生 IP、家宽 IP 与机房广播 IP？解锁流媒体和防风控的关键差别",
+      "relatedBrands": [
+        "huanqiuti",
+        "yinxingren"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-108",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "性能与测量方法",
+      "intent": "技术科普",
+      "primaryKeyword": "晚高峰测速科学方法",
+      "slug": "peak-hour-speed-testing-methodology",
+      "targetUrl": "/articles/peak-hour-speed-testing-methodology/",
+      "title": "为什么白天跑满宽带晚高峰却卡顿？20:00–23:00 科学测速采样方法论",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-109",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "性能与测量方法",
+      "intent": "技术科普",
+      "primaryKeyword": "延迟抖动与丢包率解读",
+      "slug": "latency-jitter-packet-loss-guide",
+      "targetUrl": "/articles/latency-jitter-packet-loss-guide/",
+      "title": "不能只看 Ping 值：网速之外的网络抖动（Jitter）与丢包率对体验的影响",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-110",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "性能与测量方法",
+      "intent": "技术科普",
+      "primaryKeyword": "单线程与多线程测速区别",
+      "slug": "single-vs-multi-thread-speedtest",
+      "targetUrl": "/articles/single-vs-multi-thread-speedtest/",
+      "title": "测速工具单线程 vs 多线程结果差几倍？看 4K 视频和下载文件该看哪项",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-111",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "故障诊断",
+      "intent": "教程指引",
+      "primaryKeyword": "订阅链接打不开如何排查",
+      "slug": "cannot-fetch-subscription-url-fix",
+      "targetUrl": "/articles/cannot-fetch-subscription-url-fix/",
+      "title": "订阅链接在浏览器或客户端拉取超时的常见排查清单与本地 DNS 切换",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangsuyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-112",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "故障诊断",
+      "intent": "教程指引",
+      "primaryKeyword": "断网后浏览器打不开国内站",
+      "slug": "broken-proxy-after-unclean-exit",
+      "targetUrl": "/articles/broken-proxy-after-unclean-exit/",
+      "title": "电脑关机或客户端异常退出后国内网页也打不开？清理残留系统代理设置",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-113",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "故障诊断",
+      "intent": "教程指引",
+      "primaryKeyword": "iOS切换WiFi和5G断流优化",
+      "slug": "ios-network-switch-reconnect-tips",
+      "targetUrl": "/articles/ios-network-switch-reconnect-tips/",
+      "title": "iPhone 从 Wi-Fi 切到 5G 后代理卡死？Shadowrocket 与 Stash 保活设置",
+      "relatedBrands": [
+        "huanqiuti",
+        "yinxingren"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-114",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "故障诊断",
+      "intent": "教程指引",
+      "primaryKeyword": "Git与Python终端代理配置",
+      "slug": "cli-git-pip-npm-proxy-setup",
+      "targetUrl": "/articles/cli-git-pip-npm-proxy-setup/",
+      "title": "命令行开发必备：Git、npm、pip 与 Docker 守护进程如何正确走本地代理",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-115",
+      "batch": 3,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "故障诊断",
+      "intent": "教程指引",
+      "primaryKeyword": "手机端耗电异常排查",
+      "slug": "mobile-proxy-battery-drain-fix",
+      "targetUrl": "/articles/mobile-proxy-battery-drain-fix/",
+      "title": "挂着代理客户端手机发热掉电快？排查回环规则、DNS 频发与后台日志",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangnianti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-116",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "VPN推荐与机场区别全景",
+      "slug": "vpn-vs-proxy-comprehensive-guide",
+      "targetUrl": "/articles/vpn-vs-proxy-comprehensive-guide/",
+      "title": "2027 商业 VPN 与机场全维度比较：加密隧道、多跳分流与定价机制",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-117",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "手机VPN与代理App差异",
+      "slug": "mobile-vpn-vs-proxy-clients",
+      "targetUrl": "/articles/mobile-vpn-vs-proxy-clients/",
+      "title": "手机端一键 VPN 软件 vs Shadowrocket/FlClash 自定义订阅客户端怎么选",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-118",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "电脑VPN与Clash体验对比",
+      "slug": "desktop-vpn-vs-clash-verge",
+      "targetUrl": "/articles/desktop-vpn-vs-clash-verge/",
+      "title": "Windows/Mac 安装传统 VPN 客户端与 Clash Verge Rev 日常办公对比",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-119",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "网络加速器与机场区别",
+      "slug": "game-booster-vs-tizi-airport",
+      "targetUrl": "/articles/game-booster-vs-tizi-airport/",
+      "title": "游戏加速器与科学上网梯子能互相替代吗？合规范围与路由调度差异",
+      "relatedBrands": [
+        "huanqiuti",
+        "shenxingjiasu"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-120",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "付费VPN价格对比参考",
+      "slug": "commercial-vpn-pricing-model-vs-tizi",
+      "targetUrl": "/articles/commercial-vpn-pricing-model-vs-tizi/",
+      "title": "海外主流付费 VPN 按月/两年订阅制与国内机场按流量梯度计费差异",
+      "relatedBrands": [
+        "huanqiuti",
+        "sujie"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-121",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "安卓VPN与v2rayNG对比",
+      "slug": "android-vpn-vs-v2rayng-setup",
+      "targetUrl": "/articles/android-vpn-vs-v2rayng-setup/",
+      "title": "安卓生态免费 VPN 风险警示与开源代理客户端的权限透明优势",
+      "relatedBrands": [
+        "jilianyun",
+        "tiziyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-122",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "iPhone VPN配置机制科普",
+      "slug": "iphone-network-extension-vpn-explained",
+      "targetUrl": "/articles/iphone-network-extension-vpn-explained/",
+      "title": "iOS NetworkExtension 框架科普：为什么小火箭也会在状态栏显示 VPN 图标",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-123",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "WireGuard与VLESS区别",
+      "slug": "wireguard-vs-vless-architecture",
+      "targetUrl": "/articles/wireguard-vs-vless-architecture/",
+      "title": "现代 VPN 协议 WireGuard 与机场协议 VLESS 在跨境弱网环境下的设计差异",
+      "relatedBrands": [
+        "huanqiuti",
+        "bianyuanjiedian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-124",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "机场跑路预警信号清单",
+      "slug": "airport-exit-scam-warning-signs",
+      "targetUrl": "/articles/airport-exit-scam-warning-signs/",
+      "title": "跑路预警识别清单：长期超高返佣、只推多年付大包与官网频换的信号",
+      "relatedBrands": [
+        "huanqiuti",
+        "tiziyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-125",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "机场官网打不开怎么判断",
+      "slug": "airport-domain-unreachable-triage",
+      "targetUrl": "/articles/airport-domain-unreachable-triage/",
+      "title": "机场官网突然打不开就是跑路了吗？先分清域名阻断、CDN 异常与停止运营",
+      "relatedBrands": [
+        "guangsuyun",
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-126",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "长期年付订阅的风险控制",
+      "slug": "long-term-subscription-risk-control",
+      "targetUrl": "/articles/long-term-subscription-risk-control/",
+      "title": "为什么不建议一次性预付三年甚至永久套餐？订阅周期的风控平衡原则",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-127",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "虚假测速图识别方法",
+      "slug": "spot-fake-speedtest-screenshots",
+      "targetUrl": "/articles/spot-fake-speedtest-screenshots/",
+      "title": "评测文章里的虚假测速图怎么辨别？本地缓存、内网回环与无环境标注漏洞",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-128",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "机场退款与售后条款核对",
+      "slug": "check-refund-and-tos-before-buying",
+      "targetUrl": "/articles/check-refund-and-tos-before-buying/",
+      "title": "下单前 30 秒必看：核查官网服务条款中的退款门槛、并发数与违禁规则",
+      "relatedBrands": [
+        "huanqiuti",
+        "shandianshu"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-129",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "机场停止运营后的替代迁移",
+      "slug": "airport-shutdown-migration-checklist",
+      "targetUrl": "/articles/airport-shutdown-migration-checklist/",
+      "title": "常用梯子停止运营后的平替迁移步骤：清理旧订阅、重测月付及多梯备用",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "tiziyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-130",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "机场隐私保护与TLS安全",
+      "slug": "proxy-privacy-and-tls-hygiene",
+      "targetUrl": "/articles/proxy-privacy-and-tls-hygiene/",
+      "title": "通过第三方代理节点上网时机场能看到什么？HTTPS 全程加密与审计日志科普",
+      "relatedBrands": [
+        "huanqiuti",
+        "kexinyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-131",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "第三方订阅客户端下载安全",
+      "slug": "verify-client-checksum-and-source",
+      "targetUrl": "/articles/verify-client-checksum-and-source/",
+      "title": "防木马必备：从 GitHub 官方库下载 Clash Verge Rev/v2rayN 并校验哈希教程",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-132",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "低价灵车与超售模式解析",
+      "slug": "why-oversold-cheap-nodes-fail",
+      "targetUrl": "/articles/why-oversold-cheap-nodes-fail/",
+      "title": "一元机场与极低价套餐为何晚高峰必卡？从带宽采购成本理解超售逻辑",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-133",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "账号共享与审计封号规则",
+      "slug": "account-sharing-and-device-limits",
+      "targetUrl": "/articles/account-sharing-and-device-limits/",
+      "title": "多人合租同一机场账号的风险：并发 IP 检测、设备踢下线与账号冻结机制",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-134",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "历史23家与现役20家隔离说明",
+      "slug": "why-legacy-23-brands-isolated",
+      "targetUrl": "/articles/why-legacy-23-brands-isolated/",
+      "title": "为什么本站在现役榜单严格隔离早年 23 家旧档案？数据治理与去陈旧化原则",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-135",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "推广链接与官网链接安全核对",
+      "slug": "verify-affiliate-hash-and-phishing",
+      "targetUrl": "/articles/verify-affiliate-hash-and-phishing/",
+      "title": "识别高仿钓鱼面板：为什么正规带参入口会保留固定邀请 Hash 与 HTTPS 证书",
+      "relatedBrands": [
+        "guangsuyun",
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-136",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "机场平替筛选矩阵",
+      "slug": "airport-alternative-selection-matrix",
+      "targetUrl": "/articles/airport-alternative-selection-matrix/",
+      "title": "当你当前梯子涨价或限流：按预算、协议与买断需求快速寻找同级平替",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjiexian",
+        "feiv",
+        "sujie"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-137",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "多端设备时间同步安全",
+      "slug": "system-clock-sync-for-tls-vless",
+      "targetUrl": "/articles/system-clock-sync-for-tls-vless/",
+      "title": "为什么系统时间偏差两分钟就会导致全部 VLESS 节点失灵？NTP 校时教程",
+      "relatedBrands": [
+        "huanqiuti",
+        "kexinyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-138",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "浏览器扩展代理与系统客户端",
+      "slug": "browser-proxy-extension-vs-client",
+      "targetUrl": "/articles/browser-proxy-extension-vs-client/",
+      "title": "SwitchyOmega 浏览器插件配合本地代理核心：实现极细粒度按域名分流",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-139",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "Shadowsocks端口与本地安全",
+      "slug": "local-socks5-port-security-guide",
+      "targetUrl": "/articles/local-socks5-port-security-guide/",
+      "title": "关闭允许局域网连接（Allow LAN）还是开启密码鉴权？本地代理端口安全习惯",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-140",
+      "batch": 3,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "企业合规出境专线与个人机场",
+      "slug": "enterprise-sdwan-vs-personal-proxy",
+      "targetUrl": "/articles/enterprise-sdwan-vs-personal-proxy/",
+      "title": "外贸公司申请合规国际专线（SD-WAN）与个人代理机场的法规及定位边界",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-141",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "30元以内150GB机场汇总",
+      "slug": "under-30-cny-150gb-plans",
+      "targetUrl": "/articles/under-30-cny-150gb-plans/",
+      "title": "¥22–¥30 买 150GB 月付谁最划算？云界线、大佬云、可信云、飞V、速界、浪网横评",
+      "relatedBrands": [
+        "yunjiexian",
+        "dalaoyun",
+        "kexinyun",
+        "feiv",
+        "sujie",
+        "langwang"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-142",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "60元到75元大包选择",
+      "slug": "60-to-75-cny-heavy-plans",
+      "targetUrl": "/articles/60-to-75-cny-heavy-plans/",
+      "title": "¥60–¥73 价位怎么买最多流量？榴莲云 420GB、神行 520GB、大佬云 600GB 与环球尊享",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "shenxingjiasu",
+        "liulianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-143",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "89到99元百元内年付",
+      "slug": "89-to-99-cny-annual-plans",
+      "targetUrl": "/articles/89-to-99-cny-annual-plans/",
+      "title": "¥89–¥99 年度预算全解析：梯子云、光年梯、速界与环球学生套餐对比",
+      "relatedBrands": [
+        "tiziyun",
+        "guangnianti",
+        "sujie",
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-144",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "100元以上年付档对比",
+      "slug": "over-100-cny-annual-plans",
+      "targetUrl": "/articles/over-100-cny-annual-plans/",
+      "title": "¥109–¥134 进阶年付档对照：暮光 70GB、隐形人 80GB/月、浪网 80GB/月与闪跃 1TB",
+      "relatedBrands": [
+        "muguangjiasu",
+        "yinxingren",
+        "langwang",
+        "shanyue",
+        "kuaili"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-145",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "100元以下一次性买断包",
+      "slug": "under-100-cny-onetime-packs",
+      "targetUrl": "/articles/under-100-cny-onetime-packs/",
+      "title": "百元内不清零流量包对比：环球备用包（¥39）、大佬云随心包（¥99）与环球随行包",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-146",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "150到250元买断流量包",
+      "slug": "150-to-250-cny-onetime-packs",
+      "targetUrl": "/articles/150-to-250-cny-onetime-packs/",
+      "title": "¥169–¥239 中容量不限时包盘点：120GB 到 180GB 永久备份单价计算",
+      "relatedBrands": [
+        "tiziyun",
+        "feiv",
+        "lingdongyun",
+        "dalaoyun",
+        "muguangjiasu",
+        "yinxingren",
+        "langwang"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-147",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "套餐与预算决策",
+      "intent": "比价决策",
+      "primaryKeyword": "300元以上海量不限时包",
+      "slug": "heavy-onetime-packs-400gb-1000gb",
+      "targetUrl": "/articles/heavy-onetime-packs-400gb-1000gb/",
+      "title": "大容量不清零需求选型：环球灵活包 400GB（¥299）与环球海量包 1000GB（¥688）",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-148",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "大佬云对比云界线",
+      "slug": "dalaoyun-vs-yunjiexian",
+      "targetUrl": "/articles/dalaoyun-vs-yunjiexian/",
+      "title": "固定第 2 名对阵第 3 名：大佬云 7 档扩展性与云界线极简双档适用人群差异",
+      "relatedBrands": [
+        "dalaoyun",
+        "yunjiexian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-149",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "榴莲云对比闪电鼠",
+      "slug": "liulianyun-vs-shandianshu",
+      "targetUrl": "/articles/liulianyun-vs-shandianshu/",
+      "title": "4-6 梯队内部对照：榴莲云（5 档含 750GB）对比闪电鼠（4 档含 500GB）",
+      "relatedBrands": [
+        "liulianyun",
+        "shandianshu"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-150",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "闪电鼠对比神行加速",
+      "slug": "shandianshu-vs-shenxingjiasu",
+      "targetUrl": "/articles/shandianshu-vs-shenxingjiasu/",
+      "title": "250GB 与 260GB 同价位正面战：闪电鼠疾速版对比神行加速基础包",
+      "relatedBrands": [
+        "shandianshu",
+        "shenxingjiasu"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-151",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "极连云对比光速云",
+      "slug": "jilianyun-vs-guangsuyun",
+      "targetUrl": "/articles/jilianyun-vs-guangsuyun/",
+      "title": "固定第 8 名对比第 9 名：¥9.9 双协议轻量 vs ¥18 附独立官网入门",
+      "relatedBrands": [
+        "jilianyun",
+        "guangsuyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-152",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "光年梯对比边缘节点",
+      "slug": "guangnianti-vs-bianyuanjiedian",
+      "targetUrl": "/articles/guangnianti-vs-bianyuanjiedian/",
+      "title": "入门专线对比：光年梯 ¥18/110GB（GNT80）vs 边缘节点 ¥22/120GB（xk808）",
+      "relatedBrands": [
+        "guangnianti",
+        "bianyuanjiedian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-153",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "光速云对比速界",
+      "slug": "guangsuyun-vs-sujie",
+      "targetUrl": "/articles/guangsuyun-vs-sujie/",
+      "title": "均提供 200GB 上下与年付特惠：光速云 AMM 对比速界 sujie888",
+      "relatedBrands": [
+        "guangsuyun",
+        "sujie"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-154",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "可信云对比梯子云",
+      "slug": "kexinyun-vs-tiziyun",
+      "targetUrl": "/articles/kexinyun-vs-tiziyun/",
+      "title": "kxy80 折扣双档对比梯子云 ¥89 年付保活与 120GB 不限时应急包",
+      "relatedBrands": [
+        "kexinyun",
+        "tiziyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-155",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "品牌横向对比",
+      "intent": "对比决策",
+      "primaryKeyword": "飞V对比暮光加速",
+      "slug": "feiv-vs-muguangjiasu",
+      "targetUrl": "/articles/feiv-vs-muguangjiasu/",
+      "title": "飞V（IEPL/BGP 最高 800GB）对比暮光加速（IPLC/BGP 标准 300GB）",
+      "relatedBrands": [
+        "feiv",
+        "muguangjiasu"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-156",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "电信宽带用户选机场",
+      "slug": "china-telecom-network-tizi-tips",
+      "targetUrl": "/articles/china-telecom-network-tizi-tips/",
+      "title": "中国电信国际出口特征科普：为什么电信用户更需要关注 IEPL/BGP 入口质量",
+      "relatedBrands": [
+        "huanqiuti",
+        "feiv",
+        "langwang"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-157",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "联通宽带用户选机场",
+      "slug": "china-unicom-network-tizi-tips",
+      "targetUrl": "/articles/china-unicom-network-tizi-tips/",
+      "title": "中国联通用户选梯子特点分析：北方/南方路由差异与低成本月付验证策略",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjiexian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-158",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "移动宽带与校园网选机场",
+      "slug": "china-mobile-campus-net-tizi",
+      "targetUrl": "/articles/china-mobile-campus-net-tizi/",
+      "title": "中国移动家宽与高校校园网接入注意：NAT 类型、端口封锁与双协议备选",
+      "relatedBrands": [
+        "jilianyun",
+        "langwang",
+        "lingdongyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-159",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "Linux桌面与服务器代理",
+      "slug": "linux-desktop-and-cli-proxy",
+      "targetUrl": "/articles/linux-desktop-and-cli-proxy/",
+      "title": "Ubuntu/Arch Linux 桌面与无头服务器配置 Clash Meta / sing-box 指南",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-160",
+      "batch": 4,
+      "pillar": "core-decision",
+      "pillarLabel": "机场推荐与商业决策",
+      "cluster": "场景决策",
+      "intent": "场景匹配",
+      "primaryKeyword": "海外华人回国vs国内出境",
+      "slug": "outbound-vs-inbound-proxy-clarity",
+      "targetUrl": "/articles/outbound-vs-inbound-proxy-clarity/",
+      "title": "区分“出境机场”与“回国加速器”：避免买错方向浪费全年套餐预算",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-161",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "Clash分流规则编写入门",
+      "slug": "clash-custom-rules-syntax-guide",
+      "targetUrl": "/articles/clash-custom-rules-syntax-guide/",
+      "title": "看懂 Clash YAML 分流语法：DOMAIN-SUFFIX、IP-CIDR 与 MATCH 兜底顺序",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-162",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "sing-box规则集rule-set",
+      "slug": "sing-box-srs-rule-set-guide",
+      "targetUrl": "/articles/sing-box-srs-rule-set-guide/",
+      "title": "sing-box 1.8+ 二进制规则集（.srs）迁移说明：内存减半与毫秒匹配",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-163",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "Shadowrocket懒人规则配置",
+      "slug": "shadowrocket-module-and-rules",
+      "targetUrl": "/articles/shadowrocket-module-and-rules/",
+      "title": "iPhone 小火箭配置模块与远程规则集：兼顾广告拦截与分流准确性",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-164",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "多机场订阅聚合与故障切换",
+      "slug": "multi-provider-fallback-group",
+      "targetUrl": "/articles/multi-provider-fallback-group/",
+      "title": "在 Clash Verge Rev 中使用 proxy-providers 把主力与备用机场合并到一个策略组",
+      "relatedBrands": [
+        "huanqiuti",
+        "tiziyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-165",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "URL-Test自动测速间隔设置",
+      "slug": "url-test-interval-best-practices",
+      "targetUrl": "/articles/url-test-interval-best-practices/",
+      "title": "为什么自动测速间隔设成 10 秒反而容易被封或耗流量？合理间隔参数推荐",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-166",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "局域网共享代理给Switch和PS5",
+      "slug": "lan-proxy-for-consoles-guide",
+      "targetUrl": "/articles/lan-proxy-for-consoles-guide/",
+      "title": "开启 Allow LAN 让局域网内的 Switch、PS5 或苹果电视走电脑代理教程",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-167",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "IPv6关闭与双栈冲突排查",
+      "slug": "ipv6-leak-and-dual-stack-fix",
+      "targetUrl": "/articles/ipv6-leak-and-dual-stack-fix/",
+      "title": "开启代理后部分网站走 IPv6 导致分流失效或定位暴露？双栈 DNS 处理方案",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-168",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "客户端配置技巧",
+      "intent": "教程指引",
+      "primaryKeyword": "WebRTC泄漏检测与防护",
+      "slug": "webrtc-ip-leak-prevention",
+      "targetUrl": "/articles/webrtc-ip-leak-prevention/",
+      "title": "浏览器 WebRTC 真实本地 IP 泄漏原理与 Chrome/Firefox 防护插件或设置",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-169",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "线路与协议",
+      "intent": "技术科普",
+      "primaryKeyword": "TLS指纹伪装uTLS原理",
+      "slug": "utls-fingerprint-spoofing-explained",
+      "targetUrl": "/articles/utls-fingerprint-spoofing-explained/",
+      "title": "为什么 VLESS 节点里常见 fingerprint=chrome？uTLS 抗特征识别基础科普",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-170",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "线路与协议",
+      "intent": "技术科普",
+      "primaryKeyword": "节点落地IP地理定位误差",
+      "slug": "geoip-mismatch-and-youtube-region",
+      "targetUrl": "/articles/geoip-mismatch-and-youtube-region/",
+      "title": "节点名字写香港但 YouTube 显示在新加坡或日本？IP 广播库更新延迟解析",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-171",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "线路与协议",
+      "intent": "技术科普",
+      "primaryKeyword": "CDN中转与隧道中转差异",
+      "slug": "ws-cdn-vs-tcp-iplc-latency",
+      "targetUrl": "/articles/ws-cdn-vs-tcp-iplc-latency/",
+      "title": "WebSocket+TLS 套 CDN 与专线隧道在握手延迟与吞吐稳定性上的机制差异",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-172",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "线路与协议",
+      "intent": "技术科普",
+      "primaryKeyword": "TCP BBR拥塞控制科普",
+      "slug": "tcp-bbr-congestion-control-role",
+      "targetUrl": "/articles/tcp-bbr-congestion-control-role/",
+      "title": "服务端 BBR 算法如何缓解跨境高丢包链路的吞吐塌陷？普通用户如何理解",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-173",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "线路与协议",
+      "intent": "技术科普",
+      "primaryKeyword": "MTU分片与VPN断流关系",
+      "slug": "mtu-size-and-tun-fragmentation",
+      "targetUrl": "/articles/mtu-size-and-tun-fragmentation/",
+      "title": "TUN 模式下大包网页打不开但 Ping 得通？MTU 值调整与 MSS 钳制排查",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-174",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "故障诊断",
+      "intent": "教程指引",
+      "primaryKeyword": "订阅节点全部红字超时",
+      "slug": "all-nodes-timeout-diagnostic-flow",
+      "targetUrl": "/articles/all-nodes-timeout-diagnostic-flow/",
+      "title": "所有节点突然全部红字超时？按本地网络→系统时间→更新订阅→官方公告四步排障",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-175",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "故障诊断",
+      "intent": "教程指引",
+      "primaryKeyword": "ChatGPT提示区域不可用排查",
+      "slug": "chatgpt-access-denied-node-switch",
+      "targetUrl": "/articles/chatgpt-access-denied-node-switch/",
+      "title": "使用机场访问 ChatGPT 提示 Access Denied 或风控拦截时的节点切换与清理 Cookie 法",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjiexian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-176",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "故障诊断",
+      "intent": "教程指引",
+      "primaryKeyword": "Netflix只显示自制剧原因",
+      "slug": "netflix-originals-only-explained",
+      "targetUrl": "/articles/netflix-originals-only-explained/",
+      "title": "为什么连上日本或美国节点后 Netflix 依然只显示自制剧集？非原生 IP 判定机制",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-177",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "故障诊断",
+      "intent": "教程指引",
+      "primaryKeyword": "Google人机验证频繁弹出",
+      "slug": "reduce-google-recaptcha-frequency",
+      "targetUrl": "/articles/reduce-google-recaptcha-frequency/",
+      "title": "共享机场节点频繁弹出 Google reCAPTCHA 验证码怎么减少？IPv6 与冷门地区缓解",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangsuyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-178",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "故障诊断",
+      "intent": "教程指引",
+      "primaryKeyword": "macOS升级后TUN权限失效",
+      "slug": "macos-upgrade-tun-helper-reinstall",
+      "targetUrl": "/articles/macos-upgrade-tun-helper-reinstall/",
+      "title": "macOS 大版本升级后 Clash Verge Rev 虚拟网卡打不开？重新授权 Helper 流程",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-179",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "故障诊断",
+      "intent": "教程指引",
+      "primaryKeyword": "Windows休眠唤醒后断网",
+      "slug": "windows-sleep-wake-proxy-recover",
+      "targetUrl": "/articles/windows-sleep-wake-proxy-recover/",
+      "title": "笔记本合盖休眠唤醒后代理假死无法加载网页？快速重载内核与重置网卡方法",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-180",
+      "batch": 4,
+      "pillar": "tech-clients",
+      "pillarLabel": "客户端与协议技术",
+      "cluster": "故障诊断",
+      "intent": "教程指引",
+      "primaryKeyword": "第三方面板流量统计延迟",
+      "slug": "panel-traffic-sync-delay-explained",
+      "targetUrl": "/articles/panel-traffic-sync-delay-explained/",
+      "title": "机场后台面板显示的已用流量和客户端本地统计对不上？倍率与结算同步周期说明",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-181",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "自建VPS搭建节点vs买机场",
+      "slug": "self-hosted-vps-vs-commercial-tizi",
+      "targetUrl": "/articles/self-hosted-vps-vs-commercial-tizi/",
+      "title": "自己租海外 VPS 搭节点比买现成专线机场更划算吗？隐性成本与维护难度实算",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-182",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "Cloudflare WARP能当梯子吗",
+      "slug": "cloudflare-warp-limitations-explained",
+      "targetUrl": "/articles/cloudflare-warp-limitations-explained/",
+      "title": "Cloudflare WARP 免费客户端能否替代日常科学上网梯子？适用边界与限制说明",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-183",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "Tailscale与组网VPN区别",
+      "slug": "tailscale-mesh-vpn-vs-proxy",
+      "targetUrl": "/articles/tailscale-mesh-vpn-vs-proxy/",
+      "title": "内网穿透组网 VPN（Tailscale/ZeroTier）与跨境出境代理软件的功能边界划分",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-184",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "Tor浏览器与日常梯子差异",
+      "slug": "tor-browser-vs-daily-proxy",
+      "targetUrl": "/articles/tor-browser-vs-daily-proxy/",
+      "title": "洋葱路由 Tor 与日常代理机场在延迟、隐私模型与网页兼容性上的根本不同",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-185",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "VPN与代理辨析",
+      "intent": "概念辨析",
+      "primaryKeyword": "SSH隧道与SOCKS5临时代理",
+      "slug": "ssh-dynamic-port-forwarding-basics",
+      "targetUrl": "/articles/ssh-dynamic-port-forwarding-basics/",
+      "title": "开发者临时应急：一条 ssh -D 命令建立本地 SOCKS5 隧道与机场日常体验对比",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-186",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "机场推广返佣披露的意义",
+      "slug": "why-affiliate-disclosure-matters",
+      "targetUrl": "/articles/why-affiliate-disclosure-matters/",
+      "title": "为什么专业评测站必须明示含推广链接与商业排序？建立透明的决策参考基准",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-187",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "历史停售入门套餐与过期价格识别",
+      "slug": "identify-outdated-plan-snapshots",
+      "targetUrl": "/articles/identify-outdated-plan-snapshots/",
+      "title": "网传旧版低价入门快照为何多已停售？核验现售参考口径与结账页的方法",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-188",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "订阅链接泄漏的危害与重置",
+      "slug": "subscription-url-leak-reset-guide",
+      "targetUrl": "/articles/subscription-url-leak-reset-guide/",
+      "title": "绝对不要公开分享自己的机场订阅截图或链接：遭盗刷流量后的立即重置订阅教程",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-189",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "来路不明免费节点安全隐患",
+      "slug": "risks-of-public-free-proxy-nodes",
+      "targetUrl": "/articles/risks-of-public-free-proxy-nodes/",
+      "title": "GitHub 或 Telegram 公开抓来的免费节点能用来登录网银或邮箱吗？MITM 风险科普",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-190",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "支付渠道隐私与匿名性建议",
+      "slug": "payment-methods-and-privacy-notes",
+      "targetUrl": "/articles/payment-methods-and-privacy-notes/",
+      "title": "购买海外网络服务时常见支付方式对比与尽量使用独立隔离邮箱注册原则",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-191",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "客户端假官网钓鱼防范",
+      "slug": "avoid-fake-clash-download-sites",
+      "targetUrl": "/articles/avoid-fake-clash-download-sites/",
+      "title": "搜索“Clash 官网下载”前必读：核对开源仓库与签名避免下载捆绑木马的安装包",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-192",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "节点速率波动正常范围",
+      "slug": "normal-vs-abnormal-speed-fluctuation",
+      "targetUrl": "/articles/normal-vs-abnormal-speed-fluctuation/",
+      "title": "国际链路在晚高峰与节假日的合理速率波动范围 vs 异常停服故障怎么区分",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-193",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "多设备同时在线触发封控",
+      "slug": "concurrent-ip-triggers-and-prevention",
+      "targetUrl": "/articles/concurrent-ip-triggers-and-prevention/",
+      "title": "开着手机 5G 又开家里电脑 Wi-Fi 会算超设备数吗？不同计费面板对 IP 的判定逻辑",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-194",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "机场面板常见计费术语字典",
+      "slug": "airport-billing-glossary-2027",
+      "targetUrl": "/articles/airport-billing-glossary-2027/",
+      "title": "重置日、不限时、流量倍率、端口限制、折算天数：机场账单面板 12 个核心术语",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-195",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "为什么不能仅靠节点数量选梯子",
+      "slug": "node-count-is-not-quality",
+      "targetUrl": "/articles/node-count-is-not-quality/",
+      "title": "“100+ 节点”与“30 个精选节点”哪个更实用？识别凑数空节点与真实可用出口",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-196",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "风险与避坑",
+      "intent": "风险情报",
+      "primaryKeyword": "数据实证与营销话术对比表",
+      "slug": "evidence-vs-marketing-claims-table",
+      "targetUrl": "/articles/evidence-vs-marketing-claims-table/",
+      "title": "如何阅读一篇靠谱的机场评测？把“绝对稳定”等空话还原成可核查的参数项",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-197",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "综合榜单与选购",
+      "intent": "决策导航",
+      "primaryKeyword": "2027个人月预算阶梯选型表",
+      "slug": "2027-monthly-budget-ladder-matrix",
+      "targetUrl": "/articles/2027-monthly-budget-ladder-matrix/",
+      "title": "月预算 ¥10 / ¥20 / ¥40 / ¥70 / ¥100+ 五档梯度对应最优梯子组合总表",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun",
+        "yunjiexian",
+        "shenxingjiasu",
+        "liulianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-198",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "综合榜单与选购",
+      "intent": "决策导航",
+      "primaryKeyword": "2027企业与工作室多账号分离",
+      "slug": "studio-multi-account-network-isolation",
+      "targetUrl": "/articles/studio-multi-account-network-isolation/",
+      "title": "小型跨境团队如何为成员独立采购账户与管理固定费用报销，避免共号冲突",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-199",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "综合榜单与选购",
+      "intent": "决策导航",
+      "primaryKeyword": "从老牌旧梯迁移到新版VLESS",
+      "slug": "migrate-from-legacy-ss-to-vless",
+      "targetUrl": "/articles/migrate-from-legacy-ss-to-vless/",
+      "title": "告别停止维护的老客户端与旧协议：2027 平滑升级至 Mihomo/sing-box 与 VLESS 清单",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ART-200",
+      "batch": 4,
+      "pillar": "vpn-risk",
+      "pillarLabel": "VPN与风险情报",
+      "cluster": "综合榜单与选购",
+      "intent": "决策导航",
+      "primaryKeyword": "梯子大全2027年度选购终极自查表",
+      "slug": "2027-final-buyer-self-checklist",
+      "targetUrl": "/articles/2027-final-buyer-self-checklist/",
+      "title": "付款前最后 60 秒自查：预算、协议、客户端、试用周期、备胎方案与风险条款核对",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "yunjiexian"
+      ],
+      "status": "published",
+      "publishedAt": "2026-12-18"
+    }
+  ]
+}

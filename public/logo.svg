@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" fill="none">
+  <rect x="2" y="4" width="36" height="36" rx="8" fill="#0F3D5E"/>
+  <path d="M12 31V13H28" stroke="#F5F3EE" stroke-width="2.75" stroke-linecap="square"/>
+  <path d="M12 22H25" stroke="#C84B31" stroke-width="2.75" stroke-linecap="square"/>
+  <path d="M12 30H28" stroke="#F5F3EE" stroke-width="2.75" stroke-linecap="square"/>
+  <circle cx="28" cy="13" r="2.75" fill="#C84B31"/>
+  <text x="48" y="21" fill="#18222D" font-family="'Noto Serif SC', 'Songti SC', serif" font-size="16" font-weight="700" letter-spacing="0.04em">梯子大全 2027</text>
+  <text x="48" y="35" fill="#5B6672" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600" letter-spacing="0.08em">TIZIDAQUAN · INDEX</text>
+</svg>

@@ -1,0 +1,55 @@
+---
+import { SITE } from '../lib/ssot';
+
+interface Props {
+  brandName: string;
+  affiliateUrl: string;
+  couponCode: string | null;
+  officialUrl?: string | null;
+  compact?: boolean;
+}
+
+const {
+  brandName,
+  affiliateUrl,
+  couponCode,
+  officialUrl = null,
+  compact = false,
+} = Astro.props;
+---
+
+<div>
+  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+    <a
+      class="tdq27-btn tdq27-btn-accent"
+      href={affiliateUrl}
+      target="_blank"
+      rel="nofollow sponsored noopener noreferrer"
+    >
+      前往 {brandName} 注册 ↗
+    </a>
+
+    {couponCode && (
+      <button
+        type="button"
+        class="tdq27-coupon-btn"
+        data-copy-coupon={couponCode}
+        aria-label={`复制 ${brandName} 折扣词 ${couponCode}`}
+      >
+        复制折扣码：{couponCode}
+      </button>
+    )}
+
+    {!compact && officialUrl && (
+      <a
+        class="tdq27-btn tdq27-btn-outline"
+        href={officialUrl}
+        target="_blank"
+        rel="nofollow noopener noreferrer"
+      >
+        独立官网主域 ↗
+      </a>
+    )}
+  </div>
+  <p class="tdq27-disclosure">{SITE.disclosureText}</p>
+</div>

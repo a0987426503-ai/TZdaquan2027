@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-12-17T18:35:30.549Z",
+  "routesTested": 34,
+  "viewportsTested": [
+    "desktop-1440",
+    "tablet-768",
+    "mobile-390",
+    "narrow-320"
+  ],
+  "totalViewportChecks": 136,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "overflowFailures": [],
+  "h1Failures": [],
+  "interactions": {
+    "quickPickerMatched": true,
+    "plansFilterStats": "当前显示：12 档参考套餐（共 78 档）",
+    "compareLoadedBoth": true,
+    "pagefindSearchResultsForHuanqiuti": 5,
+    "mobileDrawerOpens": true
+  }
+}

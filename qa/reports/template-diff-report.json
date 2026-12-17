@@ -1,0 +1,48 @@
+{
+  "timestamp": "2026-12-17T18:33:59.478Z",
+  "ownCssPrefix": [
+    "--tdq27-"
+  ],
+  "ownColorCount": 25,
+  "ownClassCount": 68,
+  "comparedSites": 36,
+  "maxTemplateSimilarityPct": 0.86,
+  "avgTemplateSimilarityPct": 0.46,
+  "top5Closest": [
+    {
+      "site": "2027jichangtuijian.mom",
+      "colorJaccardPct": 2.86,
+      "varPrefixJaccardPct": 0,
+      "classJaccardPct": 0,
+      "combinedSimilarityPct": 0.86
+    },
+    {
+      "site": "2027tizidaquan.homes",
+      "colorJaccardPct": 2.44,
+      "varPrefixJaccardPct": 0,
+      "classJaccardPct": 0,
+      "combinedSimilarityPct": 0.73
+    },
+    {
+      "site": "2027mofashangwang.click",
+      "colorJaccardPct": 2.27,
+      "varPrefixJaccardPct": 0,
+      "classJaccardPct": 0,
+      "combinedSimilarityPct": 0.68
+    },
+    {
+      "site": "2027jichangtop1.top",
+      "colorJaccardPct": 2.22,
+      "varPrefixJaccardPct": 0,
+      "classJaccardPct": 0,
+      "combinedSimilarityPct": 0.67
+    },
+    {
+      "site": "2027mofatizi.top",
+      "colorJaccardPct": 2.22,
+      "varPrefixJaccardPct": 0,
+      "classJaccardPct": 0,
+      "combinedSimilarityPct": 0.67
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "primaryNav": [
+    {
+      "id": "rankings",
+      "label": "总览榜单",
+      "href": "/rankings/",
+      "description": "20家机场固定排位与持久化榜单索引",
+      "children": [
+        { "label": "2027 综合排行榜", "href": "/rankings/", "note": "环球梯固定第1名与全站锁定顺序" },
+        { "label": "高性价比与低预算榜", "href": "/rankings/#value-picks", "note": "按单GB参考成本与月付入门门槛筛选" },
+        { "label": "全站20家1v1对比器", "href": "/compare/", "note": "同屏对比两家品牌套餐、协议与优惠码" }
+      ]
+    },
+    {
+      "id": "brands",
+      "label": "品牌大全",
+      "href": "/brands/",
+      "description": "20家现役机场独立品牌档案与直达入口",
+      "children": [
+        { "label": "20家品牌全景名录", "href": "/brands/", "note": "严格隔离历史归档的现役20家机场" },
+        { "label": "第1名 · 环球梯档案", "href": "/brands/huanqiuti/", "note": "10档现售权威SSOT与HQ66优惠指南" },
+        { "label": "第2名 · 大佬云档案", "href": "/brands/dalaoyun/", "note": "7档月付/年付/一次性买断参考" },
+        { "label": "第3名 · 云界线档案", "href": "/brands/yunjiexian/", "note": "精简双档与¥22/150GB月付分析" }
+      ]
+    },
+    {
+      "id": "huanqiuti",
+      "label": "环球梯专刊",
+      "href": "/huanqiuti/",
+      "description": "核心主推品牌10档套餐与选购全解析",
+      "children": [
+        { "label": "环球梯核心专题主页", "href": "/huanqiuti/", "note": "固定第1名定位与10档全系解读" },
+        { "label": "环球梯10档套餐与HQ66", "href": "/huanqiuti/#plans-ssot", "note": "¥19轻享月付 · ¥96学生年付 · 不限时包" },
+        { "label": "环球梯完整品牌档案", "href": "/brands/huanqiuti/", "note": "10条独立FAQ与协议兼容说明" }
+      ]
+    },
+    {
+      "id": "plans",
+      "label": "套餐比价",
+      "href": "/plans/",
+      "description": "全站78档参考套餐数据库与单GB计算器",
+      "children": [
+        { "label": "78档参考套餐全库", "href": "/plans/", "note": "按月付/年付/一次性/弹性总量筛选" },
+        { "label": "单GB成本与预算计算器", "href": "/plans/#calculator", "note": "动态换算月均支出与单位流量成本" },
+        { "label": "品牌横向对比工作台", "href": "/compare/", "note": "跨品牌同价位档位直接并排比对" }
+      ]
+    },
+    {
+      "id": "clients",
+      "label": "客户端库",
+      "href": "/clients/",
+      "description": "全平台主流代理客户端兼容矩阵与配置要点",
+      "children": [
+        { "label": "全平台客户端索引", "href": "/clients/", "note": "Windows / macOS / iOS / Android / 路由器" },
+        { "label": "桌面端 Clash Verge / v2rayN", "href": "/clients/#desktop", "note": "Mihomo与Xray核心VLESS支持说明" },
+        { "label": "移动端 Shadowrocket / FlClash", "href": "/clients/#mobile", "note": "iOS与Android导入与规则分流" }
+      ]
+    },
+    {
+      "id": "protocols",
+      "label": "线路与VPN",
+      "href": "/protocols/",
+      "description": "IEPL/IPLC专线、VLESS/Trojan及VPN概念辨析",
+      "children": [
+        { "label": "线路与协议技术百科", "href": "/protocols/", "note": "IEPL、IPLC、BGP与VLESS/Trojan解析" },
+        { "label": "VPN与机场架构辨析", "href": "/vpn-guide/", "note": "VPN、代理客户端与机场服务的差异与风险" },
+        { "label": "风险识别与避坑方法论", "href": "/methodology/", "note": "真实性披露、排名逻辑与防踩坑清单" }
+      ]
+    },
+    {
+      "id": "articles",
+      "label": "百科文库",
+      "href": "/articles/",
+      "description": "200篇内容矩阵规划台账与全站FAQ问答中心",
+      "children": [
+        { "label": "200篇内容矩阵台账", "href": "/articles/", "note": "20+20+100+60四批次选题与集群规划" },
+        { "label": "全站 FAQ 问答中心", "href": "/faq/", "note": "首页、方法论与常见决策问题汇总" },
+        { "label": "全站内容检索", "href": "/search/", "note": "Pagefind 离线全文检索（站内直达）" }
+      ]
+    }
+  ],
+  "footerGroups": [
+    {
+      "id": "brand-intro",
+      "title": "品牌定位与披露",
+      "links": [
+        { "label": "关于梯子大全2027", "href": "/about/" },
+        { "label": "评测方法与证据边界", "href": "/methodology/" },
+        { "label": "商业推广与免责声明", "href": "/disclosure/" },
+        { "label": "隐私保护政策", "href": "/privacy/" }
+      ]
+    },
+    {
+      "id": "rankings-hub",
+      "title": "固定机场排行榜",
+      "links": [
+        { "label": "2027 20家机场总榜", "href": "/rankings/" },
+        { "label": "第1名 · 环球梯", "href": "/brands/huanqiuti/" },
+        { "label": "第2名 · 大佬云", "href": "/brands/dalaoyun/" },
+        { "label": "第3名 · 云界线", "href": "/brands/yunjiexian/" },
+        { "label": "第7–9名 · 闪跃/极连云/光速云", "href": "/rankings/#tier-fixed-7-9" }
+      ]
+    },
+    {
+      "id": "huanqiuti-hub",
+      "title": "环球梯核心专刊",
+      "links": [
+        { "label": "环球梯专题总览", "href": "/huanqiuti/" },
+        { "label": "10档现售权威套餐表", "href": "/huanqiuti/#plans-ssot" },
+        { "label": "¥19月付与¥96学生年付", "href": "/huanqiuti/#entry-picks" },
+        { "label": "优惠码 HQ66 使用说明", "href": "/huanqiuti/#coupon-guide" },
+        { "label": "环球梯完整品牌档案", "href": "/brands/huanqiuti/" }
+      ]
+    },
+    {
+      "id": "compare-plans",
+      "title": "品牌评测与比价",
+      "links": [
+        { "label": "20家品牌全景名录", "href": "/brands/" },
+        { "label": "78档参考套餐数据库", "href": "/plans/" },
+        { "label": "单GB成本与预算计算器", "href": "/plans/#calculator" },
+        { "label": "机场1v1横向对比器", "href": "/compare/" },
+        { "label": "高性价比月付/年付筛选", "href": "/rankings/#value-picks" }
+      ]
+    },
+    {
+      "id": "clients-tech",
+      "title": "客户端与协议教程",
+      "links": [
+        { "label": "全平台客户端兼容索引", "href": "/clients/" },
+        { "label": "Clash Verge / Mihomo 指南", "href": "/clients/#desktop" },
+        { "label": "Shadowrocket / 安卓端指南", "href": "/clients/#mobile" },
+        { "label": "IEPL/IPLC 与 BGP 线路解析", "href": "/protocols/" },
+        { "label": "VLESS 与 Trojan 协议区别", "href": "/protocols/#protocol-matrix" }
+      ]
+    },
+    {
+      "id": "vpn-risk",
+      "title": "VPN辨析与风险情报",
+      "links": [
+        { "label": "VPN与机场本质差异", "href": "/vpn-guide/" },
+        { "label": "免费VPN与低价风险提示", "href": "/vpn-guide/#risk-warning" },
+        { "label": "历史23家清单隔离声明", "href": "/methodology/#isolation" },
+        { "label": "200篇专题内容规划台账", "href": "/articles/" }
+      ]
+    },
+    {
+      "id": "service-center",
+      "title": "内容与服务中心",
+      "links": [
+        { "label": "全站 FAQ 问答中心", "href": "/faq/" },
+        { "label": "站内全文检索", "href": "/search/" },
+        { "label": "Telegram @swbl1100", "href": "https://t.me/swbl1100", "external": true }
+      ]
+    }
+  ]
+}

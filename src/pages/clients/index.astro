@@ -1,0 +1,102 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import { CLIENTS_PROTOCOLS, SITE } from '../../lib/ssot';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../../lib/seo';
+
+const pageTitle = `全平台代理客户端兼容指引 — 桌面、移动与路由端选型 | ${SITE.siteName}`;
+const pageDesc = '依据20家核心机场100%搭载VLESS及部分兼容Trojan的协议分布，整理Windows、macOS、iOS、Android与路由器端可靠软件矩阵。';
+
+const desktopClients = CLIENTS_PROTOCOLS.clients.filter((c) => c.category === 'desktop');
+const mobileClients = CLIENTS_PROTOCOLS.clients.filter((c) => c.category === 'mobile');
+const routerClients = CLIENTS_PROTOCOLS.clients.filter((c) => c.category === 'router');
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/clients/"
+  schemas={[
+    buildWebPageSchema({ title: pageTitle, description: pageDesc, pathname: '/clients/' }),
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '客户端适配库', href: '/clients/' },
+    ]),
+  ]}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav items={[{ name: '首页', href: '/' }, { name: '客户端适配库', href: '/clients/' }]} />
+      <span class="tdq27-eyebrow">卷五 · 终端与内核适配</span>
+      <h1 class="tdq27-h1">桌面、移动与路由端代理软件选型总览</h1>
+      <div class="tdq27-answer-first">
+        <strong>终端挑选核心提示：</strong>
+        由于入库二十家服务商在传输层全部配置轻量化无状态协议（少数三家同时兼具双协议），早期已退出历史舞台的旧核心工具无法读取新订阅。电脑侧推荐升级至新近维护的开源图形端，苹果掌上设备以商店正版规则软件为宜，安卓机则可使用支持新版协议栈的轻量工具。
+      </div>
+
+      <h2 id="desktop" class="tdq27-h2" style="margin-top:24px;margin-bottom:14px;">桌面办公与开发端工具（Windows / macOS / Linux）</h2>
+      <div class="tdq27-grid-3">
+        {desktopClients.map((client) => (
+          <article class="tdq27-card">
+            <span class="tdq27-tag tdq27-tag-primary">{client.core}</span>
+            <h3 class="tdq27-h3" style="margin-top:8px;">{client.name}</h3>
+            <p style="font-size:0.88rem;color:var(--tdq27-ink-muted);">{client.summary}</p>
+            <div style="font-size:0.82rem;margin-bottom:8px;">
+              <strong>运行平台：</strong>{client.platforms.join(' · ')}
+            </div>
+            <ul style="margin:0;padding-left:18px;font-size:0.84rem;display:grid;gap:4px;">
+              {client.keyNotes.map((n) => (
+                <li>{n}</li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+
+      <h2 id="mobile" class="tdq27-h2" style="margin-top:32px;margin-bottom:14px;">手机与平板移动端工具（iOS / Android）</h2>
+      <div class="tdq27-grid-3">
+        {mobileClients.map((client) => (
+          <article class="tdq27-card">
+            <span class="tdq27-tag tdq27-tag-accent">{client.core}</span>
+            <h3 class="tdq27-h3" style="margin-top:8px;">{client.name}</h3>
+            <p style="font-size:0.88rem;color:var(--tdq27-ink-muted);">{client.summary}</p>
+            <div style="font-size:0.82rem;margin-bottom:8px;">
+              <strong>运行平台：</strong>{client.platforms.join(' · ')}
+            </div>
+            <ul style="margin:0;padding-left:18px;font-size:0.84rem;display:grid;gap:4px;">
+              {client.keyNotes.map((n) => (
+                <li>{n}</li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+
+      <h2 id="router" class="tdq27-h2" style="margin-top:32px;margin-bottom:14px;">通用统一核心与家庭路由底座</h2>
+      <div class="tdq27-grid-2">
+        {routerClients.map((client) => (
+          <article class="tdq27-card">
+            <span class="tdq27-tag">{client.core}</span>
+            <h3 class="tdq27-h3" style="margin-top:8px;">{client.name}</h3>
+            <p style="font-size:0.88rem;color:var(--tdq27-ink-muted);">{client.summary}</p>
+            <ul style="margin:0;padding-left:18px;font-size:0.84rem;display:grid;gap:4px;">
+              {client.keyNotes.map((n) => (
+                <li>{n}</li>
+              ))}
+            </ul>
+          </article>
+        ))}
+        <article class="tdq27-card tdq27-prose">
+          <span class="tdq27-tag tdq27-tag-primary">排障自查顺序</span>
+          <h3 class="tdq27-h3" style="margin-top:8px;">导入订阅后节点全部超时的四步定位</h3>
+          <ol style="margin:0;padding-left:18px;font-size:0.86rem;display:grid;gap:5px;">
+            <li>核查操作系统时钟误差是否超过 90 秒，开启网络自动校时后再试；</li>
+            <li>确认客户端版本处于近期支持现代传输参数的稳定分支；</li>
+            <li>临时关闭其余杀毒软件或企业防火墙代理钩子排除本地端口抢占；</li>
+            <li>手动点击更新订阅地址，确认未在浏览器误用过旧转换格式。</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+</AlmanacLayout>

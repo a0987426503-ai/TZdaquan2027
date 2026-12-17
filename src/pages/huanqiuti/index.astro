@@ -1,0 +1,156 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import AffiliateAction from '../../components/AffiliateAction.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import {
+  HUANQIUTI_FAQS,
+  HUANQIUTI_SSOT,
+  SITE,
+  getBrandBySlug,
+  getCycleLabel,
+  getEffectiveUnitPrice,
+} from '../../lib/ssot';
+import { buildBreadcrumbSchema, buildFaqPageSchema, buildWebPageSchema } from '../../lib/seo';
+
+const brand = getBrandBySlug('huanqiuti')!;
+const pathname = '/huanqiuti/';
+const pageTitle = `环球梯核心专刊 — 固定第1名、10档权威套餐与HQ66优惠指南 | ${SITE.siteName}`;
+const pageDesc =
+  '环球梯全站永久第1名核心专刊：完整解析环球轻享¥19/110GB、环球学生¥96/年及4档一次性不限时包，附优惠码HQ66使用指引与10条独立问答。';
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname={pathname}
+  schemas={[
+    buildWebPageSchema({ title: pageTitle, description: pageDesc, pathname }),
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '环球梯专刊', href: pathname },
+    ]),
+    buildFaqPageSchema(HUANQIUTI_FAQS),
+  ]}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav items={[{ name: '首页', href: '/' }, { name: '环球梯专刊', href: pathname }]} />
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <span class="tdq27-tag tdq27-tag-accent tdq27-mono">RANK #1 永久固定榜首</span>
+        <span class="tdq27-tag tdq27-tag-primary">{HUANQIUTI_SSOT.lineType}</span>
+        <span class="tdq27-tag">{HUANQIUTI_SSOT.protocols.join(' / ')}</span>
+        <span class="tdq27-tag tdq27-mono">SSOT {HUANQIUTI_SSOT.activePlansCount} 档现售</span>
+      </div>
+
+      <h1 class="tdq27-h1">环球梯榜首专刊：现售十档结构与预算选型路线</h1>
+      <div class="tdq27-answer-first">
+        <strong>专刊核心结论：</strong>
+        环球梯在梯子大全2027固定位列第 1 名，现售体系共包含 10 档清晰方案：年付学生档（¥{HUANQIUTI_SSOT.lowestAnnualPriceCny}/年，月重计 60GB）、5 档月付（¥{HUANQIUTI_SSOT.lowestMonthlyPriceCny} 起，最高 1200GB）与 4 档一次性不限时流量包（30GB–1000GB），配合优惠码 <span class="tdq27-mono">{HUANQIUTI_SSOT.couponCode}</span> 使用。
+      </div>
+
+      <div class="tdq27-card-highlight">
+        <AffiliateAction
+          brandName={HUANQIUTI_SSOT.brandName}
+          affiliateUrl={HUANQIUTI_SSOT.affiliateUrl}
+          couponCode={HUANQIUTI_SSOT.couponCode}
+          officialUrl={HUANQIUTI_SSOT.officialUrl}
+        />
+      </div>
+    </div>
+  </section>
+
+  <section id="entry-picks" class="tdq27-section">
+    <div class="tdq27-wrap">
+      <span class="tdq27-eyebrow">卷三 · 榜首专刊场景拆解</span>
+      <h2 class="tdq27-h2">三类典型需求对应档位拆分</h2>
+      <div class="tdq27-grid-3" style="margin-top:18px;">
+        <article class="tdq27-card">
+          <span class="tdq27-tag tdq27-tag-primary">轻量与高校首选</span>
+          <h3 class="tdq27-h3" style="margin-top:8px;">环球学生套餐（¥96/年）</h3>
+          <p style="font-size:0.9rem;color:var(--tdq27-ink-muted);">
+            每月重置 60GB、全年累计 720GB，折合每月支出约 ¥8.00。适合查阅论文、开发文档与轻量日常网页。
+          </p>
+        </article>
+        <article class="tdq27-card">
+          <span class="tdq27-tag tdq27-tag-accent">主力月付入门</span>
+          <h3 class="tdq27-h3" style="margin-top:8px;">环球轻享（¥19 / 110GB）</h3>
+          <p style="font-size:0.9rem;color:var(--tdq27-ink-muted);">
+            现售月付最低门槛 ¥19 即可获得 110GB 专线配额，折合约 ¥0.173/GB；高用量可无缝升至 280GB–1200GB。
+          </p>
+        </article>
+        <article class="tdq27-card">
+          <span class="tdq27-tag">零过期应急备份</span>
+          <h3 class="tdq27-h3" style="margin-top:8px;">四档一次性不限时包</h3>
+          <p style="font-size:0.9rem;color:var(--tdq27-ink-muted);">
+            从备用包 ¥39/30GB 到海量包 ¥688/1000GB 均不按月清零，适合低频出海、出差应急或第二线路兜底。
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans-ssot" class="tdq27-section">
+    <div class="tdq27-wrap">
+      <div class="tdq27-section-head">
+        <div>
+          <span class="tdq27-eyebrow">十档权威底表</span>
+          <h2 class="tdq27-h2">环球梯现售十档权威套餐明细</h2>
+          <p class="tdq27-lead">{HUANQIUTI_SSOT.sourceBasis}（已永久清零已停售旧入门档）。</p>
+        </div>
+      </div>
+
+      <div class="tdq27-table-wrap">
+        <table class="tdq27-table">
+          <thead>
+            <tr>
+              <th>档位名录</th>
+              <th>结算周期</th>
+              <th>账面价目</th>
+              <th>可用额度</th>
+              <th>单位吉字节</th>
+              <th>清零与结转规则</th>
+            </tr>
+          </thead>
+          <tbody>
+            {brand.plans.map((plan) => (
+              <tr>
+                <td><strong>{plan.name}</strong></td>
+                <td>{getCycleLabel(plan.cycle)}</td>
+                <td class="tdq27-mono" style="font-weight:700;color:var(--tdq27-accent);">¥{plan.priceCny}</td>
+                <td class="tdq27-mono">{plan.quotaGb} GB</td>
+                <td class="tdq27-mono">¥{getEffectiveUnitPrice(plan).toFixed(3)} / 吉字节</td>
+                <td>{plan.note}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="tdq27-disclosure">{SITE.pricingDisclaimer}</p>
+    </div>
+  </section>
+
+  <section id="coupon-guide" class="tdq27-section">
+    <div class="tdq27-wrap">
+      <div class="tdq27-card">
+        <h2 class="tdq27-h2">优惠码 {HUANQIUTI_SSOT.couponCode} 与邀请参数使用说明</h2>
+        <ol style="margin:12px 0 14px;padding-left:20px;display:grid;gap:8px;font-size:0.93rem;">
+          <li>点击本页面提供的环球梯入口（完整保留邀请参数 <span class="tdq27-mono">{HUANQIUTI_SSOT.inviteCode}</span>）完成账户注册并登录官方控制台。</li>
+          <li>根据个人月度消耗挑选合适套餐，进入结算确认界面。</li>
+          <li>在优惠券栏位输入大写 <span class="tdq27-mono">{HUANQIUTI_SSOT.couponCode}</span> 点击验证，确认系统显示的减免后实付金额再行付款。</li>
+        </ol>
+        <AffiliateAction
+          brandName={HUANQIUTI_SSOT.brandName}
+          affiliateUrl={HUANQIUTI_SSOT.affiliateUrl}
+          couponCode={HUANQIUTI_SSOT.couponCode}
+        />
+      </div>
+    </div>
+  </section>
+
+  <FaqSection
+    heading="环球梯专刊深度十问（与品牌档案页互斥）"
+    lead="聚焦环球梯不同消费预算切分、一次性应急包挑选与折扣校验流程的十条专刊独立解答。"
+    faqs={HUANQIUTI_FAQS}
+  />
+</AlmanacLayout>

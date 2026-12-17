@@ -1,0 +1,113 @@
+---
+import { render } from 'astro:content';
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import AffiliateAction from '../../components/AffiliateAction.astro';
+import { SITE, getBrandBySlug } from '../../lib/ssot';
+import { getPublishedArticles } from '../../lib/articles';
+import { buildBreadcrumbSchema, buildFaqPageSchema, toAbsoluteUrl } from '../../lib/seo';
+
+export async function getStaticPaths() {
+  const entries = await getPublishedArticles();
+  return entries.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const pathname = `/articles/${entry.id}/`;
+const relatedBrandRecords = entry.data.relatedBrands
+  .map((slug) => getBrandBySlug(slug))
+  .filter((b): b is NonNullable<typeof b> => Boolean(b));
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'TechArticle',
+  headline: entry.data.title,
+  description: entry.data.description,
+  datePublished: entry.data.publishedAt,
+  dateModified: entry.data.updatedAt,
+  mainEntityOfPage: toAbsoluteUrl(pathname),
+  image: toAbsoluteUrl('/logo.svg'),
+  author: {
+    '@type': 'Organization',
+    name: SITE.siteName,
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE.siteName,
+    logo: {
+      '@type': 'ImageObject',
+      url: toAbsoluteUrl('/logo.svg'),
+    },
+  },
+};
+---
+
+<AlmanacLayout
+  title={`${entry.data.title} | ${SITE.siteName}`}
+  description={entry.data.description}
+  pathname={pathname}
+  schemas={[
+    articleSchema,
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '百科文库', href: '/articles/' },
+      { name: entry.data.title, href: pathname },
+    ]),
+    buildFaqPageSchema(entry.data.faqs),
+  ]}
+>
+  <article class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav
+        items={[
+          { name: '首页', href: '/' },
+          { name: '百科文库', href: '/articles/' },
+          { name: entry.data.title, href: pathname },
+        ]}
+      />
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <span class="tdq27-tag tdq27-tag-primary tdq27-mono">{entry.data.articleId}</span>
+        <span class="tdq27-tag tdq27-mono">主关键词：{entry.data.primaryKeyword}</span>
+        <span class="tdq27-tag tdq27-mono">更新：{entry.data.updatedAt}</span>
+      </div>
+      <h1 class="tdq27-h1">{entry.data.title}</h1>
+      <div class="tdq27-answer-first">
+        <strong>编年速览 · 结论先行：</strong>
+        {entry.data.answerFirst}
+      </div>
+
+      <div class="tdq27-card tdq27-prose">
+        <Content />
+      </div>
+
+      {relatedBrandRecords.length > 0 && (
+        <div style="margin-top:24px;">
+          <h2 class="tdq27-h2">关联核验品牌席位</h2>
+          <div class="tdq27-grid-2" style="margin-top:12px;">
+            {relatedBrandRecords.map((brand) => (
+              <div class="tdq27-card">
+                <h3 class="tdq27-h3">
+                  <a href={`/brands/${brand.slug}/`}>#{brand.rank} {brand.name}</a>
+                </h3>
+                <p style="font-size:0.88rem;color:var(--tdq27-ink-muted);margin:0 0 10px;">{brand.tagline}</p>
+                <AffiliateAction
+                  brandName={brand.name}
+                  affiliateUrl={brand.affiliateUrl}
+                  couponCode={brand.couponCode}
+                  compact
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  </article>
+
+  <FaqSection heading="专论延伸实务十问" faqs={entry.data.faqs} />
+</AlmanacLayout>

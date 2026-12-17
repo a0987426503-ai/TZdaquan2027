@@ -1,0 +1,84 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import { BRANDS, SITE, getLowestPriceSummary } from '../../lib/ssot';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../../lib/seo';
+
+const pageTitle = `20家机场品牌全景名录 — 档案、协议与优惠参数 | ${SITE.siteName}`;
+const pageDesc =
+  '完整收录20家现役核心机场品牌独立档案，严格隔离历史归档名单，展示线路类型、VLESS/Trojan协议、参考档位数量与专属推广参数。';
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/brands/"
+  schemas={[
+    buildWebPageSchema({
+      title: pageTitle,
+      description: pageDesc,
+      pathname: '/brands/',
+      type: 'CollectionPage',
+    }),
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '品牌大全', href: '/brands/' },
+    ]),
+  ]}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav items={[{ name: '首页', href: '/' }, { name: '品牌大全', href: '/brands/' }]} />
+      <span class="tdq27-eyebrow">卷二 · 双十名录总库</span>
+      <h1 class="tdq27-h1">现役二十家机场独立品牌档案编年目录</h1>
+      <p class="tdq27-lead">
+        本目录按锁定排位逐家收纳独立档案，内附完整归档资费表、原参数推广跳转路径、适用场景标签及十条针对性问答；早年二十三家旧材料已作隔离留存，绝不混入现役视图。
+      </p>
+
+      <div class="tdq27-grid-3" style="margin-top:24px;">
+        {BRANDS.map((brand) => (
+          <article class={brand.rank === 1 ? 'tdq27-card-highlight' : 'tdq27-card'}>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
+              <span class={`tdq27-tag tdq27-mono ${brand.rank === 1 ? 'tdq27-tag-accent' : 'tdq27-tag-primary'}`}>
+                RANK #{brand.rank}
+              </span>
+              <span class="tdq27-mono" style="font-size:0.8rem;color:var(--tdq27-ink-subtle);">
+                {brand.plans.length} 档 · 10 FAQ
+              </span>
+            </div>
+
+            <h2 class="tdq27-h3">
+              <a href={`/brands/${brand.slug}/`}>{brand.name}</a>
+            </h2>
+            <p style="margin:0 0 10px;font-size:0.88rem;color:var(--tdq27-ink-muted);">{brand.tagline}</p>
+
+            <div style="font-size:0.84rem;margin-bottom:10px;">
+              <div><strong>参考门槛：</strong><span class="tdq27-mono">{getLowestPriceSummary(brand)}</span></div>
+              <div><strong>线路协议：</strong>{brand.lineType} · {brand.protocols.join(' + ')}</div>
+              <div><strong>公开优惠码：</strong><span class="tdq27-mono">{brand.couponCode || '暂无公开码'}</span></div>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
+              {brand.audienceTags.map((tag) => (
+                <span class="tdq27-tag">{tag}</span>
+              ))}
+            </div>
+
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="tdq27-btn tdq27-btn-primary" href={`/brands/${brand.slug}/`}>查看档案</a>
+              <a
+                class="tdq27-btn tdq27-btn-outline"
+                href={brand.affiliateUrl}
+                target="_blank"
+                rel="nofollow sponsored noopener noreferrer"
+              >
+                直达入口 ↗
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+      <p class="tdq27-disclosure" style="margin-top:18px;">{SITE.disclosureText} {SITE.pricingDisclaimer}</p>
+    </div>
+  </section>
+</AlmanacLayout>

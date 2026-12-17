@@ -1,0 +1,128 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import { ALL_PLANS, BRANDS, SITE, getCycleLabel } from '../../lib/ssot';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../../lib/seo';
+
+const pageTitle = `78档参考套餐全库与单GB成本计算器 | ${SITE.siteName}`;
+const pageDesc =
+  '20家机场共78档2026-12归档参考套餐在线比价库，支持按周期（月付/年付/一次性/弹性总量）、品牌与单GB成本排序，并内置流量预算计算器。';
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/plans/"
+  schemas={[
+    buildWebPageSchema({
+      title: pageTitle,
+      description: pageDesc,
+      pathname: '/plans/',
+      type: 'CollectionPage',
+    }),
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '套餐比价', href: '/plans/' },
+    ]),
+  ]}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav items={[{ name: '首页', href: '/' }, { name: '套餐比价', href: '/plans/' }]} />
+      <span class="tdq27-eyebrow">卷四 · 资费比价年鉴</span>
+      <h1 class="tdq27-h1">全站七十八档参考套餐筛选与单价算账库</h1>
+      <p class="tdq27-lead">本表汇总二十家现役品牌的月付、年付、一次性买断及全年弹性总量四类周期方案，支持即时筛选与单位成本重排。{SITE.pricingDisclaimer}</p>
+
+      <div id="calculator" class="tdq27-card-highlight" style="margin-top:20px;margin-bottom:24px;">
+        <h2 class="tdq27-h3">互动筛查与单 GB 成本预算匹配器</h2>
+        <div class="tdq27-grid-3" style="margin-top:12px;">
+          <label style="display:grid;gap:4px;font-size:0.84rem;font-weight:600;">
+            <span>计费周期</span>
+            <select id="tdq27-plan-cycle" class="tdq27-select">
+              <option value="all">全部周期（{ALL_PLANS.length}档）</option>
+              <option value="monthly">月付（按月重置）</option>
+              <option value="annual">年付（按月重置）</option>
+              <option value="onetime">一次性不限时（不清零）</option>
+              <option value="custom">年付全年弹性总量</option>
+            </select>
+          </label>
+          <label style="display:grid;gap:4px;font-size:0.84rem;font-weight:600;">
+            <span>筛选品牌</span>
+            <select id="tdq27-plan-brand" class="tdq27-select">
+              <option value="all">全部 20 家核心品牌</option>
+              {BRANDS.map((b) => (
+                <option value={b.slug}>#{b.rank} {b.name}（{b.plans.length}档）</option>
+              ))}
+            </select>
+          </label>
+          <label style="display:grid;gap:4px;font-size:0.84rem;font-weight:600;">
+            <span>排序维度</span>
+            <select id="tdq27-plan-sort" class="tdq27-select">
+              <option value="rank">按全站锁定排位（默认）</option>
+              <option value="price-asc">按参考价格由低到高</option>
+              <option value="unit-asc">按单 GB 成本由低到高</option>
+              <option value="quota-desc">按流量配额由高到低</option>
+            </select>
+          </label>
+        </div>
+        <div id="tdq27-plan-stats" class="tdq27-mono" style="margin-top:12px;font-size:0.85rem;color:var(--tdq27-primary);font-weight:700;">
+          当前显示：{ALL_PLANS.length} 档参考套餐
+        </div>
+      </div>
+
+      <div class="tdq27-table-wrap">
+        <table class="tdq27-table">
+          <thead>
+            <tr>
+              <th>排位与品牌</th>
+              <th>档位名录</th>
+              <th>结算周期</th>
+              <th>账面价目</th>
+              <th>可用额度</th>
+              <th>每吉字节折价</th>
+              <th>登记折扣词</th>
+              <th>清零与结转规则</th>
+            </tr>
+          </thead>
+          <tbody id="tdq27-plans-tbody">
+            {ALL_PLANS.map((plan) => (
+              <tr>
+                <td>
+                  <a href={`/brands/${plan.brandSlug}/`}>
+                    <strong>#{plan.brandRank} {plan.brandName}</strong>
+                  </a>
+                </td>
+                <td>{plan.name}</td>
+                <td>{getCycleLabel(plan.cycle)}</td>
+                <td class="tdq27-mono" style="font-weight:700;">¥{plan.priceCny}</td>
+                <td class="tdq27-mono">{plan.quotaGb} GB</td>
+                <td class="tdq27-mono">¥{plan.unitPriceCnyPerGb.toFixed(3)}</td>
+                <td class="tdq27-mono">{plan.couponCode || '无公开码'}</td>
+                <td style="font-size:0.84rem;color:var(--tdq27-ink-muted);">{plan.note}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="tdq27-disclosure">{SITE.disclosureText}</p>
+
+      <div class="tdq27-grid-2" style="margin-top:26px;">
+        <article class="tdq27-card tdq27-prose">
+          <h2 class="tdq27-h2">读懂四类计费周期的真实支出结构</h2>
+          <p>
+            把不同周期的套餐摆在同一张表格里对比时，切忌只盯着标价高低。常规按月续费档位适合验证新梯子的本地连通度与速率稳定性；百元年付按月重计型用较低的年总支出换取整年基础配额，但单月若突发超限则无法借用下月额度；全年共用弹性总量型把一整年的吉字节额度打包释放，专门应对淡旺季波动极大的差旅或科研项目；而一次性不限时买断包虽然每吉字节折算单价显著高于月付，却胜在账户周期内不会在月底归零，长期作为备胎线路极为省心。
+          </p>
+        </article>
+        <article class="tdq27-card tdq27-prose">
+          <h2 class="tdq27-h2">各价位带的核心挑选思路</h2>
+          <p>
+            如果预算控制在二十元左右，建议同时对比百吉字节以上月付入门档与百元内年付学生或保活档，优先考察流量容错空间；当月度消费上升到四十至七十元中间区间时，不少品牌在两百六十至六百吉字节档位给出了极具吸引力的单位降幅；至于百元以上或大容量买断需求，则应把优惠码核销后的实付总价与自身过去三个月的实际流量统计曲线放在一起复核，避免盲目购买远超实际消耗的超大流量档。
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <script id="tdq27-all-plans-json" type="application/json" set:html={JSON.stringify(ALL_PLANS)} />
+  <script src="/scripts/plans-filter.js" defer></script>
+</AlmanacLayout>

@@ -1,0 +1,52 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import { SITE } from '../../lib/ssot';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../../lib/seo';
+
+const pageTitle = `零追踪静态隐私准则 | ${SITE.siteName}`;
+const pageDesc = '说明梯子大全2027如何通过纯静态构建、本地WebAssembly全文搜索与无账号体系保护访客浏览隐私。';
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/privacy/"
+  schemas={[
+    buildWebPageSchema({ title: pageTitle, description: pageDesc, pathname: '/privacy/' }),
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '隐私准则', href: '/privacy/' },
+    ]),
+  ]}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav items={[{ name: '首页', href: '/' }, { name: '隐私准则', href: '/privacy/' }]} />
+      <span class="tdq27-eyebrow">刊例 · 隐私边界</span>
+      <h1 class="tdq27-h1">零追踪静态架构隐私准则</h1>
+      <div class="tdq27-card tdq27-prose" style="display:grid;gap:14px;">
+        <p>
+          <strong>一、无后端账号与零个人资料采集：</strong>
+          {SITE.siteName}（{SITE.domain}）全部页面均在构建期编译为静态 HTML 文档，站点不部署会员登录系统、评论数据库或表单提交后端，因此我们既不会要求您填写姓名、电子邮箱或手机号码，也不会在服务器上留存任何访客身份画像或消费偏好记录。
+        </p>
+        <p>
+          <strong>二、纯浏览器端运行的本地全文检索：</strong>
+          站内搜索页集成的静态检索引擎在加载完成后，直接通过浏览器沙盒内的 WebAssembly 模块读取静态分片索引。无论您输入品牌关键词、协议术语还是预算数字，所有匹配计算均在您的设备本地内存完成，检索词条不会上传至第三方统计平台或外部 API。
+        </p>
+        <p>
+          <strong>三、复制优惠码与筛选器的本地交互：</strong>
+          首页快速选型、78 档套餐表筛选以及 1v1 品牌对比器全部依靠随页面下发的静态脚本在本地执行 DOM 渲染，点击复制优惠码仅调用浏览器标准剪贴板接口。当您点击出站按钮跳转至第三方机场面板或开源软件发布页面后，后续访问的数据隐私规则由各自目标站点独立负责。
+        </p>
+        <p>
+          <strong>四、唯一官方联络方式与防冒充提示：</strong>
+          若需就本刊公开内容提出勘误或隐私合规建议，请仅通过页面展示的官方 Telegram 账号
+          <a href={SITE.telegramUrl} target="_blank" rel="nofollow noopener noreferrer" class="tdq27-mono">
+            {SITE.telegramHandle}
+          </a>
+          联系，警惕任何索要订阅链接或账户密码的非官方私聊。
+        </p>
+      </div>
+    </div>
+  </section>
+</AlmanacLayout>

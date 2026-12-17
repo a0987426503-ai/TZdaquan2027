@@ -1,0 +1,136 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import AffiliateAction from '../../components/AffiliateAction.astro';
+import {
+  ALL_PLANS,
+  BRANDS,
+  SITE,
+  getLowestPriceSummary,
+  getRankRuleLabel,
+} from '../../lib/ssot';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../../lib/seo';
+
+const pageTitle = `2027 机场排行榜 — 20家固定与持久化排位总览 | ${SITE.siteName}`;
+const pageDesc =
+  '2027年20家机场品牌完整排行榜：环球梯永久第1、大佬云第2、云界线第3，清晰展示固定排位与持久化梯队规则、线路协议与入口。';
+
+const lowestCostMonthly = [...ALL_PLANS]
+  .filter((p) => p.cycle === 'monthly' && p.quotaGb >= 60)
+  .sort((a, b) => a.unitPriceCnyPerGb - b.unitPriceCnyPerGb)
+  .slice(0, 6);
+
+const lowestAnnual = [...ALL_PLANS]
+  .filter((p) => p.cycle === 'annual')
+  .sort((a, b) => a.priceCny - b.priceCny || a.unitPriceCnyPerGb - b.unitPriceCnyPerGb)
+  .slice(0, 6);
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/rankings/"
+  schemas={[
+    buildWebPageSchema({
+      title: pageTitle,
+      description: pageDesc,
+      pathname: '/rankings/',
+      type: 'CollectionPage',
+    }),
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '总览榜单', href: '/rankings/' },
+    ]),
+  ]}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav items={[{ name: '首页', href: '/' }, { name: '总览榜单', href: '/rankings/' }]} />
+      <span class="tdq27-eyebrow">卷一 · 固定席位总录</span>
+      <h1 class="tdq27-h1">2027 梯子大全二十家固定与锁存排位总榜</h1>
+      <div class="tdq27-answer-first">
+        <strong>排序机制直达说明：</strong>
+        第 1 名<strong>环球梯</strong>、第 2 名<strong>大佬云</strong>、第 3 名<strong>云界线</strong>、第 7 名<strong>闪跃</strong>、第 8 名<strong>极连云</strong>、第 9 名<strong>光速云</strong>为全站永久固定位次；第 4–6 名由神行加速、榴莲云、闪电鼠持久化锁定；第 10–20 名在其余 11 家品牌中初始化持久化锁定。{SITE.rankingPolicyNote}
+      </div>
+
+      <div style="display:grid;gap:16px;">
+        {BRANDS.map((brand) => (
+          <article
+            id={brand.rank === 7 ? 'tier-fixed-7-9' : undefined}
+            class={brand.rank === 1 ? 'tdq27-card-highlight' : 'tdq27-card'}
+          >
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px;">
+              <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+                <span class={`tdq27-tag tdq27-mono ${brand.rank === 1 ? 'tdq27-tag-accent' : 'tdq27-tag-primary'}`}>
+                  #{brand.rank}
+                </span>
+                <h2 class="tdq27-h3" style="margin:0;">
+                  <a href={`/brands/${brand.slug}/`}>{brand.name}</a>
+                </h2>
+                <span class="tdq27-tag">{getRankRuleLabel(brand.rankRule)}</span>
+                <span class="tdq27-tag">{brand.lineType}</span>
+                <span class="tdq27-tag">{brand.protocols.join(' / ')}</span>
+              </div>
+              <div class="tdq27-mono" style="font-weight:700;color:var(--tdq27-primary);">
+                {getLowestPriceSummary(brand)} · {brand.plans.length} 档
+              </div>
+            </div>
+
+            <p style="margin:0 0 12px;color:var(--tdq27-ink-muted);font-size:0.93rem;">{brand.positioning}</p>
+
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
+              <AffiliateAction
+                brandName={brand.name}
+                affiliateUrl={brand.affiliateUrl}
+                couponCode={brand.couponCode}
+                officialUrl={brand.officialUrl}
+              />
+              <a class="tdq27-btn tdq27-btn-outline" href={`/brands/${brand.slug}/`}>
+                详情与 10 条 FAQ →
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section id="value-picks" class="tdq27-section">
+    <div class="tdq27-wrap">
+      <div class="tdq27-section-head">
+        <div>
+          <span class="tdq27-eyebrow">资费透视 · 单吉字节数学排位</span>
+          <h2 class="tdq27-h2">脱离商业推荐位次的纯资费单价透视</h2>
+          <p class="tdq27-lead">为了让价格敏感型读者与商业推荐序列表独立对照，本栏严格按 2026-12 归档数据数学折算每吉字节成本并重新排列。</p>
+        </div>
+        <a class="tdq27-btn tdq27-btn-primary" href="/plans/">进入 78 档全库比价 →</a>
+      </div>
+
+      <div class="tdq27-grid-2">
+        <div class="tdq27-card">
+          <h3 class="tdq27-h3">月付单 GB 成本前 6 档（≥60GB/月）</h3>
+          <ul style="margin:0;padding-left:18px;display:grid;gap:8px;font-size:0.9rem;">
+            {lowestCostMonthly.map((item) => (
+              <li>
+                <a href={`/brands/${item.brandSlug}/`}><strong>#{item.brandRank} {item.brandName}</strong></a> — {item.name}：
+                <span class="tdq27-mono">¥{item.priceCny}/{item.quotaGb}GB（约 ¥{item.unitPriceCnyPerGb}/GB）</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="tdq27-card">
+          <h3 class="tdq27-h3">百元级年付低门槛前 6 档（按月重置）</h3>
+          <ul style="margin:0;padding-left:18px;display:grid;gap:8px;font-size:0.9rem;">
+            {lowestAnnual.map((item) => (
+              <li>
+                <a href={`/brands/${item.brandSlug}/`}><strong>#{item.brandRank} {item.brandName}</strong></a> — {item.name}：
+                <span class="tdq27-mono">¥{item.priceCny}/年 · 每月 {item.quotaGb}GB（约 ¥{item.unitPriceCnyPerGb}/GB）</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</AlmanacLayout>

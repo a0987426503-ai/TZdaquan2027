@@ -1,0 +1,34 @@
+{
+  "name": "tizidaquan2027-top",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "梯子大全2027 (https://tizidaquan2027.top/) — 独立中文机场大全、固定排行榜、20家品牌档案与套餐比价、客户端与协议百科编年刊",
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && npx pagefind --site dist",
+    "preview": "astro preview",
+    "check": "astro check && tsc --noEmit",
+    "qa:corpus": "node qa/scripts/build-reference-corpus.mjs",
+    "qa:originality": "node qa/scripts/check-originality.mjs",
+    "qa:template": "node qa/scripts/check-template-diff.mjs",
+    "qa:verify": "node qa/scripts/run-all-qa.mjs",
+    "qa:browser": "node qa/scripts/run-browser-qa.mjs",
+    "qa:all": "npm.cmd run check && npm.cmd run build && npm.cmd run qa:verify && npm.cmd run qa:corpus && npm.cmd run qa:originality && npm.cmd run qa:template && npm.cmd run qa:browser"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "pagefind": "^1.3.0",
+    "playwright-core": "^1.57.0",
+    "typescript": "^5.8.3"
+  }
+}

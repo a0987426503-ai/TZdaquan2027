@@ -1,0 +1,117 @@
+{
+  "taskId": "TASK FINAL-01",
+  "status": "PASS",
+  "generatedAt": "2026-12-18T02:46:59+08:00",
+  "project": {
+    "name": "梯子大全2027",
+    "domain": "tizidaquan2027.top",
+    "articleTotal": 200,
+    "batchStructure": "20+20+100+60"
+  },
+  "baselineManifest": {
+    "relativePath": "qa/baselines/tizidaquan2027-final-source-baseline-20261218.json",
+    "absolutePath": "D:/公司赞助/tizidaquan2027.top/qa/baselines/tizidaquan2027-final-source-baseline-20261218.json",
+    "sizeBytes": 213175,
+    "sha256": "b0936d531b9fafb518a2a2399fd958b4d157269bc0764e7e5b1c7d7e6857d40c"
+  },
+  "checks": {
+    "all200ArticlesExist": {
+      "pass": true,
+      "count": 200,
+      "missing": []
+    },
+    "all200ArticlesHashed": {
+      "pass": true,
+      "count": 200,
+      "aggregateSha256": "e20e4217822154d140a83016996a305b5745ecaf7377448fc80991195ea08676"
+    },
+    "historical140AggregateMatch": {
+      "pass": true,
+      "count": 140,
+      "expectedSha256": "e59bdf8d74ec75ea336cf48e511424abc0cfc6060db5c427062b0cd64ba2d0f6",
+      "actualSha256": "e59bdf8d74ec75ea336cf48e511424abc0cfc6060db5c427062b0cd64ba2d0f6",
+      "exactMatch": true
+    },
+    "batch460ArticlesHashed": {
+      "pass": true,
+      "count": 60,
+      "aggregateSha256": "4c875d22f9de09e91fc7f08420029cb263df48d4a62852d469b6c12fc44cda46"
+    },
+    "ssot20Brands78PlansIncluded": {
+      "pass": true,
+      "ssotFilesCount": 9,
+      "brandCount": 20,
+      "planCount": 78,
+      "includedFiles": [
+        "src/data/articles-plan-200.json",
+        "src/data/brands-part1.json",
+        "src/data/brands-part2.json",
+        "src/data/clients-protocols.json",
+        "src/data/historical-23-isolation.json",
+        "src/data/home-faqs.json",
+        "src/data/huanqiuti-ssot.json",
+        "src/data/rankings.lock.json",
+        "src/data/site.json"
+      ]
+    },
+    "coreConfigAndQaScriptsIncluded": {
+      "pass": true,
+      "coreConfigCount": 8,
+      "qaScriptsCount": 5,
+      "pagesComponentsLibCount": 28,
+      "coreCssCount": 1,
+      "publicAssetsCount": 12,
+      "qaReportsCount": 8
+    },
+    "dist237HtmlIncluded": {
+      "pass": true,
+      "htmlCount": 237
+    },
+    "sitemapAndPagefindIncluded": {
+      "pass": true,
+      "sitemapCount": 2,
+      "sitemapFiles": [
+        "dist/sitemap-0.xml",
+        "dist/sitemap-index.xml"
+      ],
+      "pagefindCount": 340,
+      "distOtherAssetsCount": 13,
+      "distTotalCount": 592
+    },
+    "fileReadFailures": {
+      "pass": true,
+      "failureCount": 0,
+      "hashMismatchCount": 0,
+      "failures": [],
+      "mismatches": []
+    },
+    "fullBaselineAggregateSha256": {
+      "aggregateSha256": "865aabc1676802fd1d3ab85ce75cddff6072608a9e312864c6fb6dcd28cc3c81",
+      "sourceAggregateSha256": "a1d6bc0e7e45cfe02525317ebc4244b1acbdf587d48f0a3e4bb52b4b83d7c9f2",
+      "distAggregateSha256": "52b3ee6747002673b1cbd8ca2b987a528e69538e583fc175efe2e5ab2c225a6e",
+      "totalFiles": 863,
+      "totalSizeBytes": 17658399,
+      "independentRecomputeVerified": true
+    },
+    "newlyCreatedFiles": [
+      {
+        "relativePath": "qa/baselines/tizidaquan2027-final-source-baseline-20261218.json",
+        "absolutePath": "D:/公司赞助/tizidaquan2027.top/qa/baselines/tizidaquan2027-final-source-baseline-20261218.json",
+        "sizeBytes": 213175,
+        "sha256": "b0936d531b9fafb518a2a2399fd958b4d157269bc0764e7e5b1c7d7e6857d40c"
+      },
+      {
+        "relativePath": "qa/reports/final-baseline-lock-report.json",
+        "absolutePath": "D:/公司赞助/tizidaquan2027.top/qa/reports/final-baseline-lock-report.json",
+        "sizeNote": "Exact byte size verified post-write"
+      }
+    ],
+    "existingFilesZeroModification": {
+      "pass": true,
+      "checkedExistingFilesCount": 865,
+      "modifiedCount": 0,
+      "modifiedFiles": [],
+      "gitDirExists": false
+    }
+  }
+}

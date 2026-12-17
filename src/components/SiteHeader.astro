@@ -1,0 +1,114 @@
+---
+import { NAVIGATION, SITE } from '../lib/ssot';
+
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+---
+
+<div class="tdq27-ribbon">
+  <div class="tdq27-wrap tdq27-ribbon-inner">
+    <div class="tdq27-ribbon-meta">
+      <span class="tdq27-ribbon-badge">2027 编年索引</span>
+      <span>20家机场档案 · 78档参考套餐 · 固定榜单锁定</span>
+    </div>
+    <div class="tdq27-ribbon-links">
+      <a href="/huanqiuti/">第1名环球梯专刊</a>
+      <a href={SITE.telegramUrl} target="_blank" rel="nofollow noopener noreferrer">
+        Telegram: {SITE.telegramHandle}
+      </a>
+    </div>
+  </div>
+</div>
+
+<header class="tdq27-header">
+  <div class="tdq27-wrap tdq27-header-inner">
+    <a class="tdq27-brand" href="/" aria-label="梯子大全2027 首页">
+      <svg width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#0F3D5E" />
+        <rect x="8" y="8" width="48" height="48" rx="9" stroke="#E5DFD3" stroke-opacity="0.28" stroke-width="1.5" />
+        <path d="M20 46V18H44" stroke="#F5F3EE" stroke-width="4" stroke-linecap="square" />
+        <path d="M20 31H40" stroke="#C84B31" stroke-width="4" stroke-linecap="square" />
+        <path d="M20 44H44" stroke="#F5F3EE" stroke-width="4" stroke-linecap="square" />
+        <circle cx="44" cy="18" r="4" fill="#C84B31" />
+      </svg>
+      <span class="tdq27-brand-text">
+        <span class="tdq27-brand-title">{SITE.siteName}</span>
+        <span class="tdq27-brand-sub">{SITE.domain}</span>
+      </span>
+    </a>
+
+    <nav class="tdq27-nav" aria-label="全站主导航">
+      {NAVIGATION.primaryNav.map((item) => {
+        const active =
+          item.href === '/'
+            ? currentPath === '/'
+            : currentPath === item.href || currentPath.startsWith(item.href);
+        return (
+          <div class="tdq27-nav-item">
+            <a
+              class="tdq27-nav-link"
+              href={item.href}
+              aria-current={active ? 'page' : undefined}
+            >
+              {item.label}
+            </a>
+            <div class="tdq27-nav-drop" role="region" aria-label={`${item.label}子栏目`}>
+              <div class="tdq27-nav-drop-head">{item.description}</div>
+              {item.children.map((sub) => (
+                <a href={sub.href}>
+                  <strong>{sub.label}</strong>
+                  <span class="tdq27-nav-drop-note">{sub.note}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        );
+      })}
+    </nav>
+
+    <div class="tdq27-header-actions">
+      <a class="tdq27-search-pill" href="/search/" aria-label="站内全文搜索">
+        <span aria-hidden="true">⌕</span>
+        <span>站内检索</span>
+      </a>
+      <button
+        type="button"
+        class="tdq27-menu-btn"
+        aria-expanded="false"
+        aria-controls="tdq27-mobile-drawer"
+        data-menu-toggle
+      >
+        导航菜单
+      </button>
+    </div>
+  </div>
+
+  <div id="tdq27-mobile-drawer" class="tdq27-mobile-drawer" hidden>
+    <div class="tdq27-wrap">
+      {NAVIGATION.primaryNav.map((item) => (
+        <div class="tdq27-mobile-group">
+          <a class="tdq27-mobile-group-title" href={item.href}>{item.label}</a>
+          <div class="tdq27-mobile-sublinks">
+            {item.children.map((sub) => (
+              <a href={sub.href}>{sub.label}</a>
+            ))}
+          </div>
+        </div>
+      ))}
+      <div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap;">
+        <a class="tdq27-btn tdq27-btn-primary" href="/search/">全站搜索</a>
+        <a
+          class="tdq27-btn tdq27-btn-outline"
+          href={SITE.telegramUrl}
+          target="_blank"
+          rel="nofollow noopener noreferrer"
+        >
+          TG: {SITE.telegramHandle}
+        </a>
+      </div>
+    </div>
+  </div>
+</header>

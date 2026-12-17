@@ -1,0 +1,100 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import { BRANDS, SITE, getCycleLabel, getEffectiveUnitPrice } from '../../lib/ssot';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../../lib/seo';
+
+const pageTitle = `20家机场 1v1 横向对比工作台 | ${SITE.siteName}`;
+const pageDesc =
+  '在线同屏对比任意两家核心机场品牌的固定排名、线路架构、VLESS/Trojan协议栈、优惠码与全档位参考套餐明细。';
+
+const compareData = BRANDS.map((b) => ({
+  slug: b.slug,
+  name: b.name,
+  rank: b.rank,
+  lineType: b.lineType,
+  protocols: b.protocols.join(' / '),
+  couponCode: b.couponCode || '暂无公开码',
+  inviteCode: b.inviteCode,
+  affiliateUrl: b.affiliateUrl,
+  officialUrl: b.officialUrl,
+  tagline: b.tagline,
+  plans: b.plans.map((p) => ({
+    name: p.name,
+    cycleLabel: getCycleLabel(p.cycle),
+    priceCny: p.priceCny,
+    quotaGb: p.quotaGb,
+    unit: Number(getEffectiveUnitPrice(p).toFixed(3)),
+  })),
+}));
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/compare/"
+  schemas={[
+    buildWebPageSchema({ title: pageTitle, description: pageDesc, pathname: '/compare/' }),
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '对比工作台', href: '/compare/' },
+    ]),
+  ]}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav items={[{ name: '首页', href: '/' }, { name: '1v1 横向对比器', href: '/compare/' }]} />
+      <span class="tdq27-eyebrow">工具台 · 同屏对照</span>
+      <h1 class="tdq27-h1">二十家机场 1v1 参数并排比较器</h1>
+      <p class="tdq27-lead">任选两家入库品牌，同屏对照锁定排位、传输专线属性、协议支持、优惠参数与每一档的折算单吉字节支出，辅助直观筛出符合自身预算的平替选项。</p>
+
+      <div class="tdq27-card" style="margin-top:20px;margin-bottom:22px;">
+        <div class="tdq27-grid-2">
+          <label style="display:grid;gap:6px;font-size:0.86rem;font-weight:700;">
+            <span>选择对比品牌 A</span>
+            <select id="tdq27-cmp-a" class="tdq27-select">
+              {BRANDS.map((b, i) => (
+                <option value={b.slug} selected={i === 0}>#{b.rank} {b.name}（{b.plans.length}档）</option>
+              ))}
+            </select>
+          </label>
+          <label style="display:grid;gap:6px;font-size:0.86rem;font-weight:700;">
+            <span>选择对比品牌 B</span>
+            <select id="tdq27-cmp-b" class="tdq27-select">
+              {BRANDS.map((b, i) => (
+                <option value={b.slug} selected={i === 1}>#{b.rank} {b.name}（{b.plans.length}档）</option>
+              ))}
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div id="tdq27-cmp-output" class="tdq27-grid-2">
+        {compareData.slice(0, 2).map((b) => (
+          <article class="tdq27-card">
+            <h2 class="tdq27-h2">#{b.rank} {b.name}</h2>
+            <p style="font-size:0.9rem;color:var(--tdq27-ink-muted);">{b.tagline}</p>
+            <ul style="padding-left:18px;font-size:0.9rem;display:grid;gap:4px;">
+              <li><strong>线路类型：</strong>{b.lineType}</li>
+              <li><strong>支持协议：</strong>{b.protocols}</li>
+              <li><strong>优惠码：</strong><span class="tdq27-mono">{b.couponCode}</span></li>
+              <li><strong>归档档位：</strong>{b.plans.length} 档</li>
+            </ul>
+            <a class="tdq27-btn tdq27-btn-primary" href={`/brands/${b.slug}/`} style="margin-top:10px;">查看 {b.name} 完整档案</a>
+          </article>
+        ))}
+      </div>
+      <p class="tdq27-disclosure" style="margin-top:14px;">{SITE.disclosureText} {SITE.pricingDisclaimer}</p>
+
+      <div class="tdq27-card tdq27-prose" style="margin-top:22px;">
+        <h2 class="tdq27-h2">同屏横向比对时最值得留意的四个差值指标</h2>
+        <p>
+          很多品牌在二十五元或四十元区间呈现出接近的标面容量，但借助同屏比对面板可以快速抓出结构性差异：第一看是否具备百元以下保活年付或永不清零买断包作为同账号兜底；第二看月付上限是否能够平滑过渡到四百吉字节以上而不必日后重新迁移订阅；第三看是否同时支持双协议以适配老旧路由器或备用终端；第四则看优惠券填写后的净价空间与周期延续条件，切勿仅凭单一首月标价轻率下单。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script id="tdq27-cmp-json" type="application/json" set:html={JSON.stringify(compareData)} />
+  <script src="/scripts/compare-workbench.js" defer></script>
+</AlmanacLayout>

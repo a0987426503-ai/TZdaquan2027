@@ -1,0 +1,81 @@
+---
+import { BRANDS, HUANQIUTI_SSOT, NAVIGATION, SITE } from '../lib/ssot';
+
+const topThree = BRANDS.slice(0, 3);
+---
+
+<footer class="tdq27-footer">
+  <div class="tdq27-wrap">
+    <div class="tdq27-footer-top">
+      <section class="tdq27-footer-brand-card" aria-label="站点品牌介绍与联系渠道">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;">
+          <svg width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#0F3D5E" />
+            <path d="M20 46V18H44" stroke="#F5F3EE" stroke-width="4" stroke-linecap="square" />
+            <path d="M20 31H40" stroke="#C84B31" stroke-width="4" stroke-linecap="square" />
+            <path d="M20 44H44" stroke="#F5F3EE" stroke-width="4" stroke-linecap="square" />
+          </svg>
+          <div>
+            <strong style="color:#fff;font-size:1.05rem;">{SITE.siteName}</strong>
+            <div class="tdq27-mono" style="font-size:0.75rem;color:#9EB1C4;">{SITE.domain}</div>
+          </div>
+        </div>
+        <p style="margin:0 0 10px;font-size:0.86rem;line-height:1.6;">
+          专注机场推荐排行、20 家核心品牌档案、78 档参考套餐比价与客户端协议技术指南。
+        </p>
+        <p style="margin:0 0 10px;font-size:0.82rem;color:#AFC1D3;">
+          当前榜首核心主推：<strong>{HUANQIUTI_SSOT.brandName}</strong>（月付 ¥{HUANQIUTI_SSOT.lowestMonthlyPriceCny}/{HUANQIUTI_SSOT.lowestMonthlyQuotaGb}GB 起，学生年付 ¥{HUANQIUTI_SSOT.lowestAnnualPriceCny}，优惠码 <span class="tdq27-mono">{HUANQIUTI_SSOT.couponCode}</span>）。
+        </p>
+        <p style="margin:0 0 12px;font-size:0.8rem;color:#9EB1C4;">
+          前三固定排位：{topThree.map((b) => `#${b.rank} ${b.name}`).join(' · ')}
+        </p>
+        <div style="padding-top:10px;border-top:1px solid rgba(255,255,255,0.12);font-size:0.84rem;">
+          <span>Telegram 联系方式：</span>
+          <a
+            href={SITE.telegramUrl}
+            target="_blank"
+            rel="nofollow noopener noreferrer"
+            class="tdq27-mono"
+            style="color:#FFD3C8;font-weight:700;"
+          >
+            {SITE.telegramHandle}
+          </a>
+        </div>
+      </section>
+
+      <div class="tdq27-footer-cols">
+        {NAVIGATION.footerGroups.map((group) => (
+          <section aria-label={group.title}>
+            <h2 class="tdq27-footer-col-title">{group.title}</h2>
+            <ul class="tdq27-footer-list">
+              {group.links.map((link) => (
+                <li>
+                  {link.external ? (
+                    <a
+                      href={link.href}
+                      target="_blank"
+                      rel="nofollow noopener noreferrer"
+                    >
+                      {link.label}
+                    </a>
+                  ) : (
+                    <a href={link.href}>{link.label}</a>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    </div>
+
+    <section class="tdq27-footer-bottom" aria-label="版权与合规声明">
+      <div>
+        <strong>© 2027 {SITE.siteName}（{SITE.domain}）</strong> · {SITE.disclosureText}
+      </div>
+      <div>
+        <span>{SITE.rankingPolicyNote}</span>
+      </div>
+    </section>
+  </div>
+</footer>

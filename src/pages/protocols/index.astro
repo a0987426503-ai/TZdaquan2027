@@ -1,0 +1,65 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import { CLIENTS_PROTOCOLS, SITE } from '../../lib/ssot';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../../lib/seo';
+
+const pageTitle = `专线传输架构与现代代理协议百科 | ${SITE.siteName}`;
+const pageDesc = '从工程原理层拆解IEPL、IPLC、BGP多线入口及VLESS与Trojan传输协议的真实作用、硬件开销与适用前提边界。';
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/protocols/"
+  schemas={[
+    buildWebPageSchema({ title: pageTitle, description: pageDesc, pathname: '/protocols/' }),
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '线路与协议百科', href: '/protocols/' },
+    ]),
+  ]}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav items={[{ name: '首页', href: '/' }, { name: '线路与协议百科', href: '/protocols/' }]} />
+      <span class="tdq27-eyebrow">卷六 · 线路与协议工程</span>
+      <h1 class="tdq27-h1">跨境传输专线架构与现代代理协议全解</h1>
+      <p class="tdq27-lead">
+        读懂机场套餐描述中的技术名词：以下解读清晰区分服务商自行标注的架构规格与真实网络环境下的波动限制，帮助读者在没有独立测速仪器的条件下做出合理预判。
+      </p>
+
+      <h2 class="tdq27-h2" style="margin-top:26px;margin-bottom:14px;">三类常见跨境传输通道对照</h2>
+      <div class="tdq27-grid-3">
+        {CLIENTS_PROTOCOLS.lineTypes.map((lt) => (
+          <article class="tdq27-card tdq27-prose">
+            <span class="tdq27-tag tdq27-tag-primary tdq27-mono">{lt.fullName}</span>
+            <h3 class="tdq27-h3" style="margin-top:8px;">{lt.name}</h3>
+            <p style="font-size:0.9rem;color:var(--tdq27-ink-muted);">{lt.description}</p>
+            <p style="font-size:0.84rem;"><strong>站内档案分布：</strong>{lt.brandsInPool}</p>
+            <p style="font-size:0.84rem;color:var(--tdq27-warn);"><strong>工程限制提示：</strong>{lt.caveat}</p>
+          </article>
+        ))}
+      </div>
+
+      <h2 id="protocol-matrix" class="tdq27-h2" style="margin-top:32px;margin-bottom:14px;">核心传输协议演进与兼容现状</h2>
+      <div class="tdq27-grid-2">
+        {CLIENTS_PROTOCOLS.protocols.map((pr) => (
+          <article class="tdq27-card tdq27-prose">
+            <span class="tdq27-tag tdq27-tag-accent">{pr.coverage}</span>
+            <h3 class="tdq27-h3" style="margin-top:8px;">{pr.name}</h3>
+            <p style="font-size:0.9rem;color:var(--tdq27-ink-muted);">{pr.traits}</p>
+            <p style="font-size:0.85rem;"><strong>终端兼容前置要求：</strong>{pr.clientNotes}</p>
+          </article>
+        ))}
+      </div>
+
+      <div class="tdq27-card tdq27-prose" style="margin-top:24px;">
+        <h2 class="tdq27-h2">为什么理解延迟、抖动与倍率比只看宣传词更重要？</h2>
+        <p>
+          很多新手在挑选梯子时只看“专线”两个字或单次测出的极值下载带宽，却忽略了决定网页打开干脆程度的另外三项指标：其一是<strong>往返延迟抖动（Jitter）</strong>，若某节点平均延迟只有 50 毫秒但每隔十秒跳升到 400 毫秒，语音通话和终端 SSH 就会频繁卡顿；其二是<strong>丢包率</strong>，在跨国长肥管道中只要出现百分之二以上的连续丢包，TCP 吞吐便会骤降；其三是<strong>节点流量倍率</strong>，部分冷门特殊解锁节点可能附带 2 倍或 3 倍计费规则，消耗 1GB 实际带宽会被面板扣除 2GB 或 3GB 套餐额度，导入订阅后应在客户端节点列表留意倍率标识。
+        </p>
+      </div>
+    </div>
+  </section>
+</AlmanacLayout>

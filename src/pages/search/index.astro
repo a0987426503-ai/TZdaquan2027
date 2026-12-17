@@ -1,0 +1,43 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import { SITE } from '../../lib/ssot';
+import { buildBreadcrumbSchema } from '../../lib/seo';
+
+const pageTitle = `站内全文检索 | ${SITE.siteName}`;
+const pageDesc = '使用 Pagefind 静态 WebAssembly 检索引擎快速查找20家机场档案、78档套餐、协议教程与FAQ问答。';
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/search/"
+  noindex={true}
+  pagefindIgnore={true}
+  schemas={[
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '站内检索', href: '/search/' },
+    ]),
+  ]}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav items={[{ name: '首页', href: '/' }, { name: '站内检索', href: '/search/' }]} />
+      <span class="tdq27-eyebrow">检索台 · 静态全文索引</span>
+      <h1 class="tdq27-h1">全站离线索引搜索工作台</h1>
+      <p class="tdq27-lead">支持检索品牌名称（如环球梯、大佬云、云界线）、协议（VLESS、Trojan）、优惠码及常见选型问题。</p>
+
+      <div class="tdq27-card" style="margin-top:20px;">
+        <div id="tdq27-pagefind-host" style="min-height:180px;"></div>
+        <p id="tdq27-search-status" class="tdq27-mono" style="font-size:0.82rem;color:var(--tdq27-ink-subtle);margin-top:10px;">
+          正在加载静态搜索索引……
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+  <script src="/pagefind/pagefind-ui.js" defer></script>
+  <script src="/scripts/search-init.js" defer></script>
+</AlmanacLayout>

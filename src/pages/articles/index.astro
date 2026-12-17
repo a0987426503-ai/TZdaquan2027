@@ -1,0 +1,165 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import { SITE } from '../../lib/ssot';
+import { getArticleInventoryStats, getPublishedArticles } from '../../lib/articles';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../../lib/seo';
+
+const inventory = await getArticleInventoryStats();
+const published = await getPublishedArticles();
+
+const pageTitle = `200篇原创内容矩阵规划台账（20+20+100+60） | ${SITE.siteName}`;
+const pageDesc =
+  '梯子大全2027全站200篇独立原创内容规划与生产台账，严格区分已发布、草稿与规划选题状态，按20+20+100+60四批次分批验收。';
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/articles/"
+  schemas={[
+    buildWebPageSchema({
+      title: pageTitle,
+      description: pageDesc,
+      pathname: '/articles/',
+      type: 'CollectionPage',
+    }),
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '百科文库', href: '/articles/' },
+    ]),
+  ]}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav items={[{ name: '首页', href: '/' }, { name: '200篇百科文库', href: '/articles/' }]} />
+      <span class="tdq27-eyebrow">卷八 · 四批次内容编年表</span>
+      <h1 class="tdq27-h1">全站两百篇内容矩阵规划与生产台账</h1>
+      <div class="tdq27-answer-first">
+        <strong>真实统计口径披露：</strong>
+        当前总规划选题 <strong>{inventory.plannedTotal} 篇</strong>、草稿 <strong>{inventory.draftTotal} 篇</strong>、已正式发布 <strong>{inventory.publishedTotal} 篇</strong>。全站选题已完成主关键词与搜索意图去重，将严格遵循 <strong>20 + 20 + 100 + 60</strong> 四个正式生产批次推进，每篇均独立配套 10 条专属问答，且每批次上线前均需通过跨站重合度、结构化数据同步与双视口浏览器回归验核。各批之间互不抢占目标检索意图，单批内部如分片编写亦须整体合拢验收，确保两百篇成稿后无重复选题或薄弱凑数页。每篇正文还将落实结论先行段落、内链实体互连与客观证据标注规范，绝不为充塞篇幅而拼贴空泛套话。
+      </div>
+
+      <div class="tdq27-kpi-strip" style="margin-bottom:24px;">
+        {inventory.byBatch.map((b) => (
+          <div class="tdq27-kpi-box">
+            <div class="tdq27-kpi-val">第 {b.batch} 批 · {b.target} 篇</div>
+            <div class="tdq27-kpi-lbl">已发布 {b.published} 篇 / 规划待产 {b.planned} 篇</div>
+          </div>
+        ))}
+      </div>
+
+      {published.length > 0 && (
+        <div style="margin-bottom:28px;">
+          <h2 class="tdq27-h2">已正式发布文章（{published.length} 篇）</h2>
+          <div class="tdq27-grid-2" style="margin-top:14px;">
+            {published.map((entry) => (
+              <article class="tdq27-card">
+                <span class="tdq27-tag tdq27-tag-accent tdq27-mono">{entry.data.articleId} · 第{entry.data.batch}批</span>
+                <h3 class="tdq27-h3" style="margin-top:8px;">
+                  <a href={`/articles/${entry.id}/`}>{entry.data.title}</a>
+                </h3>
+                <p style="font-size:0.88rem;color:var(--tdq27-ink-muted);margin:0;">{entry.data.description}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <div class="tdq27-card" style="margin-bottom:18px;">
+        <div class="tdq27-grid-2">
+          <label style="display:grid;gap:4px;font-size:0.84rem;font-weight:700;">
+            <span>按生产批次筛选</span>
+            <select id="tdq27-art-batch" class="tdq27-select">
+              <option value="all">全部 4 个正式批次（200篇）</option>
+              <option value="1">第 1 批（20篇 · 核心品牌与基石决策）</option>
+              <option value="2">第 2 批（20篇 · 剩余品牌与基础教程）</option>
+              <option value="3">第 3 批（100篇 · 横评/客户端/协议/风险矩阵）</option>
+              <option value="4">第 4 批（60篇 · 场景深挖与收官专题）</option>
+            </select>
+          </label>
+          <label style="display:grid;gap:4px;font-size:0.84rem;font-weight:700;">
+            <span>按内容体系筛选</span>
+            <select id="tdq27-art-pillar" class="tdq27-select">
+              <option value="all">全部三大内容体系</option>
+              <option value="core-decision">机场推荐与商业决策</option>
+              <option value="tech-clients">客户端与协议技术</option>
+              <option value="vpn-risk">VPN与风险情报</option>
+            </select>
+          </label>
+        </div>
+        <div id="tdq27-art-count" class="tdq27-mono" style="margin-top:10px;font-size:0.84rem;color:var(--tdq27-primary);font-weight:700;">
+          当前展示：{inventory.items.length} / 200 篇规划选题
+        </div>
+      </div>
+
+      <div class="tdq27-table-wrap">
+        <table class="tdq27-table">
+          <thead>
+            <tr>
+              <th>序号</th>
+              <th>批次</th>
+              <th>所属体系</th>
+              <th>主题集群与意图</th>
+              <th>拟定标题</th>
+              <th>主关键词</th>
+              <th>当前状态</th>
+            </tr>
+          </thead>
+          <tbody id="tdq27-art-tbody">
+            {inventory.items.map((item) => (
+              <tr>
+                <td class="tdq27-mono">{item.id}</td>
+                <td class="tdq27-mono">B{item.batch}</td>
+                <td>{item.pillarLabel}</td>
+                <td style="font-size:0.84rem;">{item.cluster === '品牌深度档案' ? '品牌档案编目' : item.cluster} · {item.intent}</td>
+                <td>
+                  {item.status === 'published' ? (
+                    <a href={item.targetUrl}><strong>{item.title}</strong></a>
+                  ) : (
+                    <span>{item.title}</span>
+                  )}
+                </td>
+                <td class="tdq27-mono" style="font-size:0.82rem;">{item.primaryKeyword}</td>
+                <td>
+                  <span class={`tdq27-tag ${item.status === 'published' ? 'tdq27-tag-accent' : ''}`}>
+                    {item.status === 'published' ? '已发布' : '待产选题'}
+                  </span>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div class="tdq27-card tdq27-prose" style="margin-top:22px;">
+        <h2 class="tdq27-h2">编年文库质量控制与批次交付守则</h2>
+        <div class="tdq27-grid-3" style="margin-top:12px;margin-bottom:14px;">
+          <div style="padding:12px;background:var(--tdq27-surface-tint);border:1px solid var(--tdq27-border);border-radius:6px;">
+            <strong>第 1–2 批（各二十篇）：奠基双十档案</strong>
+            <p style="margin:6px 0 0;font-size:0.86rem;color:var(--tdq27-ink-muted);">
+              逐家撰写二十座核心品牌的独立深度专论，并补齐月付入门、买断备胎、百元年付及核心客户端初次安装四大基石指南。
+            </p>
+          </div>
+          <div style="padding:12px;background:var(--tdq27-surface-tint);border:1px solid var(--tdq27-border);border-radius:6px;">
+            <strong>第 3 批（百篇整批）：横评与排障扩展</strong>
+            <p style="margin:6px 0 0;font-size:0.86rem;color:var(--tdq27-ink-muted);">
+              围绕不同预算差值切分一对一横向对照，展开全平台客户端细节教程、网络测速科学口径、线路术语科普与风险预警。
+            </p>
+          </div>
+          <div style="padding:12px;background:var(--tdq27-surface-tint);border:1px solid var(--tdq27-border);border-radius:6px;">
+            <strong>第 4 批（六十篇）：长尾深挖与收官核验</strong>
+            <p style="margin:6px 0 0;font-size:0.86rem;color:var(--tdq27-ink-muted);">
+              深化电信联通移动等本土宽带适配特性、高阶分流语法、多终端防泄漏与自建主机成本比对，全面收口两百篇正文库。
+            </p>
+          </div>
+        </div>
+        <p style="margin:0;font-size:0.92rem;color:var(--tdq27-ink-muted);">
+          本台账所列两百条长文题目将严格按二十、二十、一百、六十的既定节奏推进。每次正式交付时均在文库首页实时区分“规划中”“草稿”与“已上线”三类真实计数，不把尚待动笔的条目提前冒充现役文章；成稿正文须包含真实依据边界与十条定制实务问答，并在静态编译完成后连同结构化数据、多视口排版及跨站重合度一并过关方准收口。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script id="tdq27-art-json" type="application/json" set:html={JSON.stringify(inventory.items)} />
+  <script src="/scripts/articles-filter.js" defer></script>
+</AlmanacLayout>

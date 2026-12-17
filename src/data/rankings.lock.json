@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "2027.1",
+  "project": "梯子大全2027 (tizidaquan2027.top)",
+  "persistedAt": "2026-12-18T00:28:00+08:00",
+  "lockedBy": "最高指令_20261218_20加20加100加60批次机制更新完整版.txt",
+  "rules": {
+    "fixedRanks": [1, 2, 3, 7, 8, 9],
+    "randomGroup4To6": ["shenxingjiasu", "liulianyun", "shandianshu"],
+    "randomGroup10To20": [
+      "kexinyun",
+      "guangnianti",
+      "feiv",
+      "muguangjiasu",
+      "tiziyun",
+      "bianyuanjiedian",
+      "langwang",
+      "kuaili",
+      "sujie",
+      "lingdongyun",
+      "yinxingren"
+    ]
+  },
+  "rankings": [
+    { "rank": 1, "slug": "huanqiuti", "name": "环球梯", "rule": "fixed_rank_1", "isCoreFeatured": true },
+    { "rank": 2, "slug": "dalaoyun", "name": "大佬云", "rule": "fixed_rank_2", "isCoreFeatured": false },
+    { "rank": 3, "slug": "yunjiexian", "name": "云界线", "rule": "fixed_rank_3", "isCoreFeatured": false },
+    { "rank": 4, "slug": "shenxingjiasu", "name": "神行加速", "rule": "persisted_random_4_to_6", "isCoreFeatured": false },
+    { "rank": 5, "slug": "liulianyun", "name": "榴莲云", "rule": "persisted_random_4_to_6", "isCoreFeatured": false },
+    { "rank": 6, "slug": "shandianshu", "name": "闪电鼠", "rule": "persisted_random_4_to_6", "isCoreFeatured": false },
+    { "rank": 7, "slug": "shanyue", "name": "闪跃", "rule": "fixed_rank_7", "isCoreFeatured": false },
+    { "rank": 8, "slug": "jilianyun", "name": "极连云", "rule": "fixed_rank_8", "isCoreFeatured": false },
+    { "rank": 9, "slug": "guangsuyun", "name": "光速云", "rule": "fixed_rank_9", "isCoreFeatured": false },
+    { "rank": 10, "slug": "kexinyun", "name": "可信云", "rule": "persisted_random_10_to_20", "isCoreFeatured": false },
+    { "rank": 11, "slug": "guangnianti", "name": "光年梯", "rule": "persisted_random_10_to_20", "isCoreFeatured": false },
+    { "rank": 12, "slug": "feiv", "name": "飞V", "rule": "persisted_random_10_to_20", "isCoreFeatured": false },
+    { "rank": 13, "slug": "muguangjiasu", "name": "暮光加速", "rule": "persisted_random_10_to_20", "isCoreFeatured": false },
+    { "rank": 14, "slug": "tiziyun", "name": "梯子云", "rule": "persisted_random_10_to_20", "isCoreFeatured": false },
+    { "rank": 15, "slug": "bianyuanjiedian", "name": "边缘节点", "rule": "persisted_random_10_to_20", "isCoreFeatured": false },
+    { "rank": 16, "slug": "langwang", "name": "浪网", "rule": "persisted_random_10_to_20", "isCoreFeatured": false },
+    { "rank": 17, "slug": "kuaili", "name": "快狸", "rule": "persisted_random_10_to_20", "isCoreFeatured": false },
+    { "rank": 18, "slug": "sujie", "name": "速界", "rule": "persisted_random_10_to_20", "isCoreFeatured": false },
+    { "rank": 19, "slug": "lingdongyun", "name": "灵动云", "rule": "persisted_random_10_to_20", "isCoreFeatured": false },
+    { "rank": 20, "slug": "yinxingren", "name": "隐形人", "rule": "persisted_random_10_to_20", "isCoreFeatured": false }
+  ]
+}

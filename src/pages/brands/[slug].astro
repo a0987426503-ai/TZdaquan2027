@@ -1,0 +1,208 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import AffiliateAction from '../../components/AffiliateAction.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import {
+  BRANDS,
+  SITE,
+  getCycleLabel,
+  getEffectiveUnitPrice,
+  getRankRuleLabel,
+  type BrandRecord,
+} from '../../lib/ssot';
+import { buildBreadcrumbSchema, buildFaqPageSchema, buildWebPageSchema } from '../../lib/seo';
+
+export function getStaticPaths() {
+  return BRANDS.map((brand) => ({
+    params: { slug: brand.slug },
+    props: { brand },
+  }));
+}
+
+interface Props {
+  brand: BrandRecord;
+}
+
+const { brand } = Astro.props;
+const pathname = `/brands/${brand.slug}/`;
+const pageTitle = `${brand.name} 编年档案与资费拆解 | ${SITE.siteName}`;
+const pageDesc = `查看${brand.name}（位居全刊第${brand.rank}席）的${brand.plans.length}档资费明细、单吉字节数学折算、专线与协议适配说明及十条独立问答。`;
+const neighborBrands = BRANDS.filter((b) => b.slug !== brand.slug).slice(0, 4);
+const sortedByUnit = [...brand.plans].sort((a, b) => getEffectiveUnitPrice(a) - getEffectiveUnitPrice(b));
+const bestUnitPlan = sortedByUnit[0];
+const minPricePlan = [...brand.plans].sort((a, b) => a.priceCny - b.priceCny)[0];
+const maxQuotaPlan = [...brand.plans].sort((a, b) => b.quotaGb - a.quotaGb)[0];
+const monthlyCount = brand.plans.filter((p) => p.cycle === 'monthly').length;
+const annualCount = brand.plans.filter((p) => p.cycle === 'annual' || p.cycle === 'custom').length;
+const onetimeCount = brand.plans.filter((p) => p.cycle === 'onetime').length;
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname={pathname}
+  schemas={[
+    buildWebPageSchema({ title: pageTitle, description: pageDesc, pathname }),
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '品牌大全', href: '/brands/' },
+      { name: brand.name, href: pathname },
+    ]),
+    buildFaqPageSchema(brand.faqs),
+  ]}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav
+        items={[
+          { name: '首页', href: '/' },
+          { name: '品牌大全', href: '/brands/' },
+          { name: brand.name, href: pathname },
+        ]}
+      />
+
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <span class={`tdq27-tag tdq27-mono ${brand.rank === 1 ? 'tdq27-tag-accent' : 'tdq27-tag-primary'}`}>
+          全站排名 #{brand.rank}
+        </span>
+        <span class="tdq27-tag">{getRankRuleLabel(brand.rankRule)}</span>
+        <span class="tdq27-tag">{brand.lineType}</span>
+        <span class="tdq27-tag">{brand.protocols.join(' + ')}</span>
+      </div>
+
+      <h1 class="tdq27-h1">{brand.name} 深度档案与资费剖析</h1>
+
+      <div class="tdq27-answer-first">
+        <strong>编年摘要：</strong>
+        {brand.positioning} 本刊坚持如实区隔商推序位与实地测速，绝不在缺乏同条件采样样本时替任何服务商补全延迟毫秒数或节点规模。
+      </div>
+
+      <div class="tdq27-kpi-strip" style="margin-bottom:20px;">
+        <div class="tdq27-kpi-box">
+          <div class="tdq27-kpi-val">¥{minPricePlan.priceCny}</div>
+          <div class="tdq27-kpi-lbl">全系最低起步账面（{minPricePlan.name}）</div>
+        </div>
+        <div class="tdq27-kpi-box">
+          <div class="tdq27-kpi-val">{maxQuotaPlan.quotaGb} GB</div>
+          <div class="tdq27-kpi-lbl">单档最高流量容量（{maxQuotaPlan.name}）</div>
+        </div>
+        <div class="tdq27-kpi-box">
+          <div class="tdq27-kpi-val">¥{getEffectiveUnitPrice(bestUnitPlan).toFixed(3)}</div>
+          <div class="tdq27-kpi-lbl">最优单吉字节折算（{bestUnitPlan.name}）</div>
+        </div>
+        <div class="tdq27-kpi-box">
+          <div class="tdq27-kpi-val">{brand.plans.length} 档</div>
+          <div class="tdq27-kpi-lbl">已校对可比对套餐总数</div>
+        </div>
+      </div>
+
+      <div class="tdq27-card-highlight" style="margin-bottom:24px;">
+        <div class="tdq27-grid-2">
+          <div>
+            <h2 class="tdq27-h3">品牌要点与归档核验参数</h2>
+            <ul style="margin:0;padding-left:18px;display:grid;gap:6px;font-size:0.92rem;">
+              {brand.summaryPoints.map((pt) => (
+                <li>{pt}</li>
+              ))}
+              <li>
+                <strong>推广邀请码：</strong>
+                <span class="tdq27-mono">{brand.inviteCode}</span>
+                {brand.couponCode ? (
+                  <> · <strong>登记折扣码：</strong><span class="tdq27-mono">{brand.couponCode}</span></>
+                ) : (
+                  <> · 暂缺公共折扣码</>
+                )}
+              </li>
+              <li>
+                <strong>独立无参主域：</strong>
+                {brand.officialUrl ? (
+                  <a href={brand.officialUrl} target="_blank" rel="nofollow noopener noreferrer" class="tdq27-mono">
+                    {brand.officialUrl}
+                  </a>
+                ) : (
+                  <span>档案仅保存带参直达注册网址</span>
+                )}
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="tdq27-h3">风险披露与选购注意边界</h2>
+            <ul style="margin:0 0 14px;padding-left:18px;display:grid;gap:6px;font-size:0.9rem;color:var(--tdq27-ink-muted);">
+              {brand.cautionNotes.map((note) => (
+                <li>{note}</li>
+              ))}
+            </ul>
+            <AffiliateAction
+              brandName={brand.name}
+              affiliateUrl={brand.affiliateUrl}
+              couponCode={brand.couponCode}
+              officialUrl={brand.officialUrl}
+            />
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+        <h2 class="tdq27-h2" style="margin:0;">{brand.name} 核验资费明细与单位折算（{brand.plans.length} 档）</h2>
+        <span class="tdq27-tag tdq27-mono">编目核校组 · #{brand.rank}</span>
+      </div>
+
+      <div class="tdq27-table-wrap">
+        <table class="tdq27-table">
+          <thead>
+            <tr>
+              <th>档位名录</th>
+              <th>结算周期</th>
+              <th>账面价目</th>
+              <th>可用额度</th>
+              <th>单位吉字节</th>
+              <th>清零与结转规则</th>
+            </tr>
+          </thead>
+          <tbody>
+            {brand.plans.map((plan) => (
+              <tr>
+                <td><strong>{plan.name}</strong></td>
+                <td>{getCycleLabel(plan.cycle)}</td>
+                <td class="tdq27-mono" style="font-weight:700;color:var(--tdq27-primary);">¥{plan.priceCny}</td>
+                <td class="tdq27-mono">{plan.quotaGb} GB</td>
+                <td class="tdq27-mono">¥{getEffectiveUnitPrice(plan).toFixed(3)} / 吉字节</td>
+                <td>{plan.note}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="tdq27-disclosure">{SITE.pricingDisclaimer}</p>
+
+      <div class="tdq27-card tdq27-prose" style="margin-top:20px;">
+        <h2 class="tdq27-h3">{brand.name} 周期构成与预算切分观察</h2>
+        <p style="margin:0;font-size:0.92rem;color:var(--tdq27-ink-muted);">
+          本席位合计纳入 {brand.plans.length} 项计费梯次：其中含月度循环订阅 {monthlyCount} 项、年度长周期订阅 {annualCount} 项以及买断不清零流量包 {onetimeCount} 项。横向对比账面支出，跨度最低门槛落在 {minPricePlan.name}（¥{minPricePlan.priceCny}），单次最高配额延展至 {maxQuotaPlan.name}（{maxQuotaPlan.quotaGb} GB），而折算每吉字节最省之方案为 {bestUnitPlan.name}（约 ¥{getEffectiveUnitPrice(bestUnitPlan).toFixed(3)}）。读卡选型时可先依自身网络习惯圈定付费周期，再结合上表折价核实是否契合当月预算。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <FaqSection
+    heading={`${brand.name} 专属十问与选购解析`}
+    lead={`围绕 ${brand.name} 的档位结构、单吉字节成本折算、优惠参数核验及客户端协议适配编写的十条独立问答。`}
+    faqs={brand.faqs}
+  />
+
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <h2 class="tdq27-h3">继续对照其他核心品牌</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;">
+        <a class="tdq27-btn tdq27-btn-primary" href="/compare/">打开 1v1 品牌对比器</a>
+        {neighborBrands.map((nb) => (
+          <a class="tdq27-btn tdq27-btn-outline" href={`/brands/${nb.slug}/`}>
+            #{nb.rank} {nb.name}
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</AlmanacLayout>

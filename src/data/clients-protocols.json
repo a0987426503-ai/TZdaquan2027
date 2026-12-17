@@ -1,0 +1,150 @@
+{
+  "clients": [
+    {
+      "id": "clash-verge-rev",
+      "name": "Clash Verge Rev",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "core": "Mihomo (Clash Meta)",
+      "supportedProtocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+      "category": "desktop",
+      "summary": "依托 Rust 桌面框架与现代多协议内核打造，完整解析二十家入库机场下发的轻量化加密节点与双协议配置。",
+      "keyNotes": [
+        "内置精细域名分流表与全局虚拟网卡接管切换，避免本机命令行工具漏走直连",
+        "安装包建议直接从官方源码仓库发行页获取并比对数字摘要后再安装"
+      ]
+    },
+    {
+      "id": "flclash",
+      "name": "FlClash",
+      "platforms": ["Windows", "macOS", "Linux", "Android"],
+      "core": "Mihomo (Clash Meta)",
+      "supportedProtocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+      "category": "desktop",
+      "summary": "电脑与安卓手机界面高度统一的开源图形端，同步最新核心分支，方便多终端用户套用同一套分流习惯。",
+      "keyNotes": [
+        "配置文件结构与桌面端无缝互通，减少跨设备导入转换的折腾成本",
+        "内置定时订阅刷新与自动测速优选策略组，适合懒人长期挂机"
+      ]
+    },
+    {
+      "id": "v2rayn",
+      "name": "v2rayN",
+      "platforms": ["Windows", "Linux", "macOS"],
+      "core": "Xray-core / sing-box",
+      "supportedProtocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+      "category": "desktop",
+      "summary": "Windows 老牌开源多内核调度面板，可在底层灵活切换不同协议解析引擎，对前沿加密握手参数跟进极快。",
+      "keyNotes": [
+        "面对纯节点链接或新版传输层特性时几乎零适配延迟",
+        "运行前请先校对本机系统时钟误差，避免时间戳偏移触发握手拒签"
+      ]
+    },
+    {
+      "id": "shadowrocket",
+      "name": "Shadowrocket (小火箭)",
+      "platforms": ["iOS", "iPadOS", "macOS (Apple Silicon)"],
+      "core": "自研多协议内核",
+      "supportedProtocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+      "category": "mobile",
+      "summary": "苹果移动生态装机量极高的轻量代理面板，顺畅加载双十家服务商下发的通用及专属格式订阅清单。",
+      "keyNotes": [
+        "获取正版需登录非中国大陆区域苹果商店账号下载安装",
+        "配合自带分流场景策略让国内视频流量直接走本地宽带，节省月度配额"
+      ]
+    },
+    {
+      "id": "stash",
+      "name": "Stash",
+      "platforms": ["iOS", "iPadOS", "macOS"],
+      "core": "Clash / Mihomo 生态兼容",
+      "supportedProtocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+      "category": "mobile",
+      "summary": "侧重苹果全系设备原生流畅手感的规则型订阅面板，能直接读取桌面端常用的规则脚本实现细粒度流媒体调优。",
+      "keyNotes": [
+        "擅长利用配置覆写功能动态改写端口与策略组而无需反复编辑源文件",
+        "仅限通过官方苹果商店渠道购入正版，勿使用来源不明的共享账号安装包"
+      ]
+    },
+    {
+      "id": "v2rayng",
+      "name": "v2rayNG",
+      "platforms": ["Android"],
+      "core": "Xray-core",
+      "supportedProtocols": ["VLESS", "Trojan", "Shadowsocks"],
+      "category": "mobile",
+      "summary": "安卓端体积小巧、内存占用克制的纯正开源客户端，可作为老旧机型加载现代轻量化节点与双协议节点的可靠备选。",
+      "keyNotes": [
+        "支持按手机应用包名单独放行或代理，方便隔离国内银行与政务软件",
+        "适合充当备用手机上的轻量防失联应急客户端"
+      ]
+    },
+    {
+      "id": "sing-box",
+      "name": "sing-box",
+      "platforms": ["Windows", "macOS", "Linux", "iOS", "Android"],
+      "core": "sing-box 统一通用内核",
+      "supportedProtocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+      "category": "router",
+      "summary": "结构严谨的新一代跨平台统一代理底座，同时也是多款轻量开源面板与嵌入式家用路由插件的底层核心。",
+      "keyNotes": [
+        "二进制规则集占用内存极低，对闪存受限的家庭软路由设备尤其友好",
+        "严格校验配置语法结构，能有效杜绝隐性规则冲突导致的流量回环"
+      ]
+    },
+    {
+      "id": "hiddify",
+      "name": "Hiddify",
+      "platforms": ["Windows", "macOS", "Linux", "iOS", "Android"],
+      "core": "sing-box",
+      "supportedProtocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+      "category": "desktop",
+      "summary": "面向新手设计的全端开源中文面板，只需粘贴订阅地址即可自动适配底层统一内核与基础分流设置。",
+      "keyNotes": [
+        "大幅简化了初次配置参数时的繁琐门槛，手机与桌面体验一致",
+        "支持自动检测订阅更新间隔并展示清晰的流量余量进度条"
+      ]
+    }
+  ],
+  "lineTypes": [
+    {
+      "id": "iepl",
+      "name": "IEPL 物理专线",
+      "fullName": "International Ethernet Private Line",
+      "description": "通过运营商级点对点以太网私有管道承担跨境传输，避开常规民用国际出口在晚间时段的排队拥塞路由。",
+      "brandsInPool": "二十家核心名录中，绝大多数品牌均在架构字段登记采用此类物理专线或混合通道。",
+      "caveat": "标称物理专线并不等同于独享带宽或绝对零卡顿，实际体验仍会受制于单台入口服务器负载与本地宽带绕行状况。"
+    },
+    {
+      "id": "iplc",
+      "name": "IPLC 国际专线",
+      "fullName": "International Private Leased Circuit",
+      "description": "传统点到点国际私有租用电路，常见于重视稳定跨境连通与低抖动传输的商务及老牌服务商方案。",
+      "brandsInPool": "分布于大佬云、极连云、暮光加速、边缘节点、快狸、灵动云与隐形人等品牌档案线路描述。",
+      "caveat": "此类链路采购单价偏高，极少出现不限流量超低价倾销，选购时应核查官网后台是否有高倍率扣费节点。"
+    },
+    {
+      "id": "bgp",
+      "name": "BGP 多线入口",
+      "fullName": "Border Gateway Protocol Multi-line",
+      "description": "在境内接入端融合电信、联通与移动等多网骨干路由，依据访客归属运营商自动指派就近转发节点再接入跨境段。",
+      "brandsInPool": "可见于飞V（物理与多线融合）、暮光加速及浪网（多线出口架构）的归档线路条目。",
+      "caveat": "多线接入主要优化内地段最后一公里连接质量，无法单靠这一标签直接推定海外落地段峰值下载速度。"
+    }
+  ],
+  "protocols": [
+    {
+      "id": "vless",
+      "name": "VLESS",
+      "coverage": "双十核心品牌全数覆盖",
+      "traits": "去掉冗余重复加解密环节的无状态传输协议，配合现代安全传输层封装后能够显著降低移动端处理器负载与握手往返时间。",
+      "clientNotes": "依赖新近演进的第三方内核才可加载，停留在数年前未升级的桌面客户端无法读取该协议节点。"
+    },
+    {
+      "id": "trojan",
+      "name": "Trojan",
+      "coverage": "极连云、浪网与灵动云三家兼备双协议",
+      "traits": "把代理连接贴合在标准安全网页会话形态之下，协议历史沉淀充分，在复杂企业内网与老旧路由硬件上保留极高兼容性。",
+      "clientNotes": "几乎全系历史与现代代理工具均可直接识别，非常适合作为特殊受限宽带环境或老款苹果工具的备用协议栈。"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import { FAQ_CENTER_EXTRAS, SITE } from '../../lib/ssot';
+import { buildBreadcrumbSchema, buildFaqPageSchema, buildWebPageSchema } from '../../lib/seo';
+
+const allCenterFaqs = FAQ_CENTER_EXTRAS;
+const pageTitle = `编年刊专题问答集萃 — 10条深度选型与工具解答 | ${SITE.siteName}`;
+const pageDesc =
+  '汇总梯子大全2027编年刊在批次规划、单价算法、路由插件、虚拟网卡与隐私检索方面的十条独立深度问答（与首页十问互斥不重复）。';
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/faq/"
+  schemas={[
+    buildWebPageSchema({ title: pageTitle, description: pageDesc, pathname: '/faq/' }),
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: 'FAQ 问答中心', href: '/faq/' },
+    ]),
+    buildFaqPageSchema(allCenterFaqs),
+  ]}
+>
+  <section class="tdq27-section" style="padding-bottom:10px;border-bottom:none;">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav items={[{ name: '首页', href: '/' }, { name: 'FAQ 问答中心', href: '/faq/' }]} />
+      <span class="tdq27-eyebrow">问答库 · 共 {allCenterFaqs.length} 题</span>
+      <h1 class="tdq27-h1">梯子大全编年刊问答集萃</h1>
+      <p class="tdq27-lead">
+        本页收录与首页互斥的十条专项延伸问答，全部与结构化数据逐条一致；另可在<a href="/">首页底部</a>查阅十条入门问答，以及在<a href="/brands/">各品牌独立档案页</a>查阅共计两百条品牌专属解答。
+      </p>
+    </div>
+  </section>
+
+  <FaqSection
+    heading="站内核心规则、比价与技术 FAQ 全览"
+    faqs={allCenterFaqs}
+  />
+</AlmanacLayout>

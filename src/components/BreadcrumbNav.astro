@@ -1,0 +1,22 @@
+---
+import type { BreadcrumbItem } from '../lib/seo';
+
+interface Props {
+  items: BreadcrumbItem[];
+}
+
+const { items } = Astro.props;
+---
+
+<nav class="tdq27-breadcrumb" aria-label="面包屑导航">
+  {items.map((item, idx) => (
+    <>
+      {idx > 0 && <span aria-hidden="true">/</span>}
+      {idx === items.length - 1 ? (
+        <span aria-current="page" style="color:var(--tdq27-ink);font-weight:600;">{item.name}</span>
+      ) : (
+        <a href={item.href}>{item.name}</a>
+      )}
+    </>
+  ))}
+</nav>

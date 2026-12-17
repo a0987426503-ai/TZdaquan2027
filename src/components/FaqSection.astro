@@ -1,0 +1,39 @@
+---
+import type { BrandFaq } from '../lib/ssot';
+
+interface Props {
+  heading: string;
+  lead?: string;
+  faqs: BrandFaq[];
+  id?: string;
+}
+
+const { heading, lead, faqs, id = 'faq-section' } = Astro.props;
+---
+
+<section id={id} class="tdq27-section">
+  <div class="tdq27-wrap">
+    <div class="tdq27-section-head">
+      <div>
+        <span class="tdq27-eyebrow">编年问答 · 结构化核对</span>
+        <h2 class="tdq27-h2">{heading}</h2>
+        {lead && <p class="tdq27-lead">{lead}</p>}
+      </div>
+      <span class="tdq27-tag tdq27-tag-primary tdq27-mono">载录 {faqs.length} 则实务问答</span>
+    </div>
+
+    <div class="tdq27-faq-list">
+      {faqs.map((item, index) => (
+        <article class="tdq27-faq-item">
+          <h3 class="tdq27-faq-q">
+            <span class="tdq27-mono" style="margin-right:6px;color:var(--tdq27-accent);">
+              Q{String(index + 1).padStart(2, '0')}
+            </span>
+            {item.q}
+          </h3>
+          <p class="tdq27-faq-a">{item.a}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

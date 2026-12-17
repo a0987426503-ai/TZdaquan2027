@@ -1,0 +1,64 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import BreadcrumbNav from '../../components/BreadcrumbNav.astro';
+import { SITE } from '../../lib/ssot';
+import historicalIsolation from '../../data/historical-23-isolation.json';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../../lib/seo';
+
+const pageTitle = `编纂口径、单价算法与档案隔离规则 | ${SITE.siteName}`;
+const pageDesc = '详解梯子大全2027在商业推荐排位、四种计费周期单价折算公式、真实测速边界及历史档案隔离上的执行准则。';
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/methodology/"
+  schemas={[
+    buildWebPageSchema({ title: pageTitle, description: pageDesc, pathname: '/methodology/' }),
+    buildBreadcrumbSchema([
+      { name: '首页', href: '/' },
+      { name: '编纂口径', href: '/methodology/' },
+    ]),
+  ]}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <BreadcrumbNav items={[{ name: '首页', href: '/' }, { name: '编纂口径', href: '/methodology/' }]} />
+      <span class="tdq27-eyebrow">刊例 · 核算规范</span>
+      <h1 class="tdq27-h1">榜单排序逻辑、单价算法与数据隔离规则</h1>
+
+      <div style="display:grid;gap:18px;">
+        <article class="tdq27-card tdq27-prose">
+          <h2 class="tdq27-h2">一、商业推荐序列与客观性能证据的严格边界</h2>
+          <p>
+            本刊全站统一锁定 20 家品牌的展示次序：榜首固定为环球梯，其次分别为大佬云与云界线，第七至第九名固定为闪跃、极连云与光速云，第四至第六名以及第十至第二十名则在本刊初始化构建阶段执行一次性随机洗牌并写入静态锁定文件，全站任意页面读取同一份排序底座，不随页面刷新或组件切换而漂移。
+          </p>
+          <p>
+            我们始终向读者如实说明：固定位次属于编辑商业推荐序列，并不代表“本地实测跑分排行榜”。由于不同城市的电信、联通、移动宽带以及校园网出口路由差异显著，任何脱离了采样时间、地区运营商、测试客户端与原始采样样本的“绝对高速”宣称都不具参考意义，因此本刊在缺乏同环境实测数据时绝不伪造延迟毫秒数或丢包成绩。
+          </p>
+        </article>
+
+        <article class="tdq27-card tdq27-prose">
+          <h2 class="tdq27-h2">二、四类计费周期的单吉字节成本折算规则</h2>
+          <p>
+            为了消除年付按月重置、全年共享弹性总量与买断不清零之间的宣传混淆，全站比价器与品牌档案统一采取以下数学折算公式：
+          </p>
+          <ul style="padding-left:20px;display:grid;gap:8px;">
+            <li><strong>月度续费档位：</strong>直接取单月标价除以每月配额容量。例如某套餐月价 ¥22、配额 150GB，折算约 ¥0.147/GB。</li>
+            <li><strong>按月重置型年付：</strong>先将单月额度乘以十二个月得到全年理论总额，再以年付总价相除。若某年付 ¥96 每月重置 60GB，则全年可用总额为 720GB，折算约 ¥0.133/GB。</li>
+            <li><strong>全年共享弹性总量：</strong>此类年包不再按月清零，而是全年共用固定总量（如 70GB 或 1024GB），计算时直接用年总价除以该固定总额。</li>
+            <li><strong>一次性不限时买断：</strong>以单次买断总价除以终身不清零流量配额，重点评估应急备份场景下的长期持有成本。</li>
+          </ul>
+        </article>
+
+        <article id="isolation" class="tdq27-card tdq27-prose">
+          <h2 class="tdq27-h2">三、现役二十家档案与早期历史清单隔离</h2>
+          <p>
+            在长期整理的行业早期材料中，曾存在一份涵盖 23 个条目的历史快照，其中包含部分域址已变更或口径尚未重新核对的旧品牌。为了防止陈旧失效价格混入当前推荐与比价计算，本刊执行严格隔离策略：仅将已经完成 2026-12 最新推广参数与参考档位核验的 20 家品牌纳入现役榜单与工具库，早期多出的历史条目均被隔离在统计范围之外，不参与任何前台展示。
+          </p>
+          <p style="color:var(--tdq27-ink-muted);font-size:0.9rem;">{historicalIsolation.note}</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</AlmanacLayout>

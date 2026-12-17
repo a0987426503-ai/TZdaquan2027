@@ -1,0 +1,32 @@
+---
+import AlmanacLayout from '../layouts/AlmanacLayout.astro';
+import { SITE } from '../lib/ssot';
+
+const pageTitle = `页面未找到 (404) | ${SITE.siteName}`;
+const pageDesc = '您访问的页面不存在或路径已调整，请返回梯子大全2027首页或使用站内搜索定位内容。';
+---
+
+<AlmanacLayout
+  title={pageTitle}
+  description={pageDesc}
+  pathname="/404/"
+  noindex={true}
+  pagefindIgnore={true}
+>
+  <section class="tdq27-section">
+    <div class="tdq27-wrap">
+      <div class="tdq27-card" style="max-width:640px;">
+        <span class="tdq27-eyebrow">HTTP 404 · NOT FOUND</span>
+        <h1 class="tdq27-h1">未找到对应页面</h1>
+        <p class="tdq27-lead" style="margin-bottom:18px;">
+          当前访问的路径不存在。您可以返回梯子大全2027首页浏览 20 家机场榜单，或前往站内检索页查找所需品牌与教程。
+        </p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a class="tdq27-btn tdq27-btn-primary" href="/">返回首页</a>
+          <a class="tdq27-btn tdq27-btn-outline" href="/rankings/">查看总榜</a>
+          <a class="tdq27-btn tdq27-btn-outline" href="/search/">站内搜索</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</AlmanacLayout>

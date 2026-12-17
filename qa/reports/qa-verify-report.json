@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-12-17T18:33:21.075Z",
+  "htmlCount": 237,
+  "indexableCount": 235,
+  "results": [
+    {
+      "name": "SSOT 排名锁与20家品牌",
+      "ok": true,
+      "detail": "rankings=20, brands=20"
+    },
+    {
+      "name": "环球梯SSOT与全站78档套餐",
+      "ok": true,
+      "detail": "hqPlans=10, totalPlans=78"
+    },
+    {
+      "name": "200篇文章规划台账(20+20+100+60)",
+      "ok": true,
+      "detail": "counts=20+20+100+60"
+    },
+    {
+      "name": "全站230条FAQ字数(>=50汉字)与跨页零重复",
+      "ok": true,
+      "detail": "brandTotal=200, allUnique=230, crossDupes=0, minBrandHan=50, minHubHan=74"
+    },
+    {
+      "name": "静态HTML构建产物存在",
+      "ok": true,
+      "detail": "htmlCount=237"
+    },
+    {
+      "name": "全站HTML Title唯一与Description完整",
+      "ok": true,
+      "detail": "dupTitles=0, descFail=0"
+    },
+    {
+      "name": "全站Canonical与单H1门禁",
+      "ok": true,
+      "detail": "canonicalFail=0, h1Fail=0"
+    },
+    {
+      "name": "禁用审核词汇与15元套餐零残留",
+      "ok": true,
+      "detail": "bannedWords=0, plan15Hits=0"
+    },
+    {
+      "name": "TG @swbl1100统一与零邮箱/零旧号",
+      "ok": true,
+      "detail": "oldTg=0, newTgMissing=0, emails=0"
+    },
+    {
+      "name": "页脚>=7区段且前台RSS/Sitemap零入口",
+      "ok": true,
+      "detail": "footerRegionFail=0, rssSitemapUiHits=0"
+    },
+    {
+      "name": "可见FAQ与FAQPage JSON-LD 1:1同步",
+      "ok": true,
+      "detail": "faqSyncFail=0"
+    },
+    {
+      "name": "全站内链可达性与敏感信息/CSP内联脚本零残留",
+      "ok": true,
+      "detail": "brokenLinks=0, sensitiveLeaks=0, inlineExecScripts=0"
+    },
+    {
+      "name": "Bing Sitemap双向集合100%覆盖",
+      "ok": true,
+      "detail": "indexable=235, sitemap=235, missing=0, extra=0, dupes=0, invalidDomain=0"
+    },
+    {
+      "name": "Batch1-4(200篇)台账发布状态与标题/关键词一致性",
+      "ok": true,
+      "detail": "count=200 (b1=20, b2=20, b3=100, b4=60), statusFail=0, metaFail=0"
+    },
+    {
+      "name": "Batch1-4(200篇)完整正文体量(>=3个H2且>=800汉字)",
+      "ok": true,
+      "detail": "verified=200, bodyFail=0"
+    },
+    {
+      "name": "Batch1-4(2000条)与全站共2230条FAQ字数(>=50汉字)及零重复/零套词",
+      "ok": true,
+      "detail": "totalFaqs=2230, minArtFaqHan=53, faqFail=0, faqSwapAlerts=0, maxArtDice=0.3038(ART-149<->ART-150), maxFaqDice=0.4969"
+    }
+  ]
+}

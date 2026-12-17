@@ -1,0 +1,48 @@
+{
+  "siteName": "梯子大全2027",
+  "englishMark": "TIZIDAQUAN · 2027 ALMANAC",
+  "domain": "tizidaquan2027.top",
+  "siteUrl": "https://tizidaquan2027.top",
+  "language": "zh-CN",
+  "tagline": "独立中文梯子与机场品牌全景索引、套餐比价数据库及客户端协议指南",
+  "description": "梯子大全2027（tizidaquan2027.top）专注20家机场品牌档案整理、固定榜单索引、78档参考套餐对比、客户端兼容性百科及VPN与代理协议解析。",
+  "telegramHandle": "@swbl1100",
+  "telegramUrl": "https://t.me/swbl1100",
+  "publicEmail": null,
+  "disclosureText": "含推广链接，通过链接注册可能为本站带来佣金。",
+  "rankingPolicyNote": "本刊序列表遵循既定主推次序与核校档案编列，商推顺位与需同环境采样方能认定的实测跑分相互切分，不做无据速率承诺。",
+  "pricingDisclaimer": "本刊所列账面价目仅反映既定时间窗之记录，结算实付以品牌官方渠道实时界面作准。",
+  "ban15CnyPlan": true,
+  "plannedArticlesTotal": 200,
+  "batchSchedule": [20, 20, 100, 60],
+  "siteDna": {
+    "concept": "全景索引编年刊 · Mineral Linen & Prussian Cobalt Almanac",
+    "cssPrefix": "tdq27",
+    "palette": {
+      "canvas": "#F5F3EE",
+      "canvasAlt": "#ECE8DF",
+      "surface": "#FFFFFF",
+      "surfaceTint": "#F9F8F4",
+      "ink": "#18222D",
+      "inkMuted": "#4B5764",
+      "inkSubtle": "#6C7784",
+      "border": "#D8D2C5",
+      "borderStrong": "#B9B09E",
+      "primary": "#0F3D5E",
+      "primaryHover": "#0A2B43",
+      "primarySoft": "#E7EFF5",
+      "accent": "#C84B31",
+      "accentHover": "#A53B24",
+      "accentSoft": "#FBECE8",
+      "ok": "#1F6F50",
+      "warn": "#9C6514",
+      "danger": "#B23A3A"
+    },
+    "typography": {
+      "display": "'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', Georgia, serif",
+      "sans": "'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif",
+      "mono": "'JetBrains Mono', 'Cascadia Mono', Consolas, monospace"
+    },
+    "layoutSignature": "顶部实用信息带 + 7项主导航编年菜单 + 左主右副非对称快速筛选首屏 + 3层级榜单矩阵 + 三大内容体系协同索引 + 8区段多列页脚"
+  }
+}
