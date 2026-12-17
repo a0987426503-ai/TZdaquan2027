@@ -3,13 +3,15 @@
   "projectName": "梯子大全2027",
   "domain": "tizidaquan2027.top",
   "siteUrl": "https://tizidaquan2027.top",
-  "generatedAt": "2026-12-18T02:46:41+08:00",
+  "generatedAt": "2026-12-18T03:00:16+08:00",
   "articleTotal": 200,
   "batchStructure": "20+20+100+60",
   "hashAlgorithm": "SHA-256 (raw file bytes)",
   "aggregateManifestRule": "ASCII-sorted lines of '<relativePath>|<sizeBytes>|<sha256>' joined by LF (\\n), excluding baseline file itself",
+  "previousBaselineFileSha256": "b0936d531b9fafb518a2a2399fd958b4d157269bc0764e7e5b1c7d7e6857d40c",
+  "previousAggregateSha256": "865aabc1676802fd1d3ab85ce75cddff6072608a9e312864c6fb6dcd28cc3c81",
   "totalFiles": 863,
-  "totalSizeBytes": 17658399,
+  "totalSizeBytes": 17658471,
   "categoryCounts": {
     "core-config": 8,
     "dist-html": 237,
@@ -24,12 +26,12 @@
     "ssot": 9,
     "core-css": 1
   },
-  "aggregateSha256": "865aabc1676802fd1d3ab85ce75cddff6072608a9e312864c6fb6dcd28cc3c81",
+  "aggregateSha256": "8fc1cf1c900ef2ce7c503dea79ca3a079402091a31373537491e2ca8f2c630fc",
   "sectionAggregates": {
     "sourceFilesCount": 271,
-    "sourceAggregateSha256": "a1d6bc0e7e45cfe02525317ebc4244b1acbdf587d48f0a3e4bb52b4b83d7c9f2",
+    "sourceAggregateSha256": "43241d6699564f95c27b7c7e05f1ff9c4b4ef48361f5986cc8a722c9783ba3ad",
     "distFilesCount": 592,
-    "distAggregateSha256": "52b3ee6747002673b1cbd8ca2b987a528e69538e583fc175efe2e5ab2c225a6e",
+    "distAggregateSha256": "3d5be955056437d1e477e7f82262337034c2c6719924a172c27f9f41cf40638a",
     "articles1to140Count": 140,
     "articles1to140AggregateSha256": "e59bdf8d74ec75ea336cf48e511424abc0cfc6060db5c427062b0cd64ba2d0f6",
     "articles1to140HistoricalExpectedSha256": "e59bdf8d74ec75ea336cf48e511424abc0cfc6060db5c427062b0cd64ba2d0f6",
@@ -77,8 +79,8 @@
     },
     {
       "path": "dist/_headers",
-      "sizeBytes": 625,
-      "sha256": "dc7cc40520cedd50960e73c6bf5ec0352aa7e5f9a4b2b0d358d91e13b26f3c12",
+      "sizeBytes": 661,
+      "sha256": "d874e10dc28267f4d531c33533507b2c83f0ea0ed43b6271d9f88a367fdd3a27",
       "category": "dist-other-assets",
       "articleId": null
     },
@@ -4221,8 +4223,8 @@
     },
     {
       "path": "public/_headers",
-      "sizeBytes": 625,
-      "sha256": "dc7cc40520cedd50960e73c6bf5ec0352aa7e5f9a4b2b0d358d91e13b26f3c12",
+      "sizeBytes": 661,
+      "sha256": "d874e10dc28267f4d531c33533507b2c83f0ea0ed43b6271d9f88a367fdd3a27",
       "category": "public-assets",
       "articleId": null
     },
@@ -4306,56 +4308,56 @@
     {
       "path": "qa/reports/batch1-article-stats.json",
       "sizeBytes": 9165,
-      "sha256": "a87a058f07a82c5b13fd30ac6817e1c08ea89fcfdedbd059393569566bd61247",
+      "sha256": "59d7e5f1632f41008afbd3fede831ed66871a908499010252c453daf35e1addd",
       "category": "qa-reports",
       "articleId": null
     },
     {
       "path": "qa/reports/batch2-article-stats.json",
       "sizeBytes": 9238,
-      "sha256": "2d8cb879a7581a2303735ff1f822d34151c8c663a0f92c1b64a7767d4bde5176",
+      "sha256": "e7e4b3c88f5892671d2d53fce018982e0348a70629d994621ab8361ee778e5b9",
       "category": "qa-reports",
       "articleId": null
     },
     {
       "path": "qa/reports/batch3-article-stats.json",
       "sizeBytes": 47272,
-      "sha256": "c3f2933ae8e7e1faeb05273b32503713ac8c9ede71a9ede1402f4f21d7bcf89a",
+      "sha256": "9ab8d1da6f8b83a0ed0ffdf0e6020565ebca8fee6e275baad6d1fd8da645b7b7",
       "category": "qa-reports",
       "articleId": null
     },
     {
       "path": "qa/reports/batch4-article-stats.json",
       "sizeBytes": 29076,
-      "sha256": "ba4cc4a20f5a7db56cceca31d8d2398a3604ba91e16b065ddfddc703f5de6b50",
+      "sha256": "91eb81e58ff9492a27cb5c0677c95ffb992852a5b3138d719d9a7683d4d0c332",
       "category": "qa-reports",
       "articleId": null
     },
     {
       "path": "qa/reports/browser-qa-report.json",
       "sizeBytes": 526,
-      "sha256": "ad2fe30e473e69d13471bc0f442d6e2500305092f012fa237a2acb63d3f0b086",
+      "sha256": "c4ede3d3d3173c72df49282dcd36c94973b0dbb1db024b6ca6da7cea0b5bfc52",
       "category": "qa-reports",
       "articleId": null
     },
     {
       "path": "qa/reports/originality-report.json",
       "sizeBytes": 110102,
-      "sha256": "4fafc82e62b5bad39d68524a1c7772274af487c31775d95e24b7cb047db678e0",
+      "sha256": "9321bad76adbb78ee9b7feb865d49def14bd3e27d0738951001a91e8c250dab9",
       "category": "qa-reports",
       "articleId": null
     },
     {
       "path": "qa/reports/qa-verify-report.json",
       "sizeBytes": 2542,
-      "sha256": "c95795241f9f14d360cbf83fc0a8c90894be8aa5b743d4f839227e0309432f1a",
+      "sha256": "0870373bac997104fab1f5c88c707ccb1a3998bee1ffb5f7963bbae3324465de",
       "category": "qa-reports",
       "articleId": null
     },
     {
       "path": "qa/reports/template-diff-report.json",
       "sizeBytes": 1139,
-      "sha256": "3bb1ec75c49f45fcb9dbfef8fac4d1bce363bab61baed36743081e7f58f25611",
+      "sha256": "e03cec7361860d4d8adfeb6767d41813417422581d09340a401fa7d1bcb06004",
       "category": "qa-reports",
       "articleId": null
     },

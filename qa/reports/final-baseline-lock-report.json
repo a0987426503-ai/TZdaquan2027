@@ -1,117 +1,148 @@
 {
-  "taskId": "TASK FINAL-01",
+  "taskId": "TASK FINAL-04",
   "status": "PASS",
-  "generatedAt": "2026-12-18T02:46:59+08:00",
+  "generatedAt": "2026-12-18T03:00:31+08:00",
+  "baseCommitSha": "e4fb41f653a12a502d94e0946a88b43c4f52896f",
   "project": {
     "name": "梯子大全2027",
     "domain": "tizidaquan2027.top",
     "articleTotal": 200,
     "batchStructure": "20+20+100+60"
   },
-  "baselineManifest": {
+  "baselineManifestComparison": {
     "relativePath": "qa/baselines/tizidaquan2027-final-source-baseline-20261218.json",
-    "absolutePath": "D:/公司赞助/tizidaquan2027.top/qa/baselines/tizidaquan2027-final-source-baseline-20261218.json",
-    "sizeBytes": 213175,
-    "sha256": "b0936d531b9fafb518a2a2399fd958b4d157269bc0764e7e5b1c7d7e6857d40c"
+    "oldBaselineFileSizeBytes": 213175,
+    "oldBaselineFileSha256": "b0936d531b9fafb518a2a2399fd958b4d157269bc0764e7e5b1c7d7e6857d40c",
+    "newBaselineFileSizeBytes": 213372,
+    "newBaselineFileSha256": "ec495994d33851f69de0e9f974f54156271634ea5ab0e3f4a2797569bcd486af",
+    "oldFullAggregateSha256": "865aabc1676802fd1d3ab85ce75cddff6072608a9e312864c6fb6dcd28cc3c81",
+    "newFullAggregateSha256": "8fc1cf1c900ef2ce7c503dea79ca3a079402091a31373537491e2ca8f2c630fc",
+    "oldSourceAggregateSha256": "a1d6bc0e7e45cfe02525317ebc4244b1acbdf587d48f0a3e4bb52b4b83d7c9f2",
+    "newSourceAggregateSha256": "43241d6699564f95c27b7c7e05f1ff9c4b4ef48361f5986cc8a722c9783ba3ad",
+    "oldDistAggregateSha256": "52b3ee6747002673b1cbd8ca2b987a528e69538e583fc175efe2e5ab2c225a6e",
+    "newDistAggregateSha256": "3d5be955056437d1e477e7f82262337034c2c6719924a172c27f9f41cf40638a"
   },
   "checks": {
-    "all200ArticlesExist": {
+    "all200ArticlesExistAndUnchanged": {
       "pass": true,
       "count": 200,
-      "missing": []
+      "articles1to140AggregateSha256": "e59bdf8d74ec75ea336cf48e511424abc0cfc6060db5c427062b0cd64ba2d0f6",
+      "articles1to140MatchesExpected": true,
+      "articles141to200AggregateSha256": "4c875d22f9de09e91fc7f08420029cb263df48d4a62852d469b6c12fc44cda46",
+      "articlesAll200AggregateSha256": "e20e4217822154d140a83016996a305b5745ecaf7377448fc80991195ea08676",
+      "articlesAll200MatchesExpected": true
     },
-    "all200ArticlesHashed": {
+    "ssotAndUnauthorizedFilesUnchanged": {
       "pass": true,
-      "count": 200,
-      "aggregateSha256": "e20e4217822154d140a83016996a305b5745ecaf7377448fc80991195ea08676"
-    },
-    "historical140AggregateMatch": {
-      "pass": true,
-      "count": 140,
-      "expectedSha256": "e59bdf8d74ec75ea336cf48e511424abc0cfc6060db5c427062b0cd64ba2d0f6",
-      "actualSha256": "e59bdf8d74ec75ea336cf48e511424abc0cfc6060db5c427062b0cd64ba2d0f6",
-      "exactMatch": true
-    },
-    "batch460ArticlesHashed": {
-      "pass": true,
-      "count": 60,
-      "aggregateSha256": "4c875d22f9de09e91fc7f08420029cb263df48d4a62852d469b6c12fc44cda46"
-    },
-    "ssot20Brands78PlansIncluded": {
-      "pass": true,
-      "ssotFilesCount": 9,
       "brandCount": 20,
       "planCount": 78,
-      "includedFiles": [
-        "src/data/articles-plan-200.json",
-        "src/data/brands-part1.json",
-        "src/data/brands-part2.json",
-        "src/data/clients-protocols.json",
-        "src/data/historical-23-isolation.json",
-        "src/data/home-faqs.json",
-        "src/data/huanqiuti-ssot.json",
-        "src/data/rankings.lock.json",
-        "src/data/site.json"
-      ]
+      "unexpectedChangedCount": 0,
+      "unexpectedChanged": []
     },
-    "coreConfigAndQaScriptsIncluded": {
-      "pass": true,
-      "coreConfigCount": 8,
-      "qaScriptsCount": 5,
-      "pagesComponentsLibCount": 28,
-      "coreCssCount": 1,
-      "publicAssetsCount": 12,
-      "qaReportsCount": 8
-    },
-    "dist237HtmlIncluded": {
-      "pass": true,
-      "htmlCount": 237
-    },
-    "sitemapAndPagefindIncluded": {
-      "pass": true,
-      "sitemapCount": 2,
-      "sitemapFiles": [
-        "dist/sitemap-0.xml",
-        "dist/sitemap-index.xml"
-      ],
-      "pagefindCount": 340,
-      "distOtherAssetsCount": 13,
-      "distTotalCount": 592
-    },
+    "changedEntriesFromOldBaseline": [
+      {
+        "path": "dist/_headers",
+        "category": "dist-other-assets",
+        "oldSizeBytes": 625,
+        "oldSha256": "dc7cc40520cedd50960e73c6bf5ec0352aa7e5f9a4b2b0d358d91e13b26f3c12",
+        "newSizeBytes": 661,
+        "newSha256": "d874e10dc28267f4d531c33533507b2c83f0ea0ed43b6271d9f88a367fdd3a27"
+      },
+      {
+        "path": "public/_headers",
+        "category": "public-assets",
+        "oldSizeBytes": 625,
+        "oldSha256": "dc7cc40520cedd50960e73c6bf5ec0352aa7e5f9a4b2b0d358d91e13b26f3c12",
+        "newSizeBytes": 661,
+        "newSha256": "d874e10dc28267f4d531c33533507b2c83f0ea0ed43b6271d9f88a367fdd3a27"
+      },
+      {
+        "path": "qa/reports/batch1-article-stats.json",
+        "category": "qa-reports",
+        "oldSizeBytes": 9165,
+        "oldSha256": "a87a058f07a82c5b13fd30ac6817e1c08ea89fcfdedbd059393569566bd61247",
+        "newSizeBytes": 9165,
+        "newSha256": "59d7e5f1632f41008afbd3fede831ed66871a908499010252c453daf35e1addd"
+      },
+      {
+        "path": "qa/reports/batch2-article-stats.json",
+        "category": "qa-reports",
+        "oldSizeBytes": 9238,
+        "oldSha256": "2d8cb879a7581a2303735ff1f822d34151c8c663a0f92c1b64a7767d4bde5176",
+        "newSizeBytes": 9238,
+        "newSha256": "e7e4b3c88f5892671d2d53fce018982e0348a70629d994621ab8361ee778e5b9"
+      },
+      {
+        "path": "qa/reports/batch3-article-stats.json",
+        "category": "qa-reports",
+        "oldSizeBytes": 47272,
+        "oldSha256": "c3f2933ae8e7e1faeb05273b32503713ac8c9ede71a9ede1402f4f21d7bcf89a",
+        "newSizeBytes": 47272,
+        "newSha256": "9ab8d1da6f8b83a0ed0ffdf0e6020565ebca8fee6e275baad6d1fd8da645b7b7"
+      },
+      {
+        "path": "qa/reports/batch4-article-stats.json",
+        "category": "qa-reports",
+        "oldSizeBytes": 29076,
+        "oldSha256": "ba4cc4a20f5a7db56cceca31d8d2398a3604ba91e16b065ddfddc703f5de6b50",
+        "newSizeBytes": 29076,
+        "newSha256": "91eb81e58ff9492a27cb5c0677c95ffb992852a5b3138d719d9a7683d4d0c332"
+      },
+      {
+        "path": "qa/reports/browser-qa-report.json",
+        "category": "qa-reports",
+        "oldSizeBytes": 526,
+        "oldSha256": "ad2fe30e473e69d13471bc0f442d6e2500305092f012fa237a2acb63d3f0b086",
+        "newSizeBytes": 526,
+        "newSha256": "c4ede3d3d3173c72df49282dcd36c94973b0dbb1db024b6ca6da7cea0b5bfc52"
+      },
+      {
+        "path": "qa/reports/originality-report.json",
+        "category": "qa-reports",
+        "oldSizeBytes": 110102,
+        "oldSha256": "4fafc82e62b5bad39d68524a1c7772274af487c31775d95e24b7cb047db678e0",
+        "newSizeBytes": 110102,
+        "newSha256": "9321bad76adbb78ee9b7feb865d49def14bd3e27d0738951001a91e8c250dab9"
+      },
+      {
+        "path": "qa/reports/qa-verify-report.json",
+        "category": "qa-reports",
+        "oldSizeBytes": 2542,
+        "oldSha256": "c95795241f9f14d360cbf83fc0a8c90894be8aa5b743d4f839227e0309432f1a",
+        "newSizeBytes": 2542,
+        "newSha256": "0870373bac997104fab1f5c88c707ccb1a3998bee1ffb5f7963bbae3324465de"
+      },
+      {
+        "path": "qa/reports/template-diff-report.json",
+        "category": "qa-reports",
+        "oldSizeBytes": 1139,
+        "oldSha256": "3bb1ec75c49f45fcb9dbfef8fac4d1bce363bab61baed36743081e7f58f25611",
+        "newSizeBytes": 1139,
+        "newSha256": "e03cec7361860d4d8adfeb6767d41813417422581d09340a401fa7d1bcb06004"
+      }
+    ],
+    "addedEntriesCount": 0,
+    "removedEntriesCount": 0,
     "fileReadFailures": {
       "pass": true,
       "failureCount": 0,
-      "hashMismatchCount": 0,
-      "failures": [],
-      "mismatches": []
+      "hashMismatchCount": 0
     },
-    "fullBaselineAggregateSha256": {
-      "aggregateSha256": "865aabc1676802fd1d3ab85ce75cddff6072608a9e312864c6fb6dcd28cc3c81",
-      "sourceAggregateSha256": "a1d6bc0e7e45cfe02525317ebc4244b1acbdf587d48f0a3e4bb52b4b83d7c9f2",
-      "distAggregateSha256": "52b3ee6747002673b1cbd8ca2b987a528e69538e583fc175efe2e5ab2c225a6e",
-      "totalFiles": 863,
-      "totalSizeBytes": 17658399,
-      "independentRecomputeVerified": true
+    "categoryCounts": {
+      "core-config": 8,
+      "dist-html": 237,
+      "dist-other-assets": 13,
+      "dist-pagefind": 340,
+      "dist-sitemap": 2,
+      "public-assets": 12,
+      "qa-reports": 8,
+      "qa-scripts": 5,
+      "pages-components-lib": 28,
+      "articles": 200,
+      "ssot": 9,
+      "core-css": 1
     },
-    "newlyCreatedFiles": [
-      {
-        "relativePath": "qa/baselines/tizidaquan2027-final-source-baseline-20261218.json",
-        "absolutePath": "D:/公司赞助/tizidaquan2027.top/qa/baselines/tizidaquan2027-final-source-baseline-20261218.json",
-        "sizeBytes": 213175,
-        "sha256": "b0936d531b9fafb518a2a2399fd958b4d157269bc0764e7e5b1c7d7e6857d40c"
-      },
-      {
-        "relativePath": "qa/reports/final-baseline-lock-report.json",
-        "absolutePath": "D:/公司赞助/tizidaquan2027.top/qa/reports/final-baseline-lock-report.json",
-        "sizeNote": "Exact byte size verified post-write"
-      }
-    ],
-    "existingFilesZeroModification": {
-      "pass": true,
-      "checkedExistingFilesCount": 865,
-      "modifiedCount": 0,
-      "modifiedFiles": [],
-      "gitDirExists": false
-    }
+    "totalFiles": 863,
+    "totalSizeBytes": 17658471
   }
 }
